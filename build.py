@@ -310,7 +310,7 @@ STRINGS: dict[str, dict] = {
         "lang_switch_label": "AR",
         "alt_home_label": "English",
         "read": "اقرأ",
-        "more": "القائمة",
+        "more": "القائمة الكاملة",
         "back_arrow": "→",
         "rss_alt_label": "English",
         "ad_label": "إعلان",
