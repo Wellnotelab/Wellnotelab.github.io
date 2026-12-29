@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>WellNote Lab — İçerik, doz ve standarda göre takviye ve cilt bakımı</title>
+    <link>https://wellnote.semihlee.com/tr/</link>
+    <description>Takviyeler, cilt bakımı ve saç bakımı içeriklerinin sade dille karşılaştırmaları: etikette neye bakmalı, sayılar ne anlama geliyor ve hangi referans değerle karşılaştırılmalı.</description>
+    <language>tr-TR</language>
+    <atom:link href="https://wellnote.semihlee.com/tr/rss.xml" rel="self" type="application/rss+xml"/>
+    <lastBuildDate>Wed, 30 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <item>
+      <title>Magnezyum Oksit mi, Sitrat mı, Glisinat mı? Etiket Aslında Ne Söylüyor</title>
+      <link>https://wellnote.semihlee.com/tr/magnesium-types-comparison/</link>
+      <guid isPermaLink="true">https://wellnote.semihlee.com/tr/magnesium-types-comparison/</guid>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
+      <description>Magnezyum oksit, sitrat ve glisinat elementel magnezyum oranı, emilim, sindirim toleransı ve fiyat bakımından farklıdır. NIH ODS referans değerleri, Türkiye ve AB notları, 3 maddelik etiket kontrol listesi ve zamanlama ipuçlarıyla etiketten okunan bir rehber.</description>
+      <category>magnezyum</category>
+      <category>magnezyum oksit</category>
+      <category>magnezyum sitrat</category>
+      <category>magnezyum glisinat</category>
+      <category>takviye etiketi</category>
+      <category>takviye karşılaştırması</category>
+    </item>
+  </channel>
+</rss>

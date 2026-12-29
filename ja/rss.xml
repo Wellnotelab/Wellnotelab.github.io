@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>WellNote Lab — 成分・含有量・基準で読む健康ノート</title>
+    <link>https://wellnote.semihlee.com/ja/</link>
+    <description>サプリメント・スキンケア・ヘアケア製品を、誇張せずに成分・含有量・基準で整理します。ラベルのどこを見るべきか、その数字が何と比べる数字なのかを一緒に確認します。</description>
+    <language>ja-JP</language>
+    <atom:link href="https://wellnote.semihlee.com/ja/rss.xml" rel="self" type="application/rss+xml"/>
+    <lastBuildDate>Wed, 30 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <item>
+      <title>酸化マグネシウム・クエン酸マグネシウム・グリシン酸マグネシウムの違い — ラベルから「実際のマグネシウム量」と形態を読む</title>
+      <link>https://wellnote.semihlee.com/ja/magnesium-types-comparison/</link>
+      <guid isPermaLink="true">https://wellnote.semihlee.com/ja/magnesium-types-comparison/</guid>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
+      <description>マグネシウムは種類によって元素量、吸収率、胃腸への負担、価格が異なります。酸化・クエン酸・グリシン酸（ビスグリシン酸）の3形態を比較表で整理し、日本人の食事摂取基準（2025年版）とNIH ODSの基準値、ラベル確認3つのチェックリスト、服用時の注意点まで確認します。</description>
+      <category>マグネシウム</category>
+      <category>マグネシウム 種類</category>
+      <category>酸化マグネシウム</category>
+      <category>クエン酸マグネシウム</category>
+      <category>グリシン酸マグネシウム</category>
+      <category>サプリメント 成分比較</category>
+    </item>
+  </channel>
+</rss>

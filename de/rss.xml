@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>WellNote Lab — Nahrungsergänzung und Hautpflege nach Inhaltsstoff und Dosis</title>
+    <link>https://wellnote.semihlee.com/de/</link>
+    <description>Verständliche Vergleiche von Nahrungsergänzungsmitteln sowie Haut- und Haarpflege: worauf Sie auf dem Etikett achten sollten, was die Zahlen bedeuten und mit welchem Referenzwert sie verglichen werden.</description>
+    <language>de-DE</language>
+    <atom:link href="https://wellnote.semihlee.com/de/rss.xml" rel="self" type="application/rss+xml"/>
+    <lastBuildDate>Wed, 30 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <item>
+      <title>Magnesiumoxid, Citrat oder Glycinat: Was das Etikett wirklich verrät</title>
+      <link>https://wellnote.semihlee.com/de/magnesium-types-comparison/</link>
+      <guid isPermaLink="true">https://wellnote.semihlee.com/de/magnesium-types-comparison/</guid>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
+      <description>Magnesiumoxid, -citrat und -glycinat unterscheiden sich in Elementargehalt, Aufnahme, Magenverträglichkeit und Preis. Ein Leitfaden mit Referenzwerten von NIH ODS und EFSA, einer 3-Punkte-Checkliste und Hinweisen zur Einnahmezeit.</description>
+      <category>Magnesium</category>
+      <category>Magnesiumoxid</category>
+      <category>Magnesiumcitrat</category>
+      <category>Magnesiumglycinat</category>
+      <category>Nahrungsergänzung Etikett</category>
+      <category>Nahrungsergänzung Vergleich</category>
+    </item>
+  </channel>
+</rss>

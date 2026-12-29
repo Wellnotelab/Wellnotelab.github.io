@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>WellNote Lab — Добавки и уход за кожей по составу и дозе</title>
+    <link>https://wellnote.semihlee.com/ru/</link>
+    <description>Понятные сравнения добавок, средств для ухода за кожей и волосами: что искать на этикетке, что означают числа и с каким референтным значением их сравнивать.</description>
+    <language>ru-RU</language>
+    <atom:link href="https://wellnote.semihlee.com/ru/rss.xml" rel="self" type="application/rss+xml"/>
+    <lastBuildDate>Wed, 30 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <item>
+      <title>Оксид магния, цитрат или глицинат: что на самом деле говорит этикетка</title>
+      <link>https://wellnote.semihlee.com/ru/magnesium-types-comparison/</link>
+      <guid isPermaLink="true">https://wellnote.semihlee.com/ru/magnesium-types-comparison/</guid>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
+      <description>Оксид, цитрат и глицинат магния различаются долей элементного магния, всасыванием, переносимостью для ЖКТ и ценой. Руководство с референтными значениями NIH ODS и МР 2.3.1.0253-21, чек-листом из 3 пунктов и заметками о времени приёма.</description>
+      <category>магний</category>
+      <category>оксид магния</category>
+      <category>цитрат магния</category>
+      <category>глицинат магния</category>
+      <category>этикетка добавки</category>
+      <category>сравнение добавок</category>
+    </item>
+  </channel>
+</rss>

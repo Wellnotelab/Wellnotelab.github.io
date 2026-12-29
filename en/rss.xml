@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>WellNote Lab — Supplements &amp; skincare, read by ingredient and dose</title>
+    <link>https://wellnote.semihlee.com/en/</link>
+    <description>Plain-English comparisons of supplements, skincare, and hair-care ingredients: what to look for on the label, what the numbers mean, and which reference value they should be compared against.</description>
+    <language>en-US</language>
+    <atom:link href="https://wellnote.semihlee.com/en/rss.xml" rel="self" type="application/rss+xml"/>
+    <lastBuildDate>Wed, 30 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <item>
+      <title>Magnesium Oxide vs. Citrate vs. Glycinate: What the Label Actually Tells You</title>
+      <link>https://wellnote.semihlee.com/en/magnesium-types-comparison/</link>
+      <guid isPermaLink="true">https://wellnote.semihlee.com/en/magnesium-types-comparison/</guid>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
+      <description>Magnesium oxide, citrate, and glycinate differ in elemental content, absorption, digestive tolerance, and price. A label-first guide with NIH ODS reference values, a 3-point checklist, and timing notes.</description>
+      <category>magnesium</category>
+      <category>magnesium oxide</category>
+      <category>magnesium citrate</category>
+      <category>magnesium glycinate</category>
+      <category>supplement label</category>
+      <category>supplement comparison</category>
+    </item>
+  </channel>
+</rss>

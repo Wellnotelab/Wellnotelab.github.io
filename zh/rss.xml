@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>WellNote Lab — 按成分与剂量读懂营养补充剂和护肤</title>
+    <link>https://wellnote.semihlee.com/zh/</link>
+    <description>用平实的语言比较营养补充剂、护肤和护发成分：标签上该看什么、这些数字是什么意思、应该和哪个参考值对照。</description>
+    <language>zh-CN</language>
+    <atom:link href="https://wellnote.semihlee.com/zh/rss.xml" rel="self" type="application/rss+xml"/>
+    <lastBuildDate>Wed, 30 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <item>
+      <title>氧化镁、柠檬酸镁还是甘氨酸镁？看懂标签上真正写着什么</title>
+      <link>https://wellnote.semihlee.com/zh/magnesium-types-comparison/</link>
+      <guid isPermaLink="true">https://wellnote.semihlee.com/zh/magnesium-types-comparison/</guid>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
+      <description>氧化镁、柠檬酸镁和甘氨酸镁在元素镁含量、吸收率、肠胃耐受和价格上各不相同。本文用对比表整理三种常见形态，并附《中国居民膳食营养素参考摄入量（2023版）》与 NIH ODS 的参考值、3步标签核对清单和服用注意事项。</description>
+      <category>镁</category>
+      <category>镁的种类</category>
+      <category>氧化镁</category>
+      <category>柠檬酸镁</category>
+      <category>甘氨酸镁</category>
+      <category>营养补充剂 成分对比</category>
+    </item>
+  </channel>
+</rss>

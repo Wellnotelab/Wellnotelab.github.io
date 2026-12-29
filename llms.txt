@@ -1,0 +1,201 @@
+# WellNote Lab
+
+> WellNote Lab is an editorial site that reads supplements, skincare, and hair-care products through ingredients, amounts, and reference standards. Primary sources (NIH ODS, MFDS, EFSA and EU scientific opinions, peer-reviewed studies) are checked directly; no hype, no treatment claims. Affiliate links are disclosed and kept separate from editorial.
+
+Key facts:
+- Site: https://wellnote.semihlee.com/
+- Languages: ko (한국어), en (English), tr (Türkçe), ar (العربية), th (ไทย), bg (Български), ru (Русский), de (Deutsch), fr (Français), el (Ελληνικά), pl (Polski), ky (Кыргызча), ja (日本語), zh (简体中文), es (Español)
+- Default language: ko (https://wellnote.semihlee.com/); x-default points to the Korean root home.
+- Content is general information only, not medical advice.
+- Sitemap: https://wellnote.semihlee.com/sitemap.xml
+- Feeds: ko: https://wellnote.semihlee.com/rss.xml, en: https://wellnote.semihlee.com/en/rss.xml, tr: https://wellnote.semihlee.com/tr/rss.xml, ar: https://wellnote.semihlee.com/ar/rss.xml, th: https://wellnote.semihlee.com/th/rss.xml, bg: https://wellnote.semihlee.com/bg/rss.xml, ru: https://wellnote.semihlee.com/ru/rss.xml, de: https://wellnote.semihlee.com/de/rss.xml, fr: https://wellnote.semihlee.com/fr/rss.xml, el: https://wellnote.semihlee.com/el/rss.xml, pl: https://wellnote.semihlee.com/pl/rss.xml, ky: https://wellnote.semihlee.com/ky/rss.xml, ja: https://wellnote.semihlee.com/ja/rss.xml, zh: https://wellnote.semihlee.com/zh/rss.xml, es: https://wellnote.semihlee.com/es/rss.xml
+
+## Language home pages
+
+- [한국어 (ko) — WellNote Lab — 성분·함량·기준으로 읽는 영양제·스킨케어 노트](https://wellnote.semihlee.com/)
+- [English (en) — WellNote Lab — Supplements & Skincare, Read by Ingredient and Dose](https://wellnote.semihlee.com/en/)
+- [Türkçe (tr) — WellNote Lab — Takviye ve cilt bakımını içerik, doz ve standarda göre okuyun](https://wellnote.semihlee.com/tr/)
+- [العربية (ar) — WellNote Lab — المكمّلات والعناية بالبشرة تُقرأ بالمكوّن والجرعة والمعيار](https://wellnote.semihlee.com/ar/)
+- [ไทย (th) — WellNote Lab — อ่านอาหารเสริมและสกินแคร์จากส่วนผสม ปริมาณ และเกณฑ์อ้างอิง](https://wellnote.semihlee.com/th/)
+- [Български (bg) — WellNote Lab — Добавки и грижа за кожата, четени по съставка, доза и стандарт](https://wellnote.semihlee.com/bg/)
+- [Русский (ru) — WellNote Lab — добавки и уход за кожей, прочитанные по составу, дозе и стандарту](https://wellnote.semihlee.com/ru/)
+- [Deutsch (de) — WellNote Lab — Nahrungsergänzung und Hautpflege, gelesen nach Inhaltsstoff, Dosis und Standard](https://wellnote.semihlee.com/de/)
+- [Français (fr) — WellNote Lab — compléments et soins de la peau, lus par ingrédient, dose et standard](https://wellnote.semihlee.com/fr/)
+- [Ελληνικά (el) — WellNote Lab — συμπληρώματα και περιποίηση δέρματος, διαβάζονται με συστατικό, δόση και πρότυπο](https://wellnote.semihlee.com/el/)
+- [Polski (pl) — WellNote Lab — suplementy i pielęgnacja skóry czytane przez składnik, dawkę i standard](https://wellnote.semihlee.com/pl/)
+- [Кыргызча (ky) — WellNote Lab — Кошумчалар жана тери камкордугу: ингредиент жана доза боюнча окуу](https://wellnote.semihlee.com/ky/)
+- [日本語 (ja) — WellNote Lab — 成分・含有量・基準で読むサプリメント・スキンケアノート](https://wellnote.semihlee.com/ja/)
+- [简体中文 (zh) — WellNote Lab — 按成分、含量和标准读懂营养补充剂与护肤](https://wellnote.semihlee.com/zh/)
+- [Español (es) — WellNote Lab — Suplementos y cuidado de la piel, leídos por ingrediente y dosis](https://wellnote.semihlee.com/es/)
+
+## Articles
+
+### 한국어 (ko)
+
+- [마그네슘 종류 비교 — 산화·구연산·글리시네이트, 라벨에서 '진짜 함량'과 형태를 읽는 법](https://wellnote.semihlee.com/ko/magnesium-types-comparison/) — 마그네슘은 종류에 따라 원소 마그네슘 함량, 흡수 특성, 위장 부담, 가격이 다릅니다. 산화마그네슘·구연산마그네슘·글리시네이트를 비교표로 정리하고 2025 한국인 영양소 섭취기준·NIH ODS 기준, 라벨 체크리스트 3가지, 복용 시 주의사항까지 확인합니다. (published 2026-12-30, updated 2026-12-30)
+
+### English (en)
+
+- [Magnesium Oxide vs. Citrate vs. Glycinate: What the Label Actually Tells You](https://wellnote.semihlee.com/en/magnesium-types-comparison/) — Magnesium oxide, citrate, and glycinate differ in elemental content, absorption, digestive tolerance, and price. A label-first guide with NIH ODS reference values, a 3-point checklist, and timing notes. (published 2026-12-30, updated 2026-12-30)
+
+### Türkçe (tr)
+
+- [Magnezyum Oksit mi, Sitrat mı, Glisinat mı? Etiket Aslında Ne Söylüyor](https://wellnote.semihlee.com/tr/magnesium-types-comparison/) — Magnezyum oksit, sitrat ve glisinat elementel magnezyum oranı, emilim, sindirim toleransı ve fiyat bakımından farklıdır. NIH ODS referans değerleri, Türkiye ve AB notları, 3 maddelik etiket kontrol listesi ve zamanlama ipuçlarıyla etiketten okunan bir rehber. (published 2026-12-30, updated 2026-12-30)
+
+### العربية (ar)
+
+- [أكسيد المغنيسيوم أم السترات أم الغليسينات؟ ماذا تقول البطاقة فعلًا](https://wellnote.semihlee.com/ar/magnesium-types-comparison/) — تختلف أشكال المغنيسيوم (الأكسيد والسترات والغليسينات) في نسبة المغنيسيوم العنصري والامتصاص والتحمّل الهضمي والسعر. دليل يبدأ من البطاقة، مع قيم NIH ODS المرجعية، وقائمة تحقق من ثلاث نقاط، وملاحظات التوقيت. (published 2026-12-30, updated 2026-12-30)
+
+### ไทย (th)
+
+- [แมกนีเซียมออกไซด์ vs ซิเตรต vs ไกลซิเนต — ฉลากบอกอะไรจริง ๆ](https://wellnote.semihlee.com/th/magnesium-types-comparison/) — แมกนีเซียมออกไซด์ ซิเตรต และไกลซิเนต ต่างกันทั้งปริมาณแมกนีเซียมธาตุจริง การดูดซึม ความทนทานต่อกระเพาะ และราคา คู่มืออ่านฉลากพร้อมค่าอ้างอิง NIH ODS เกณฑ์ของไทยและสากล เช็กลิสต์ 3 ข้อ และข้อควรระวังเรื่องเวลา (published 2026-12-30, updated 2026-12-30)
+
+### Български (bg)
+
+- [Магнезиев оксид, цитрат или глицинат? Какво всъщност казва етикетът](https://wellnote.semihlee.com/bg/magnesium-types-comparison/) — Магнезиевият оксид, цитрат и глицинат се различават по елементарно съдържание, усвояване, толерантност към стомаха и цена. Ръководство с референтните стойности на NIH ODS и EFSA, контролен списък от 3 точки и бележки за времето на приемане. (published 2026-12-30, updated 2026-12-30)
+
+### Русский (ru)
+
+- [Оксид магния, цитрат или глицинат: что на самом деле говорит этикетка](https://wellnote.semihlee.com/ru/magnesium-types-comparison/) — Оксид, цитрат и глицинат магния различаются долей элементного магния, всасыванием, переносимостью для ЖКТ и ценой. Руководство с референтными значениями NIH ODS и МР 2.3.1.0253-21, чек-листом из 3 пунктов и заметками о времени приёма. (published 2026-12-30, updated 2026-12-30)
+
+### Deutsch (de)
+
+- [Magnesiumoxid, Citrat oder Glycinat: Was das Etikett wirklich verrät](https://wellnote.semihlee.com/de/magnesium-types-comparison/) — Magnesiumoxid, -citrat und -glycinat unterscheiden sich in Elementargehalt, Aufnahme, Magenverträglichkeit und Preis. Ein Leitfaden mit Referenzwerten von NIH ODS und EFSA, einer 3-Punkte-Checkliste und Hinweisen zur Einnahmezeit. (published 2026-12-30, updated 2026-12-30)
+
+### Français (fr)
+
+- [Oxyde, citrate ou glycinate de magnésium : ce que l'étiquette dit vraiment](https://wellnote.semihlee.com/fr/magnesium-types-comparison/) — Oxyde, citrate et glycinate de magnésium diffèrent par leur teneur en magnésium élémentaire, leur absorption, leur tolérance digestive et leur prix. Un guide avec les valeurs de référence NIH ODS et EFSA, une liste de contrôle en 3 points et des repères sur l'heure de prise. (published 2026-12-30, updated 2026-12-30)
+
+### Ελληνικά (el)
+
+- [Οξείδιο, κιτρικό ή γλυκινικό μαγνήσιο: τι λέει πραγματικά η ετικέτα](https://wellnote.semihlee.com/el/magnesium-types-comparison/) — Το οξείδιο, το κιτρικό και το γλυκινικό μαγνήσιο διαφέρουν σε περιεκτικότητα στοιχειακού μαγνησίου, απορρόφηση, γαστρική ανεκτικότητα και τιμή. Οδηγός με τιμές αναφοράς NIH ODS και EFSA, λίστα ελέγχου 3 σημείων και σημειώσεις για τον χρόνο λήψης. (published 2026-12-30, updated 2026-12-30)
+
+### Polski (pl)
+
+- [Tlenek, cytrynian czy glicynian magnezu: co tak naprawdę mówi etykieta](https://wellnote.semihlee.com/pl/magnesium-types-comparison/) — Tlenek, cytrynian i glicynian magnezu różnią się zawartością magnezu elementarnego, wchłanianiem, tolerancją żołądkową i ceną. Przewodnik z wartościami referencyjnymi NIH ODS i EFSA, listą kontrolną z 3 punktów oraz wskazówkami dotyczącymi pory przyjmowania. (published 2026-12-30, updated 2026-12-30)
+
+### Кыргызча (ky)
+
+- [Магний оксиди, цитраты же глицинаты: этикетка чындыгында эмнени айтат](https://wellnote.semihlee.com/ky/magnesium-types-comparison/) — Магний оксиди, цитраты жана глицинаты элементардык магнийдин көлөмү, сиңүүсү, ичегиге тийгизген таасири жана баасы боюнча айырмаланат. NIH ODS (АКШ) эл аралык маалымдама баалуулуктары менен этикетканы текшерүүнүн 3 пункту жана ичүү убактысы тууралуу кеңештер. (published 2026-12-30, updated 2026-12-30)
+
+### 日本語 (ja)
+
+- [酸化マグネシウム・クエン酸マグネシウム・グリシン酸マグネシウムの違い — ラベルから「実際のマグネシウム量」と形態を読む](https://wellnote.semihlee.com/ja/magnesium-types-comparison/) — マグネシウムは種類によって元素量、吸収率、胃腸への負担、価格が異なります。酸化・クエン酸・グリシン酸（ビスグリシン酸）の3形態を比較表で整理し、日本人の食事摂取基準（2025年版）とNIH ODSの基準値、ラベル確認3つのチェックリスト、服用時の注意点まで確認します。 (published 2026-12-30, updated 2026-12-30)
+
+### 简体中文 (zh)
+
+- [氧化镁、柠檬酸镁还是甘氨酸镁？看懂标签上真正写着什么](https://wellnote.semihlee.com/zh/magnesium-types-comparison/) — 氧化镁、柠檬酸镁和甘氨酸镁在元素镁含量、吸收率、肠胃耐受和价格上各不相同。本文用对比表整理三种常见形态，并附《中国居民膳食营养素参考摄入量（2023版）》与 NIH ODS 的参考值、3步标签核对清单和服用注意事项。 (published 2026-12-30, updated 2026-12-30)
+
+### Español (es)
+
+- [Óxido de magnesio vs. citrato vs. glicinato: qué dice realmente la etiqueta](https://wellnote.semihlee.com/es/magnesium-types-comparison/) — El óxido, el citrato y el glicinato de magnesio difieren en magnesio elemental, absorción, tolerancia digestiva y precio. Una guía para leer la etiqueta con valores de referencia de los NIH ODS, una lista de 3 puntos y notas de horario. (published 2026-12-30, updated 2026-12-30)
+
+## Pages
+
+### 한국어 (ko)
+
+- [웰노트랩 소개 — 편집 원칙과 개인정보 처리방침](https://wellnote.semihlee.com/ko/about/) — 웰노트랩(WellNote Lab)이 성분과 함량, 기준을 정리하는 방식과 편집 원칙, 제휴 고지, 개인정보 처리방침을 안내합니다.
+
+### English (en)
+
+- [About WellNote Lab — Editorial Policy and Privacy Notice](https://wellnote.semihlee.com/en/about/) — How WellNote Lab compares supplement and skincare ingredients, our editorial principles, affiliate disclosure, and privacy notice.
+
+### Türkçe (tr)
+
+- [WellNote Lab Hakkında — Editöryel İlkeler ve Gizlilik Bildirimi](https://wellnote.semihlee.com/tr/about/) — WellNote Lab takviye ve cilt bakımı içeriklerini nasıl karşılaştırır, editöryel ilkelerimiz, satış ortaklığı bildirimi ve gizlilik notu.
+
+### العربية (ar)
+
+- [عن WellNote Lab — السياسة التحريرية وإشعار الخصوصية](https://wellnote.semihlee.com/ar/about/) — كيف يقارن WellNote Lab مكوّنات المكمّلات والعناية بالبشرة، ومبادئنا التحريرية، والإفصاح عن الروابط التسويقية، وإشعار الخصوصية.
+
+### ไทย (th)
+
+- [เกี่ยวกับ WellNote Lab — นโยบายบรรณาธิการและประกาศความเป็นส่วนตัว](https://wellnote.semihlee.com/th/about/) — WellNote Lab เปรียบเทียบส่วนผสมในอาหารเสริมและสกินแคร์อย่างไร หลักการบรรณาธิการ การเปิดเผยลิงก์พันธมิตร และประกาศความเป็นส่วนตัว
+
+### Български (bg)
+
+- [За WellNote Lab — редакционна политика и уведомление за поверителност](https://wellnote.semihlee.com/bg/about/) — Как WellNote Lab сравнява съставки в добавки и продукти за грижа за кожата, нашите редакционни принципи, разкриване на партньорски връзки и уведомление за поверителност.
+
+### Русский (ru)
+
+- [О WellNote Lab — редакционная политика и уведомление о конфиденциальности](https://wellnote.semihlee.com/ru/about/) — Как WellNote Lab сравнивает ингредиенты добавок и средств для ухода за кожей, наши редакционные принципы, раскрытие партнёрских связей и уведомление о конфиденциальности.
+
+### Deutsch (de)
+
+- [Über WellNote Lab — Redaktionelle Leitlinien und Datenschutzhinweis](https://wellnote.semihlee.com/de/about/) — Wie WellNote Lab Inhaltsstoffe von Nahrungsergänzungsmitteln und Hautpflege vergleicht, unsere redaktionellen Grundsätze, Offenlegung von Affiliate-Links und Datenschutzhinweis.
+
+### Français (fr)
+
+- [À propos de WellNote Lab — politique éditoriale et avis de confidentialité](https://wellnote.semihlee.com/fr/about/) — Comment WellNote Lab compare les ingrédients des compléments et des soins de la peau, nos principes éditoriaux, notre déclaration d'affiliation et notre avis de confidentialité.
+
+### Ελληνικά (el)
+
+- [Σχετικά με το WellNote Lab — συντακτική πολιτική και δήλωση απορρήτου](https://wellnote.semihlee.com/el/about/) — Πώς το WellNote Lab συγκρίνει συστατικά συμπληρωμάτων και προϊόντων περιποίησης δέρματος, οι συντακτικές μας αρχές, η γνωστοποίηση συνεργασιών και η δήλωση απορρήτου.
+
+### Polski (pl)
+
+- [O WellNote Lab — zasady redakcyjne i informacja o prywatności](https://wellnote.semihlee.com/pl/about/) — Jak WellNote Lab porównuje składniki suplementów i produktów pielęgnacyjnych, nasze zasady redakcyjne, ujawnienie linków partnerskich i informacja o prywatności.
+
+### Кыргызча (ky)
+
+- [WellNote Lab жөнүндө — Редакциялык саясат жана купуялык эскертүүсү](https://wellnote.semihlee.com/ky/about/) — WellNote Lab кошумчалардын жана тери камкордугунун ингредиенттерин кантип салыштырат, редакциялык принциптер, аффилиаттык эскертүү жана купуялык эскертүүсү.
+
+### 日本語 (ja)
+
+- [WellNote Lab について — 編集方針とプライバシー通知](https://wellnote.semihlee.com/ja/about/) — WellNote Lab がサプリメントやスキンケアの成分をどう比べているか、編集原則、アフィリエイト開示、プライバシー通知。
+
+### 简体中文 (zh)
+
+- [关于 WellNote Lab — 编辑方针与隐私声明](https://wellnote.semihlee.com/zh/about/) — WellNote Lab 如何比较补充剂与护肤成分、我们的编辑原则、联盟链接披露以及隐私声明。
+
+### Español (es)
+
+- [Acerca de WellNote Lab — Política editorial y aviso de privacidad](https://wellnote.semihlee.com/es/about/) — Cómo WellNote Lab compara ingredientes de suplementos y cuidado de la piel, nuestros principios editoriales, divulgación de afiliados y aviso de privacidad.
+
+## Categories
+
+- [영양제 성분 비교 (ko)](https://wellnote.semihlee.com/ko/category/supplement-comparisons/)
+- [복용법·안전 체크 (ko)](https://wellnote.semihlee.com/ko/category/safety-timing/)
+- [스킨·헤어케어 성분 (ko)](https://wellnote.semihlee.com/ko/category/skin-hair/)
+- [Supplement Comparisons (en)](https://wellnote.semihlee.com/en/category/supplement-comparisons/)
+- [Safety & Timing (en)](https://wellnote.semihlee.com/en/category/safety-timing/)
+- [Skin & Hair Ingredients (en)](https://wellnote.semihlee.com/en/category/skin-hair/)
+- [Takviye Karşılaştırmaları (tr)](https://wellnote.semihlee.com/tr/category/supplement-comparisons/)
+- [Güvenlik ve Zamanlama (tr)](https://wellnote.semihlee.com/tr/category/safety-timing/)
+- [Cilt ve Saç İçerikleri (tr)](https://wellnote.semihlee.com/tr/category/skin-hair/)
+- [مقارنات المكمّلات (ar)](https://wellnote.semihlee.com/ar/category/supplement-comparisons/)
+- [السلامة والتوقيت (ar)](https://wellnote.semihlee.com/ar/category/safety-timing/)
+- [مكوّنات العناية بالبشرة والشعر (ar)](https://wellnote.semihlee.com/ar/category/skin-hair/)
+- [เปรียบเทียบอาหารเสริม (th)](https://wellnote.semihlee.com/th/category/supplement-comparisons/)
+- [ความปลอดภัยและเวลารับประทาน (th)](https://wellnote.semihlee.com/th/category/safety-timing/)
+- [ส่วนผสมดูแลผิวและผม (th)](https://wellnote.semihlee.com/th/category/skin-hair/)
+- [Сравнения на добавки (bg)](https://wellnote.semihlee.com/bg/category/supplement-comparisons/)
+- [Безопасност и време (bg)](https://wellnote.semihlee.com/bg/category/safety-timing/)
+- [Съставки за кожа и коса (bg)](https://wellnote.semihlee.com/bg/category/skin-hair/)
+- [Сравнения добавок (ru)](https://wellnote.semihlee.com/ru/category/supplement-comparisons/)
+- [Безопасность и время приёма (ru)](https://wellnote.semihlee.com/ru/category/safety-timing/)
+- [Состав для кожи и волос (ru)](https://wellnote.semihlee.com/ru/category/skin-hair/)
+- [Nahrungsergänzung im Vergleich (de)](https://wellnote.semihlee.com/de/category/supplement-comparisons/)
+- [Sicherheit & Einnahmezeit (de)](https://wellnote.semihlee.com/de/category/safety-timing/)
+- [Haut- & Haar-Inhaltsstoffe (de)](https://wellnote.semihlee.com/de/category/skin-hair/)
+- [Comparatifs de compléments (fr)](https://wellnote.semihlee.com/fr/category/supplement-comparisons/)
+- [Sécurité et moment de prise (fr)](https://wellnote.semihlee.com/fr/category/safety-timing/)
+- [Ingrédients peau et cheveux (fr)](https://wellnote.semihlee.com/fr/category/skin-hair/)
+- [Συγκρίσεις συμπληρωμάτων (el)](https://wellnote.semihlee.com/el/category/supplement-comparisons/)
+- [Ασφάλεια και χρόνος λήψης (el)](https://wellnote.semihlee.com/el/category/safety-timing/)
+- [Συστατικά δέρματος και μαλλιών (el)](https://wellnote.semihlee.com/el/category/skin-hair/)
+- [Porównania suplementów (pl)](https://wellnote.semihlee.com/pl/category/supplement-comparisons/)
+- [Bezpieczeństwo i pora przyjmowania (pl)](https://wellnote.semihlee.com/pl/category/safety-timing/)
+- [Składniki do skóry i włosów (pl)](https://wellnote.semihlee.com/pl/category/skin-hair/)
+- [Кошумчаларды салыштыруу (ky)](https://wellnote.semihlee.com/ky/category/supplement-comparisons/)
+- [Ичүү тартиби жана коопсуздук (ky)](https://wellnote.semihlee.com/ky/category/safety-timing/)
+- [Тери жана чач камкордугунун ингредиенттери (ky)](https://wellnote.semihlee.com/ky/category/skin-hair/)
+- [サプリメント成分比較 (ja)](https://wellnote.semihlee.com/ja/category/supplement-comparisons/)
+- [摂取法・安全チェック (ja)](https://wellnote.semihlee.com/ja/category/safety-timing/)
+- [スキン・ヘアケア成分 (ja)](https://wellnote.semihlee.com/ja/category/skin-hair/)
+- [营养补充剂成分对比 (zh)](https://wellnote.semihlee.com/zh/category/supplement-comparisons/)
+- [服用方法与安全核查 (zh)](https://wellnote.semihlee.com/zh/category/safety-timing/)
+- [护肤与护发成分 (zh)](https://wellnote.semihlee.com/zh/category/skin-hair/)
+- [Comparativa de suplementos (es)](https://wellnote.semihlee.com/es/category/supplement-comparisons/)
+- [Seguridad y horarios (es)](https://wellnote.semihlee.com/es/category/safety-timing/)
+- [Ingredientes de piel y cabello (es)](https://wellnote.semihlee.com/es/category/skin-hair/)

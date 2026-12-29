@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>WellNote Lab — 성분·함량·기준으로 읽는 건강 노트</title>
+    <link>https://wellnote.semihlee.com/</link>
+    <description>영양제·스킨케어·헤어케어 제품을 과장 없이 성분·함량·기준으로 정리합니다. 라벨에서 무엇을 봐야 하는지, 그 숫자가 무엇과 비교되는 숫자인지 함께 확인하세요.</description>
+    <language>ko-KR</language>
+    <atom:link href="https://wellnote.semihlee.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <lastBuildDate>Wed, 30 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <item>
+      <title>마그네슘 종류 비교 — 산화·구연산·글리시네이트, 라벨에서 '진짜 함량'과 형태를 읽는 법</title>
+      <link>https://wellnote.semihlee.com/ko/magnesium-types-comparison/</link>
+      <guid isPermaLink="true">https://wellnote.semihlee.com/ko/magnesium-types-comparison/</guid>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
+      <description>마그네슘은 종류에 따라 원소 마그네슘 함량, 흡수 특성, 위장 부담, 가격이 다릅니다. 산화마그네슘·구연산마그네슘·글리시네이트를 비교표로 정리하고 2025 한국인 영양소 섭취기준·NIH ODS 기준, 라벨 체크리스트 3가지, 복용 시 주의사항까지 확인합니다.</description>
+      <category>마그네슘</category>
+      <category>마그네슘 종류</category>
+      <category>산화마그네슘</category>
+      <category>구연산마그네슘</category>
+      <category>마그네슘 글리시네이트</category>
+      <category>영양제 성분 비교</category>
+    </item>
+  </channel>
+</rss>

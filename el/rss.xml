@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>WellNote Lab — Συμπληρώματα και περιποίηση δέρματος με συστατικό και δόση</title>
+    <link>https://wellnote.semihlee.com/el/</link>
+    <description>Κατανοητές συγκρίσεις συμπληρωμάτων και προϊόντων περιποίησης δέρματος και μαλλιών: τι να κοιτάς στην ετικέτα, τι σημαίνουν οι αριθμοί και με ποια τιμή αναφοράς να τους συγκρίνεις.</description>
+    <language>el-GR</language>
+    <atom:link href="https://wellnote.semihlee.com/el/rss.xml" rel="self" type="application/rss+xml"/>
+    <lastBuildDate>Wed, 30 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <item>
+      <title>Οξείδιο, κιτρικό ή γλυκινικό μαγνήσιο: τι λέει πραγματικά η ετικέτα</title>
+      <link>https://wellnote.semihlee.com/el/magnesium-types-comparison/</link>
+      <guid isPermaLink="true">https://wellnote.semihlee.com/el/magnesium-types-comparison/</guid>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
+      <description>Το οξείδιο, το κιτρικό και το γλυκινικό μαγνήσιο διαφέρουν σε περιεκτικότητα στοιχειακού μαγνησίου, απορρόφηση, γαστρική ανεκτικότητα και τιμή. Οδηγός με τιμές αναφοράς NIH ODS και EFSA, λίστα ελέγχου 3 σημείων και σημειώσεις για τον χρόνο λήψης.</description>
+      <category>μαγνήσιο</category>
+      <category>οξείδιο μαγνησίου</category>
+      <category>κιτρικό μαγνήσιο</category>
+      <category>γλυκινικό μαγνήσιο</category>
+      <category>ετικέτα συμπληρώματος</category>
+      <category>σύγκριση συμπληρωμάτων</category>
+    </item>
+  </channel>
+</rss>

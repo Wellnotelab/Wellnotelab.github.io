@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>WellNote Lab — Добавки и грижа за кожата по съставка и доза</title>
+    <link>https://wellnote.semihlee.com/bg/</link>
+    <description>Разбираеми сравнения на добавки, грижа за кожата и косата: какво да гледате на етикета, какво означават числата и с коя референтна стойност да ги сравнявате.</description>
+    <language>bg-BG</language>
+    <atom:link href="https://wellnote.semihlee.com/bg/rss.xml" rel="self" type="application/rss+xml"/>
+    <lastBuildDate>Wed, 30 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <item>
+      <title>Магнезиев оксид, цитрат или глицинат? Какво всъщност казва етикетът</title>
+      <link>https://wellnote.semihlee.com/bg/magnesium-types-comparison/</link>
+      <guid isPermaLink="true">https://wellnote.semihlee.com/bg/magnesium-types-comparison/</guid>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
+      <description>Магнезиевият оксид, цитрат и глицинат се различават по елементарно съдържание, усвояване, толерантност към стомаха и цена. Ръководство с референтните стойности на NIH ODS и EFSA, контролен списък от 3 точки и бележки за времето на приемане.</description>
+      <category>магнезий</category>
+      <category>магнезиев оксид</category>
+      <category>магнезиев цитрат</category>
+      <category>магнезиев глицинат</category>
+      <category>етикет на добавка</category>
+      <category>сравнение на добавки</category>
+    </item>
+  </channel>
+</rss>

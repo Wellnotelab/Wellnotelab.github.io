@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>WellNote Lab — อาหารเสริมและสกินแคร์ อ่านจากส่วนผสมและปริมาณ</title>
+    <link>https://wellnote.semihlee.com/th/</link>
+    <description>บทความเปรียบเทียบอาหารเสริม สกินแคร์ และผลิตภัณฑ์ดูแลผมแบบเข้าใจง่าย: ฉลากบอกอะไร ตัวเลขหมายถึงอะไร และควรเทียบกับค่าใด</description>
+    <language>th-TH</language>
+    <atom:link href="https://wellnote.semihlee.com/th/rss.xml" rel="self" type="application/rss+xml"/>
+    <lastBuildDate>Wed, 30 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <item>
+      <title>แมกนีเซียมออกไซด์ vs ซิเตรต vs ไกลซิเนต — ฉลากบอกอะไรจริง ๆ</title>
+      <link>https://wellnote.semihlee.com/th/magnesium-types-comparison/</link>
+      <guid isPermaLink="true">https://wellnote.semihlee.com/th/magnesium-types-comparison/</guid>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
+      <description>แมกนีเซียมออกไซด์ ซิเตรต และไกลซิเนต ต่างกันทั้งปริมาณแมกนีเซียมธาตุจริง การดูดซึม ความทนทานต่อกระเพาะ และราคา คู่มืออ่านฉลากพร้อมค่าอ้างอิง NIH ODS เกณฑ์ของไทยและสากล เช็กลิสต์ 3 ข้อ และข้อควรระวังเรื่องเวลา</description>
+      <category>แมกนีเซียม</category>
+      <category>แมกนีเซียมออกไซด์</category>
+      <category>แมกนีเซียมซิเตรต</category>
+      <category>แมกนีเซียมไกลซิเนต</category>
+      <category>ฉลากอาหารเสริม</category>
+      <category>เปรียบเทียบอาหารเสริม</category>
+    </item>
+  </channel>
+</rss>

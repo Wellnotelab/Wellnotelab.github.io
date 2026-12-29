@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>WellNote Lab — Compléments et soins de la peau par ingrédient et par dose</title>
+    <link>https://wellnote.semihlee.com/fr/</link>
+    <description>Des comparatifs clairs de compléments et de soins de la peau et des cheveux : quoi regarder sur l'étiquette, ce que signifient les chiffres et à quelle valeur de référence les comparer.</description>
+    <language>fr-FR</language>
+    <atom:link href="https://wellnote.semihlee.com/fr/rss.xml" rel="self" type="application/rss+xml"/>
+    <lastBuildDate>Wed, 30 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <item>
+      <title>Oxyde, citrate ou glycinate de magnésium : ce que l'étiquette dit vraiment</title>
+      <link>https://wellnote.semihlee.com/fr/magnesium-types-comparison/</link>
+      <guid isPermaLink="true">https://wellnote.semihlee.com/fr/magnesium-types-comparison/</guid>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
+      <description>Oxyde, citrate et glycinate de magnésium diffèrent par leur teneur en magnésium élémentaire, leur absorption, leur tolérance digestive et leur prix. Un guide avec les valeurs de référence NIH ODS et EFSA, une liste de contrôle en 3 points et des repères sur l'heure de prise.</description>
+      <category>magnésium</category>
+      <category>oxyde de magnésium</category>
+      <category>citrate de magnésium</category>
+      <category>glycinate de magnésium</category>
+      <category>étiquette de complément</category>
+      <category>comparaison de compléments</category>
+    </item>
+  </channel>
+</rss>
