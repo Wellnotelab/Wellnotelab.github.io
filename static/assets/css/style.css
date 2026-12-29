@@ -336,6 +336,7 @@ p {
   font-weight: 700;
   margin: 0 0 1.1rem;
   letter-spacing: -0.02em;
+  text-wrap: balance;
 }
 
 .hero-desc {
@@ -828,6 +829,7 @@ p {
   line-height: 1.28;
   letter-spacing: -0.02em;
   margin: 0 0 0.85rem;
+  text-wrap: balance;
 }
 
 .post-lead {

@@ -43,7 +43,7 @@ Under U.S. rules, the Supplement Facts panel must declare **elemental magnesium*
 | Price | Lowest | Mid-range | Highest per mg of elemental magnesium |
 | A reasonable fit if… | You want the lowest cost per milligram, or you tend toward constipation | You want a balance of price and absorption | You have a sensitive stomach or prefer fewer, gentler servings |
 
-* Elemental percentages are rough figures calculated from chemical formulas and standard atomic weights. Hydration state and raw-material specs can shift them, so the product's Supplement Facts line is the final word.
+**Note:** Elemental percentages are rough figures calculated from chemical formulas and standard atomic weights. Hydration state and raw-material specs can shift them, so the product's Supplement Facts line is the final word.
 
 ### Magnesium oxide: cheapest per milligram, least absorbable
 
