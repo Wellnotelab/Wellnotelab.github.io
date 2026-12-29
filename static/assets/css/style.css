@@ -116,6 +116,10 @@ p {
   color: #fff;
 }
 
+.nowrap {
+  white-space: nowrap;
+}
+
 .reading-progress {
   position: fixed;
   inset: 0 auto auto 0;

@@ -70,7 +70,7 @@ STRINGS: dict[str, dict] = {
         "about": "소개",
         "breadcrumb": "현재 위치",
         "hero_eyebrow": "WellNote Lab · 웰노트랩",
-        "hero_title": "성분과 함량, 기준으로 읽는 건강 노트",
+        "hero_title": "성분과 함량, 기준으로 읽는 <span class=\"nowrap\">건강 노트</span>",
         "hero_desc": "영양제·스킨케어·헤어케어 제품을 과장 없이 성분·함량·기준으로 정리합니다. 라벨에서 무엇을 봐야 하는지, 그 숫자가 무엇과 비교되는 숫자인지 함께 확인하세요.",
         "hero_cta": "1호 글 읽기",
         "hero_cta2": "웰노트랩 소개",
