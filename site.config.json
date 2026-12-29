@@ -12,7 +12,16 @@
     "tr",
     "ar",
     "th",
-    "bg"
+    "bg",
+    "ru",
+    "de",
+    "fr",
+    "el",
+    "pl",
+    "ky",
+    "ja",
+    "zh",
+    "es"
   ],
   "brand": "WellNote Lab",
   "brand_ko": "웰노트랩",
@@ -55,6 +64,42 @@
       "bg": {
         "name": "Сравнения на добавки",
         "description": "Еднакви на вид добавки се различават по форма, елементарна доза и цена. Показваме как да четете етикета и да сравнявате."
+      },
+      "ru": {
+        "name": "Сравнения добавок",
+        "description": "Похожие на вид добавки различаются формой, дозой элементного вещества и ценой. Разбираем, как читать этикетку и сравнивать варианты."
+      },
+      "de": {
+        "name": "Nahrungsergänzung im Vergleich",
+        "description": "Ähnlich aussehende Ergänzungsmittel unterscheiden sich in Form, Elementardosis und Preis. Wir erklären, wie man das Etikett liest und Optionen vergleicht."
+      },
+      "fr": {
+        "name": "Comparatifs de compléments",
+        "description": "Des compléments en apparence similaires diffèrent par leur forme, leur dose élémentaire et leur prix. Nous détaillons comment lire l'étiquette et comparer les options."
+      },
+      "el": {
+        "name": "Συγκρίσεις συμπληρωμάτων",
+        "description": "Συμπληρώματα που μοιάζουν διαφέρουν σε μορφή, δόση στοιχειακού και τιμή. Αναλύουμε πώς να διαβάζεις την ετικέτα και να συγκρίνεις επιλογές."
+      },
+      "pl": {
+        "name": "Porównania suplementów",
+        "description": "Podobnie wyglądające suplementy różnią się formą, dawką elementarną i ceną. Pokazujemy, jak czytać etykietę i porównywać opcje."
+      },
+      "ky": {
+        "name": "Кошумчаларды салыштыруу",
+        "description": "Окшош көрүнгөн кошумчалар формасы, элементардык дозасы жана баасы боюнча айырмаланат. Этикетканы кантип окууну жана варианттарды салыштырууну түшүндүрөбүз."
+      },
+      "ja": {
+        "name": "サプリメント成分比較",
+        "description": "似ているようで異なるサプリメントも、原料・含有量・形態が違います。ラベルの読み方と選び方を整理します。"
+      },
+      "zh": {
+        "name": "营养补充剂成分对比",
+        "description": "看起来相似的补充剂，原料、含量和形态各不相同。我们整理看标签的方法和如何选择。"
+      },
+      "es": {
+        "name": "Comparativa de suplementos",
+        "description": "Suplementos que parecen iguales difieren en forma, dosis elemental y precio. Te explicamos cómo leer la etiqueta y comparar opciones."
       }
     },
     {
@@ -82,6 +127,42 @@
       "bg": {
         "name": "Безопасност и време",
         "description": "Какво, кога и от какво да отделяте: горни граници, интервали и взаимодействия."
+      },
+      "ru": {
+        "name": "Безопасность и время приёма",
+        "description": "Что принимать, когда и с чем разносить: верхние границы, интервалы и взаимодействия."
+      },
+      "de": {
+        "name": "Sicherheit & Einnahmezeit",
+        "description": "Was, wann und wovon getrennt einnehmen: Obergrenzen, Abstände und Wechselwirkungen."
+      },
+      "fr": {
+        "name": "Sécurité et moment de prise",
+        "description": "Quoi prendre, quand, et de quoi l'espacer : limites supérieures, intervalles et interactions."
+      },
+      "el": {
+        "name": "Ασφάλεια και χρόνος λήψης",
+        "description": "Τι να παίρνεις, πότε και από τι να το χωρίζεις: ανώτατα όρια, αποστάσεις και αλληλεπιδράσεις."
+      },
+      "pl": {
+        "name": "Bezpieczeństwo i pora przyjmowania",
+        "description": "Co przyjmować, kiedy i od czego oddzielać: górne granice, odstępy i interakcje."
+      },
+      "ky": {
+        "name": "Ичүү тартиби жана коопсуздук",
+        "description": "Эмнени качан, эмнеден ажыратып ичүү керек: жогорку чектер, убакыт аралыгы жана өз ара аракеттер."
+      },
+      "ja": {
+        "name": "摂取法・安全チェック",
+        "description": "何をいつ、何と時間をあけて摂るか。耐容上限量・時間間隔・相互作用を確認します。"
+      },
+      "zh": {
+        "name": "服用方法与安全核查",
+        "description": "吃什么、什么时候吃、和什么错开：摄入上限、时间间隔和相互作用。"
+      },
+      "es": {
+        "name": "Seguridad y horarios",
+        "description": "Qué tomar, cuándo y de qué separarlo: límites superiores, intervalos e interacciones."
       }
     },
     {
@@ -109,6 +190,42 @@
       "bg": {
         "name": "Съставки за кожа и коса",
         "description": "Локални и перорални съставки, сравнени по едни и същи ясни критерии."
+      },
+      "ru": {
+        "name": "Состав для кожи и волос",
+        "description": "Косметические и пероральные средства сравниваются по одним и тем же простым критериям."
+      },
+      "de": {
+        "name": "Haut- & Haar-Inhaltsstoffe",
+        "description": "Topische und orale Inhaltsstoffe, verglichen nach denselben verständlichen Kriterien."
+      },
+      "fr": {
+        "name": "Ingrédients peau et cheveux",
+        "description": "Ingrédients topiques et oraux comparés selon les mêmes critères simples."
+      },
+      "el": {
+        "name": "Συστατικά δέρματος και μαλλιών",
+        "description": "Τοπικά και από του στόματος συστατικά, συγκριμένα με τα ίδια απλά κριτήρια."
+      },
+      "pl": {
+        "name": "Składniki do skóry i włosów",
+        "description": "Składniki miejscowe i doustne porównywane według tych samych prostych kryteriów."
+      },
+      "ky": {
+        "name": "Тери жана чач камкордугунун ингредиенттери",
+        "description": "Сырттан сүйкөлүүчү жана ичилүүчү ингредиенттерди бирдей, түшүнүктүү критерийлер менен салыштырабыз."
+      },
+      "ja": {
+        "name": "スキン・ヘアケア成分",
+        "description": "塗る製品と飲む製品の成分を同じ基準で比較します。"
+      },
+      "zh": {
+        "name": "护肤与护发成分",
+        "description": "用同一套标准比较外用与口服产品的成分。"
+      },
+      "es": {
+        "name": "Ingredientes de piel y cabello",
+        "description": "Ingredientes tópicos y orales comparados con los mismos criterios claros."
       }
     }
   ]
