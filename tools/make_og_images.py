@@ -176,6 +176,25 @@ def main():
         serif_font=LATIN_SERIF_BOLD,
         title_size=58,
     )
+    make_card(
+        "rtg-omega-3-vs-regular-ko.png",
+        label="Ω3",
+        label_sub="Omega-3 · TG · EE · rTG",
+        eyebrow="영양제 성분 비교",
+        title="rTG 오메가3 vs 일반 오메가3",
+        subtitle="TG · EE · rTG 형태와 라벨에서 EPA·DHA 진짜 함량 읽기",
+        title_size=62,
+    )
+    make_card(
+        "rtg-omega-3-vs-regular-en.png",
+        label="Ω3",
+        label_sub="Omega-3 · TG · EE · rTG",
+        eyebrow="Supplement Comparisons",
+        title="rTG Omega-3 vs. Regular Fish Oil",
+        subtitle="TG, EE, and rTG forms — and the real EPA + DHA dose",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=54,
+    )
 
 
 def main_extra_languages():
@@ -221,6 +240,26 @@ def main_extra_languages():
         serif_font=LATIN_SERIF_BOLD,
         title_size=52,
     )
+    make_card(
+        "rtg-omega-3-vs-regular-tr.png",
+        label="Ω3",
+        label_sub="Omega-3 · TG · EE · rTG",
+        eyebrow="Takviye Karşılaştırmaları",
+        title="rTG Omega-3 mü, normal balık yağı mı?",
+        subtitle="TG, EE ve rTG formları ve etiketteki gerçek EPA + DHA",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=48,
+    )
+    make_card(
+        "rtg-omega-3-vs-regular-bg.png",
+        label="Ω3",
+        label_sub="Омега-3 · TG · EE · rTG",
+        eyebrow="Сравнения на добавки",
+        title="rTG омега-3 или обикновено рибено масло",
+        subtitle="Форми TG, EE, rTG и реалното EPA + DHA на етикета",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=44,
+    )
     # Arabic and Thai have no installed display font for Pillow: reuse the English card.
     shutil.copyfile(OUT_DIR / "default-en.png", OUT_DIR / "default-ar.png")
     shutil.copyfile(OUT_DIR / "default-en.png", OUT_DIR / "default-th.png")
@@ -231,6 +270,14 @@ def main_extra_languages():
     shutil.copyfile(
         OUT_DIR / "magnesium-types-comparison-en.png",
         OUT_DIR / "magnesium-types-comparison-th.png",
+    )
+    shutil.copyfile(
+        OUT_DIR / "rtg-omega-3-vs-regular-en.png",
+        OUT_DIR / "rtg-omega-3-vs-regular-ar.png",
+    )
+    shutil.copyfile(
+        OUT_DIR / "rtg-omega-3-vs-regular-en.png",
+        OUT_DIR / "rtg-omega-3-vs-regular-th.png",
     )
     print("copied en cards for ar/th")
 

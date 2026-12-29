@@ -61,6 +61,7 @@ for _lang in LANGS:
     REQUIRED += [
         f"{_home}index.html",
         f"{_lang}/magnesium-types-comparison/index.html",
+        f"{_lang}/rtg-omega-3-vs-regular/index.html",
         f"{_lang}/about/index.html",
         f"{_lang}/category/supplement-comparisons/index.html",
         rss_path(_lang).lstrip("/"),
