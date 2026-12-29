@@ -41,6 +41,7 @@ CJK_SANS = "/usr/share/fonts/pickle-hwp/NotoSansCJKkr-Regular.ttf"
 CJK_SERIF = "/usr/share/fonts/pickle-hwp/NotoSerifCJKkr-Regular.ttf"
 LATIN_SANS_BOLD = "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf"
 LATIN_SERIF_BOLD = "/usr/share/fonts/truetype/liberation/LiberationSerif-Bold.ttf"
+LATIN_SANS_REGULAR = "/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf"
 
 
 def font(path: str, size: int) -> ImageFont.FreeTypeFont:
@@ -82,6 +83,7 @@ def make_card(
     serif_font=CJK_SERIF,
     title_size=64,
     kicker: str = "WELLNOTE LAB",
+    sub_font=CJK_SANS,
 ):
     img = Image.new("RGB", (W, H), BG)
     d = ImageDraw.Draw(img)
@@ -105,7 +107,7 @@ def make_card(
 
     f_label = font(serif_font, 150)
     d.text((42, 128), label, font=f_label, fill=(255, 255, 255), stroke_width=1, stroke_fill=(255, 255, 255))
-    f_sub = font(CJK_SANS, 24)
+    f_sub = font(sub_font, 24)
     d.text((52, 372), label_sub, font=f_sub, fill=(214, 232, 226))
 
     # Small rule + site url at panel bottom
@@ -127,7 +129,7 @@ def make_card(
     y = draw_lines(d, title_lines, f_title, rx, y, INK, line_height, bold_stroke=1 if serif_font == CJK_SERIF else 0)
 
     if subtitle:
-        f_subtitle = font(CJK_SANS, 28)
+        f_subtitle = font(sub_font, 28)
         sub_lines = wrap(d, subtitle, f_subtitle, rw)
         y += 14
         draw_lines(d, sub_lines, f_subtitle, rx, y, MUTED, 42)
@@ -195,6 +197,25 @@ def main():
         serif_font=LATIN_SERIF_BOLD,
         title_size=54,
     )
+    make_card(
+        "supplement-timing-empty-stomach-vs-with-food-ko.png",
+        label="24h",
+        label_sub="공복 · 식후 · 간격",
+        eyebrow="복용법·안전 체크",
+        title="영양제 공복 vs 식후 복용 시간표",
+        subtitle="지용성·수용성 구분과 함께 먹으면 주의할 조합",
+        title_size=58,
+    )
+    make_card(
+        "supplement-timing-empty-stomach-vs-with-food-en.png",
+        label="24h",
+        label_sub="Empty stomach · With food",
+        eyebrow="Safety & Timing",
+        title="Supplement Timing: Empty Stomach vs. With Food",
+        subtitle="Fat- vs. water-soluble vitamins, and what to keep apart",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=50,
+    )
 
 
 def main_extra_languages():
@@ -260,6 +281,27 @@ def main_extra_languages():
         serif_font=LATIN_SERIF_BOLD,
         title_size=44,
     )
+    make_card(
+        "supplement-timing-empty-stomach-vs-with-food-tr.png",
+        label="24h",
+        label_sub="Aç karnına · Yemekle · Ara",
+        eyebrow="Güvenlik ve Zamanlama",
+        title="Takviye zamanlaması: aç karnına mı, tok mu?",
+        subtitle="Yağda ve suda çözünen vitaminler, ayrı tutulacak kombinasyonlar",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=46,
+        sub_font=LATIN_SANS_REGULAR,
+    )
+    make_card(
+        "supplement-timing-empty-stomach-vs-with-food-bg.png",
+        label="24h",
+        label_sub="Празен стомах · С храна",
+        eyebrow="Безопасност и време",
+        title="Кога да приемаме добавки: на празен стомах или с храна?",
+        subtitle="Мастно- и водноразтворими витамини и какво да разделяме",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=44,
+    )
     # Arabic and Thai have no installed display font for Pillow: reuse the English card.
     shutil.copyfile(OUT_DIR / "default-en.png", OUT_DIR / "default-ar.png")
     shutil.copyfile(OUT_DIR / "default-en.png", OUT_DIR / "default-th.png")
@@ -278,6 +320,14 @@ def main_extra_languages():
     shutil.copyfile(
         OUT_DIR / "rtg-omega-3-vs-regular-en.png",
         OUT_DIR / "rtg-omega-3-vs-regular-th.png",
+    )
+    shutil.copyfile(
+        OUT_DIR / "supplement-timing-empty-stomach-vs-with-food-en.png",
+        OUT_DIR / "supplement-timing-empty-stomach-vs-with-food-ar.png",
+    )
+    shutil.copyfile(
+        OUT_DIR / "supplement-timing-empty-stomach-vs-with-food-en.png",
+        OUT_DIR / "supplement-timing-empty-stomach-vs-with-food-th.png",
     )
     print("copied en cards for ar/th")
 
