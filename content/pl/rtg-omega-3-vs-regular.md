@@ -25,6 +25,8 @@ Ten przewodnik stawia na jednej płaszczyźnie trzy rzeczy warte sprawdzenia —
 > - **Świeżość**: wskaźnik utlenienia TOTOX (2 × liczba nadtlenkowa + liczba p-anizydynowa) ma limit **26 lub mniej** zarówno w monografii GOED, jak i w normach koreańskich. Szukaj niezależnego badania, np. IFOS, pojedynczo pakowanych blistrów (PTP) i rozsądnej daty ważności.
 > - **Bezpieczeństwo**: jeśli przyjmujesz leki przeciwzakrzepowe, przeciwpłytkowe lub na ciśnienie, poradź się lekarza. EFSA i FDA uznają łączną dawkę EPA + DHA do **5 g/dzień** za bezpieczną u dorosłych, a NIH ODS zaznacza, że w dwóch dużych badaniach z 4 g/dzień przez kilka lat zaobserwowano niewielki wzrost ryzyka migotania przedsionków u osób z chorobą sercowo-naczyniową lub wysokim ryzykiem.
 
+![Ręcznie rysowana ilustracja tuszem: łańcuchy kwasów tłuszczowych omega-3 i kropla tranu](/assets/img/art/omega3-chem.webp)
+
 ## „1 000 mg oleju rybnego” to nie 1 000 mg omega-3
 
 Olej rybny nie jest czystym EPA i DHA. Zawiera też inne kwasy tłuszczowe, a niektóre etykiety liczą nawet masę kapsułki. Biuro ds. Suplementów Diety amerykańskich Narodowych Instytutów Zdrowia (NIH ODS) opisuje typowy suplement tak:

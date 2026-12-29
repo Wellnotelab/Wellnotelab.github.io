@@ -24,6 +24,8 @@ Here is the catch: most of those bottles lead with a single big number, like **"
 > - **Magnesium citrate**: a solid middle ground (~16%, anhydrous). Absorbs well; larger doses can have an osmotic laxative effect, so start small and split doses.
 > - **Magnesium glycinate (bisglycinate)**: gentle reputation and usually well tolerated (~14%), but pricier per milligram of elemental magnesium. Check the elemental amount, not the compound weight.
 
+![Hand-drawn pen-and-ink illustration of a mineral sphere framed by botanical leaves](/assets/img/art/magnesium-chem.webp)
+
 ## The number on the front is not the dose you think it is
 
 Magnesium in a supplement is never bare metal. It is a **compound** — magnesium attached to oxygen, citric acid, glycine, or another partner molecule. That creates two very different numbers on the same label:

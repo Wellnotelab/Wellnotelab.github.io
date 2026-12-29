@@ -1,0 +1,12 @@
+# WellNote Lab signature pen-and-ink illustrations
+
+Approved "WellNote Lab hand-drawn pen-and-ink" artwork, one per published guide.
+Original PNGs live in the workspace at `downloads/wellnote_style_*.png`.
+These WebP plates are cropped to the ink area (keeping warm ivory margins),
+capped at 1200 px wide, and referenced from the article body right after the
+summary callout in every language.
+
+- `magnesium-chem.webp` — Post 1 (`magnesium-types-comparison`)
+- `omega3-chem.webp` — Post 2 (`rtg-omega-3-vs-regular`)
+- `timing-sketch.webp` — Post 3 (`supplement-timing-empty-stomach-vs-with-food`)
+- `niacinamide-vitc-chem.webp` — Post 4 (`niacinamide-vs-vitamin-c-order`)

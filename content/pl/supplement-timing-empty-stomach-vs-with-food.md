@@ -26,6 +26,8 @@ Ten przewodnik, oparty na NIH Office of Dietary Supplements (ODS) i MedlinePlus,
 > - **Połączenia, w których liczy się odstęp**: żelazo, wapń, cynk i magnez mogą zmniejszać wchłanianie leków na receptę, takich jak antybiotyki (chinolony, tetracykliny), leki na osteoporozę i hormon tarczycy. Jeśli przyjmujesz leki na receptę, omów wszystkie naraz z farmaceutą.
 > - **Siła dowodów**: witaminy rozpuszczalne w tłuszczach i omega-3 z posiłkiem, węglan wapnia z jedzeniem, wapń w dawkach do 500 mg i odstępy dla żelaza mają stosunkowo mocne podstawy. Witaminy z grupy B rano i magnez przed snem „na sen” są bliższe **przyzwyczajeniu i osobistym preferencjom**.
 
+![Ręcznie rysowana ilustracja tuszem: słońce, miska śniadaniowa, kapsułki i półksiężyc](/assets/img/art/timing-sketch.webp)
+
 ## Czas przyjmowania wynika z trzech rzeczy: tłuszczu, komfortu żołądka i odstępu
 
 Są trzy powody, by dbać o porę przyjęcia suplementu.

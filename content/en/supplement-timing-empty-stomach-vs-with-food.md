@@ -26,6 +26,8 @@ Drawing on the NIH Office of Dietary Supplements (ODS) and MedlinePlus, this gui
 > - **Spacing matters for these combinations**: iron, calcium, zinc, and magnesium can reduce the absorption of prescription medicines such as antibiotics (quinolones, tetracyclines), osteoporosis drugs, and thyroid hormone. If you take a prescription medicine, check all of them with a pharmacist once.
 > - **Strength of evidence**: fat-soluble vitamins and omega-3 with fat; calcium carbonate with food; calcium in ≤500 mg doses; and iron spacing are relatively well supported. B vitamins in the morning and magnesium at bedtime "for sleep" are closer to **habit and personal preference**.
 
+![Hand-drawn pen-and-ink illustration of a sun, breakfast bowl, capsules, and a crescent moon](/assets/img/art/timing-sketch.webp)
+
 ## Timing comes down to three things: fat, stomach comfort, and spacing
 
 There are three reasons to care when you take a supplement.

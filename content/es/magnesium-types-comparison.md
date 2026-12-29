@@ -24,6 +24,8 @@ Aquí está la trampa: la mayoría de esos frascos destacan un solo número gran
 > - **Citrato de magnesio**: un buen punto medio (~16%, anhidro). Se absorbe bien; en dosis grandes puede tener efecto laxante osmótico, así que empieza con poco y reparte las tomas.
 > - **Glicinato de magnesio (bisglicinato)**: fama de suave y por lo general bien tolerado (~14%), pero más caro por miligramo de magnesio elemental. Fíjate en el magnesio elemental, no en el peso del compuesto.
 
+![Ilustración a tinta dibujada a mano de una esfera mineral rodeada de hojas](/assets/img/art/magnesium-chem.webp)
+
 ## El número del frontal no es la dosis que crees
 
 El magnesio de un suplemento nunca es metal desnudo. Es un **compuesto**: magnesio unido a oxígeno, ácido cítrico, glicina u otra molécula compañera. Eso da lugar a dos cifras muy distintas en la misma etiqueta:

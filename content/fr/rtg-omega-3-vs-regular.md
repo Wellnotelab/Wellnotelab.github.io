@@ -25,6 +25,8 @@ Ce guide met sur un même pied trois éléments à vérifier — **la forme (TG,
 > - **Fraîcheur** : le score d'oxydation TOTOX (2 × indice de peroxyde + indice p-anisidine) a une limite de **26 ou moins** dans le monographe volontaire GOED comme dans les normes coréennes. Cherchez un test tiers tel qu'IFOS, un conditionnement blister individuel (PTP) et une date de péremption raisonnable.
 > - **Sécurité** : si vous prenez des anticoagulants, des antiagrégants ou des médicaments pour la tension, demandez conseil à un professionnel. L'EFSA et la FDA considèrent qu'un total d'EPA + DHA jusqu'à **5 g/jour** est sûr chez l'adulte, tandis que le NIH ODS note que deux grands essais à 4 g/jour pendant des années ont observé une légère augmentation du risque de fibrillation atriale chez les personnes atteintes ou à haut risque de maladie cardiovasculaire.
 
+![Illustration à l'encre dessinée à la main : chaînes d'acides gras oméga-3 et goutte d'huile de poisson](/assets/img/art/omega3-chem.webp)
+
 ## « 1 000 mg d'huile de poisson » ne fait pas 1 000 mg d'oméga-3
 
 L'huile de poisson n'est pas de l'EPA et du DHA purs. Elle contient d'autres acides gras, et certaines étiquettes incluent même le poids de la gélule. L'Office of Dietary Supplements des National Institutes of Health américains (NIH ODS) décrit ainsi un complément typique :

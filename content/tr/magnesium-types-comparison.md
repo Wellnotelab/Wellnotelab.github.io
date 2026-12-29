@@ -24,6 +24,8 @@ Magnezyum vücutta 300'den fazla enzim sisteminde yer alır: enerji üretimi, ka
 > - **Magnezyum sitrat**: dengeli bir orta yol (~%16, susuz form). İyi emilir; yüksek dozlarda ozmotik laksatif etki yapabilir, bu yüzden küçük başlayıp dozu bölün.
 > - **Magnezyum glisinat (bisglisinat)**: genellikle mide dostu ve iyi tolere edilir (~%14), ancak elementel magnezyum başına daha pahalıdır. Bileşik ağırlığına değil, elementel magnezyum miktarına bakın.
 
+![Bitkisel yapraklarla çevrili mineral küresini gösteren el çizimi mürekkep illüstrasyon](/assets/img/art/magnesium-chem.webp)
+
 ## Ön yüzdeki sayı, düşündüğünüz doz değil
 
 Takviyedeki magnezyum asla çıplak metal değildir. Oksijene, sitrik asite, glisine ya da başka bir eş moleküle bağlı bir **bileşiktir**. Bu da aynı etikette iki çok farklı sayı doğurur:

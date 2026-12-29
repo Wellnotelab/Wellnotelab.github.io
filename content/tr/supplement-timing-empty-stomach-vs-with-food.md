@@ -26,6 +26,8 @@ Bu rehber, NIH Diyet Takviyeleri Ofisi (ODS) ve MedlinePlus gibi güvenilir kayn
 > - **Ara gerektiren kombinasyonlar**: demir, kalsiyum, çinko ve magnezyum; antibiyotik (kinolon, tetrasiklin), osteoporoz ilaçları ve tiroid hormonu gibi reçeteli ilaçların emilimini azaltabilir. Reçeteli ilacınız varsa hepsini bir eczacıyla bir kez gözden geçirin.
 > - **Kanıt gücü**: yağda çözünen vitaminler ve omega-3'ün yemekle alınması, kalsiyum karbonatın yemekle alınması, kalsiyumun 500 mg bölünmesi ve demir araları nispeten güçlü kanıtlıdır. B vitamininin sabah alınması ve magnezyumun "uyku için" yatmadan önce alınması ise **alışkanlık ve kişisel tercihe** daha yakındır.
 
+![Güneş, kahvaltı kasesi, kapsüller ve hilali gösteren el çizimi mürekkep illüstrasyon](/assets/img/art/timing-sketch.webp)
+
 ## Zamanlamayı belirleyen üç şey: yağ, mide rahatlığı ve ara
 
 Bir takviyeyi ne zaman alacağınızı üç nedenle önemsersiniz.

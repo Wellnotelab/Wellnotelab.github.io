@@ -26,6 +26,8 @@ Dieser Leitfaden ordnet nach Angaben des NIH Office of Dietary Supplements (ODS)
 > - **Kombinationen, bei denen der Abstand zählt**: Eisen, Calcium, Zink und Magnesium können die Aufnahme von verschriebenen Medikamenten wie Antibiotika (Chinolone, Tetracycline), Osteoporosemedikamenten und Schilddrüsenhormon senken. Wenn Sie verschriebene Medikamente nehmen, lassen Sie alle einmal zusammen von einer Apotheke prüfen.
 > - **Beweislage**: Fettlösliche Vitamine und Omega-3 zum Essen, Calciumcarbonat zum Essen, Calcium in Dosen bis 500 mg und die Abstände für Eisen sind vergleichsweise gut belegt. B-Vitamine morgens und Magnesium vor dem Schlafengehen „für den Schlaf“ sind näher an **Gewohnheit und persönlicher Vorliebe**.
 
+![Handgezeichnete Tuscheillustration von Sonne, Frühstücksschale, Kapseln und Mondsichel](/assets/img/art/timing-sketch.webp)
+
 ## Die Einnahmezeit bestimmen drei Dinge: Fett, Magenkomfort und Abstand
 
 Es gibt drei Gründe, auf die Einnahmezeit einer Ergänzung zu achten.

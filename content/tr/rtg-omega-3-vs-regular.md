@@ -25,6 +25,8 @@ Bu rehber, omega-3 seçerken bakmaya değer üç şeyi — **form (TG, EE, rTG),
 > - **Tazelik**: Oksidasyon puanı TOTOX (2 × peroksit değeri + p-anisidin değeri), hem GOED monografında hem Kore standartlarında **26 veya altı** olarak sınırlandırılır. IFOS gibi bağımsız testler, tek tek blister ambalaj (PTP) ve makul bir son kullanma tarihi arayın.
 > - **Güvenlik**: Antikoagülan, antiplatelet veya tansiyon ilacı kullanıyorsanız hekiminize danışın. EFSA ve FDA, yetişkinlerde toplam EPA + DHA'nın **günde 5 g'a** kadar güvenli olduğunu değerlendirir; NIH ODS ise yıllarca 4 g/gün kullanılan iki büyük çalışmada kalp-damar hastalığı olan ya da yüksek riskli kişilerde atriyal fibrilasyon riskinin hafifçe arttığını not eder.
 
+![Omega-3 yağ asidi zincirlerini ve balık yağı damlasını gösteren el çizimi mürekkep illüstrasyon](/assets/img/art/omega3-chem.webp)
+
 ## \"1.000 mg balık yağı\", 1.000 mg omega-3 değildir
 
 Balık yağı saf EPA ve DHA'dan oluşmaz; içinde başka yağ asitleri de vardır. Bazı etiketler kapsül kabuğunun ağırlığını bile sayıya ekler. ABD Ulusal Sağlık Enstitüsü Diyet Takviyeleri Ofisi (NIH ODS) tipik bir balık yağı takviyesini şöyle tanımlar:

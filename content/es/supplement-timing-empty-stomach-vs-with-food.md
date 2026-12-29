@@ -26,6 +26,8 @@ Esta guía, basada en el NIH Office of Dietary Supplements (ODS) y MedlinePlus, 
 > - **Combinaciones donde importa la separación**: hierro, calcio, zinc y magnesio pueden reducir la absorción de medicamentos con receta como antibióticos (quinolonas, tetraciclinas), fármacos para la osteoporosis y hormona tiroidea. Si tomas medicamentos con receta, revísalos todos de una vez con un farmacéutico.
 > - **Fuerza de la evidencia**: vitaminas liposolubles y omega-3 con comida, carbonato de calcio con comida, calcio en dosis de 500 mg o menos y las separaciones del hierro tienen una base relativamente sólida. Vitaminas B por la mañana y magnesio antes de dormir «para dormir» se acercan más a **la costumbre y la preferencia personal**.
 
+![Ilustración a tinta dibujada a mano de un sol, un bol de desayuno, cápsulas y una luna creciente](/assets/img/art/timing-sketch.webp)
+
 ## La hora se decide por tres cosas: grasa, confort digestivo y separación
 
 Hay tres razones para cuidar la hora de un suplemento.

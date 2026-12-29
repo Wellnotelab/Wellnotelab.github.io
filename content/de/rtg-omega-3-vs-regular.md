@@ -25,6 +25,8 @@ Dieser Leitfaden stellt drei Dinge, die es zu prüfen gilt — **Form (TG, EE, r
 > - **Frische**: Der Oxidationswert TOTOX (2 × Peroxidzahl + p-Anisidinzahl) hat sowohl in der GOED-Monografie als auch in koreanischen Standards einen Grenzwert von **26 oder weniger**. Achten Sie auf unabhängige Tests wie IFOS, einzeln versiegelte Blister (PTP) und ein vernünftiges Haltbarkeitsdatum.
 > - **Sicherheit**: Nehmen Sie Gerinnungshemmer, Thrombozytenaggregationshemmer oder Blutdruckmittel ein, fragen Sie ärztlichen Rat. EFSA und FDA halten eine Gesamtmenge an EPA + DHA bis **5 g/Tag** bei Erwachsenen für sicher, während NIH ODS anmerkt, dass zwei große Studien mit 4 g/Tag über Jahre ein leicht erhöhtes Vorhofflimmern-Risiko bei Menschen mit Herz-Kreislauf-Erkrankung oder hohem Risiko zeigten.
 
+![Handgezeichnete Tuscheillustration von Omega-3-Fettsäureketten und einem Fischöl-Tropfen](/assets/img/art/omega3-chem.webp)
+
 ## „1.000 mg Fischöl“ sind nicht 1.000 mg Omega-3
 
 Fischöl ist nicht reines EPA und DHA. Es enthält auch andere Fettsäuren, und manche Etiketten rechnen sogar das Kapselgewicht mit. Das Office of Dietary Supplements der amerikanischen National Institutes of Health (NIH ODS) beschreibt eine typische Fischöl-Kapsel so:

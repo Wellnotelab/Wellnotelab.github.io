@@ -25,6 +25,8 @@ Esta guía pone en pie de igualdad tres cosas que conviene revisar — **la form
 > - **Frescura**: el índice de oxidación TOTOX (2 × índice de peróxido + índice de p-anisidina) tiene un límite de **26 o menos** tanto en la monografía voluntaria de GOED como en las normas coreanas. Busca un análisis independiente como IFOS, blísteres individuales (PTP) y una fecha de caducidad razonable.
 > - **Seguridad**: si tomas anticoagulantes, antiagregantes o fármacos para la tensión, consulta con un profesional. EFSA y FDA consideran segura una dosis total de EPA + DHA de hasta **5 g/día** en adultos, mientras que NIH ODS señala que dos grandes ensayos con 4 g/día durante años vieron un ligero aumento de la fibrilación auricular en personas con enfermedad cardiovascular o alto riesgo.
 
+![Ilustración a tinta dibujada a mano de cadenas de ácidos grasos omega-3 y una gota de aceite de pescado](/assets/img/art/omega3-chem.webp)
+
 ## «1.000 mg de aceite de pescado» no son 1.000 mg de omega-3
 
 El aceite de pescado no es EPA y DHA puros. También contiene otros ácidos grasos, y algunas etiquetas incluyen incluso el peso de la cápsula. La Oficina de Suplementos Dietéticos de los Institutos Nacionales de Salud de EE. UU. (NIH ODS) describe así un suplemento típico:

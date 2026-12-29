@@ -1196,6 +1196,30 @@ p {
   margin-bottom: 0;
 }
 
+/* Signature pen-and-ink plates (WellNote Lab illustrations) */
+.prose img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 1.7rem auto 1.5rem;
+  border-radius: 14px;
+  border: 1px solid var(--line);
+  background: #f7f6f0;
+  box-shadow: 0 10px 28px rgba(16, 40, 35, 0.07);
+}
+
+.prose p:has(> img:only-child) {
+  margin: 0;
+}
+
+.prose img[src$="-chem.webp"] {
+  max-width: min(100%, 500px);
+}
+
+.prose img[src$="-sketch.webp"] {
+  max-width: 100%;
+}
+
 /* Callouts (built from > [!SUMMARY] style blockquotes) */
 .callout {
   margin: 1.8rem 0;

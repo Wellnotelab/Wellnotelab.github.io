@@ -216,6 +216,25 @@ def main():
         serif_font=LATIN_SERIF_BOLD,
         title_size=50,
     )
+    make_card(
+        "niacinamide-vs-vitamin-c-order-ko.png",
+        label="B3+C",
+        label_sub="나이아신아마이드 · 비타민C",
+        eyebrow="스킨·헤어케어 성분",
+        title="나이아신아마이드 vs 비타민C 세럼",
+        subtitle="같이 써도 될까 — 사용 순서·농도·pH 기준",
+        title_size=58,
+    )
+    make_card(
+        "niacinamide-vs-vitamin-c-order-en.png",
+        label="B3+C",
+        label_sub="Niacinamide · Vitamin C",
+        eyebrow="Skin & Hair Ingredients",
+        title="Niacinamide vs. Vitamin C Serum",
+        subtitle="Can you layer them? Order, concentration, and pH",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=50,
+    )
 
 
 def main_extra_languages():
@@ -302,6 +321,28 @@ def main_extra_languages():
         serif_font=LATIN_SERIF_BOLD,
         title_size=44,
     )
+    make_card(
+        "niacinamide-vs-vitamin-c-order-tr.png",
+        label="B3+C",
+        label_sub="Niasinamid · C Vitamini",
+        eyebrow="Cilt ve Saç İçerikleri",
+        title="Niasinamid mi, C vitamini serumu mu?",
+        subtitle="Birlikte kullanılır mı — sıra, konsantrasyon ve pH",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=44,
+        sub_font=LATIN_SANS_REGULAR,
+    )
+    make_card(
+        "niacinamide-vs-vitamin-c-order-bg.png",
+        label="B3+C",
+        label_sub="Ниацинамид · Витамин C",
+        eyebrow="Съставки за кожа и коса",
+        title="Ниацинамид или серум с витамин C?",
+        subtitle="Могат ли заедно — ред, концентрация и pH",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=42,
+        sub_font=LATIN_SANS_REGULAR,
+    )
     # Arabic and Thai have no installed display font for Pillow: reuse the English card.
     shutil.copyfile(OUT_DIR / "default-en.png", OUT_DIR / "default-ar.png")
     shutil.copyfile(OUT_DIR / "default-en.png", OUT_DIR / "default-th.png")
@@ -328,6 +369,14 @@ def main_extra_languages():
     shutil.copyfile(
         OUT_DIR / "supplement-timing-empty-stomach-vs-with-food-en.png",
         OUT_DIR / "supplement-timing-empty-stomach-vs-with-food-th.png",
+    )
+    shutil.copyfile(
+        OUT_DIR / "niacinamide-vs-vitamin-c-order-en.png",
+        OUT_DIR / "niacinamide-vs-vitamin-c-order-ar.png",
+    )
+    shutil.copyfile(
+        OUT_DIR / "niacinamide-vs-vitamin-c-order-en.png",
+        OUT_DIR / "niacinamide-vs-vitamin-c-order-th.png",
     )
     print("copied en cards for ar/th")
 

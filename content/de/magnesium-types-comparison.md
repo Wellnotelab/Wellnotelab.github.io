@@ -24,6 +24,8 @@ Der Haken: Die meisten dieser Flaschen werben vorne mit einer einzigen großen Z
 > - **Magnesiumcitrat**: ein solider Mittelweg (~16%, wasserfrei). Wird gut aufgenommen; in höheren Dosen kann es osmotisch abführend wirken — also klein anfangen und die Dosis aufteilen.
 > - **Magnesiumglycinat (Bisglycinat)**: gilt als magenschonend und wird meist gut vertragen (~14%), ist aber pro Milligramm elementares Magnesium teurer. Achten Sie auf die Elementarmenge, nicht auf das Verbindungsgewicht.
 
+![Handgezeichnete Tuscheillustration einer Mineralkugel mit botanischen Blättern](/assets/img/art/magnesium-chem.webp)
+
 ## Die Zahl auf der Vorderseite ist nicht die Dosis, die Sie vermuten
 
 Magnesium in einer Kapsel ist nie reines Metall. Es ist eine **Verbindung** — Magnesium, das an Sauerstoff, Citronensäure, Glycin oder ein anderes Partnermolekül gebunden ist. Dadurch stehen auf demselben Etikett zwei sehr verschiedene Zahlen:

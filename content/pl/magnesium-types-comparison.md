@@ -24,6 +24,8 @@ Haczyk polega na tym, że większość tych butelek eksponuje z przodu jedną du
 > - **Cytrynian magnezu**: solidny złoty środek (~16%, bezwodny). Wchłania się dobrze; w większych dawkach może działać osmotycznie i przeczyszczająco, więc zacznij od małej dawki i dziel ją.
 > - **Glicynian magnezu (bisglicynian)**: ma reputację łagodnego i zwykle jest dobrze tolerowany (~14%), ale jest droższy w przeliczeniu na miligram magnezu elementarnego. Patrz na ilość magnezu elementarnego, nie na masę związku.
 
+![Ręcznie rysowana ilustracja tuszem: mineralna kula otoczona liśćmi](/assets/img/art/magnesium-chem.webp)
+
 ## Liczba z przodu to nie ta dawka, którą myślisz
 
 Magnez w suplemencie nigdy nie jest czystym metalem. Jest **związkiem** — magnezem połączonym z tlenem, kwasem cytrynowym, glicyną lub inną cząsteczką partnerską. Dlatego na tej samej etykiecie pojawiają się dwie bardzo różne liczby:

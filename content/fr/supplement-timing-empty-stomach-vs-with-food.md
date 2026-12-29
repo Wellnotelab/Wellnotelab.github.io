@@ -26,6 +26,8 @@ Ce guide, d'après le NIH Office of Dietary Supplements (ODS) et MedlinePlus, pr
 > - **Associations où l'écart compte** : fer, calcium, zinc et magnésium peuvent réduire l'absorption de médicaments sur ordonnance comme les antibiotiques (quinolones, tétracyclines), les traitements de l'ostéoporose et l'hormone thyroïdienne. Si vous prenez des médicaments prescrits, faites-les vérifier tous ensemble par un pharmacien.
 > - **Force des preuves** : vitamines liposolubles et oméga-3 au repas, carbonate de calcium au repas, calcium en doses de 500 mg ou moins et écarts pour le fer sont relativement solides. Vitamines B le matin et magnésium avant le coucher « pour le sommeil » relèvent plutôt de **l'habitude et de la préférence personnelle**.
 
+![Illustration à l'encre dessinée à la main : soleil, bol de petit-déjeuner, gélules et croissant de lune](/assets/img/art/timing-sketch.webp)
+
 ## L'heure se décide sur trois points : graisses, confort gastrique, écart
 
 Trois raisons poussent à soigner l'heure de prise d'un complément.

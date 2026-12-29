@@ -25,6 +25,8 @@ This guide puts the three things worth checking — **form (TG, EE, rTG), actual
 > - **Freshness**: The oxidation score TOTOX (2 × peroxide value + p-anisidine value) has a limit of **26 or less** under both the GOED monograph and Korean standards. Look for third-party testing such as IFOS, individually sealed blisters (PTP), and a sensible expiry date.
 > - **Safety**: Talk to a clinician if you take anticoagulants, antiplatelet drugs, or blood pressure medication. EFSA and FDA regard combined EPA + DHA up to **5 g/day** as safe for adults, while NIH ODS notes that two large trials using 4 g/day for years saw a slight increase in atrial fibrillation risk in people with or at high risk of cardiovascular disease.
 
+![Hand-drawn pen-and-ink illustration of omega-3 fatty acid chains and a fish-oil droplet](/assets/img/art/omega3-chem.webp)
+
 ## "1,000 mg fish oil" is not 1,000 mg of omega-3
 
 Fish oil is not pure EPA and DHA. It also contains other fatty acids, and some labels even include the capsule shell in the weight. The NIH Office of Dietary Supplements (ODS) describes a typical fish oil supplement this way:

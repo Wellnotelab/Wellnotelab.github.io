@@ -24,6 +24,8 @@ Le piège : la plupart de ces flacons mettent en avant un seul grand chiffre, co
 > - **Citrate de magnésium** : un bon compromis (~16 %, anhydre). S'absorbe bien ; à forte dose, il peut avoir un effet laxatif osmotique — commencez petit et répartissez la dose.
 > - **Glycinate de magnésium (bisglycinate)** : réputé doux et généralement bien toléré (~14 %), mais plus cher par milligramme de magnésium élémentaire. Regardez la quantité de magnésium élémentaire, pas le poids du composé.
 
+![Illustration à l'encre dessinée à la main : une sphère minérale entourée de feuilles](/assets/img/art/magnesium-chem.webp)
+
 ## Le chiffre du devant n'est pas la dose que vous imaginez
 
 Le magnésium dans un complément n'est jamais du métal pur. C'est un **composé** — du magnésium lié à de l'oxygène, à l'acide citrique, à la glycine ou à une autre molécule partenaire. D'où deux chiffres très différents sur une même étiquette :
