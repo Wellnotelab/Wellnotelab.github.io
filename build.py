@@ -27,6 +27,7 @@ What it does
 
 from __future__ import annotations
 
+import hashlib
 import html
 import json
 import re
@@ -218,6 +219,19 @@ DEFAULT_LANG = CFG.get("default_lang", "ko")
 LANGS: list[str] = list(CFG.get("languages", ["ko", "en"]))
 CATEGORIES: list[dict] = CFG.get("categories", [])
 CATEGORY_BY_SLUG = {c["slug"]: c for c in CATEGORIES}
+
+
+def _asset_version() -> str:
+    """Short cache-busting hash of the CSS/JS bundle (changes only when assets change)."""
+    digest = hashlib.sha256()
+    for rel in ("assets/css/style.css", "assets/js/site.js"):
+        path = STATIC_DIR / rel
+        if path.is_file():
+            digest.update(path.read_bytes())
+    return digest.hexdigest()[:10]
+
+
+ASSET_VER = _asset_version()
 
 
 def ui_for(lang: str) -> dict:
@@ -1005,6 +1019,7 @@ def render_page(
         "rss_url": abs_url(rss_path(lang)),
         "rss_alt_url": abs_url(rss_path(next((l for l in LANGS if l != lang), lang))),
         "prefix": PREFIX,
+        "asset_ver": ASSET_VER,
         "adsense_head": adsense_head(),
         "verification_meta": verification_meta(),
         "jsonld": jsonld_script(jsonld),
