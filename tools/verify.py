@@ -19,6 +19,9 @@ Checks (multi-language: every configured language in site.config.json):
   - RSS files (one per language) are well-formed XML; item links resolve
   - robots.txt allows search + AI crawlers and lists the sitemap
   - llms.txt lists all language homes and articles with resolving links
+  - every public page has the footer admin link to /admin/ (rel="nofollow")
+  - /admin/ exists with <meta name="robots" content="noindex, nofollow">, no
+    external/ad scripts, no hreflang, and is excluded from sitemap.xml, RSS, llms.txt
 
 Exit code 0 if everything passes, 1 otherwise.
 """
@@ -52,7 +55,7 @@ def rss_path(lang: str) -> str:
     return "/rss.xml" if lang == DEFAULT_LANG else f"/{lang}/rss.xml"
 
 
-REQUIRED: list[str] = ["sitemap.xml", "robots.txt", "ads.txt", "llms.txt", "404.html"]
+REQUIRED: list[str] = ["sitemap.xml", "robots.txt", "ads.txt", "llms.txt", "404.html", "admin/index.html"]
 for _lang in LANGS:
     _home = "" if _lang == DEFAULT_LANG else f"{_lang}/"
     REQUIRED += [
@@ -120,6 +123,33 @@ def main() -> int:
         text = fp.read_text(encoding="utf-8")
         info: dict = {"path": url_path, "file": fp}
 
+        if url_path == "/admin/":
+            # Admin page: noindex,nofollow operator page, intentionally without
+            # the public SEO chrome (hreflang, language switcher, ad scripts).
+            info.update({"html_lang": "ko", "hreflang": {}, "lang_switch": {}, "jsonld_types": []})
+            page_info[url_path] = info
+            if '<meta name="robots" content="noindex, nofollow">' not in text:
+                fail('/admin/: missing <meta name="robots" content="noindex, nofollow">')
+            if not re.search(r"<title>[^<]+</title>", text):
+                fail("/admin/: missing <title>")
+            canon = re.search(r'<link rel="canonical" href="(.*?)">', text)
+            if not canon or canon.group(1) != f"{SITE}/admin/":
+                fail(f"/admin/: canonical should be {SITE}/admin/")
+            if "<script src=" in text or "adsbygoogle" in text or "googlesyndication" in text:
+                fail("/admin/: must not load external or ad scripts")
+            if 'rel="alternate" hreflang=' in text:
+                fail("/admin/: must not emit hreflang alternates")
+            if "data-copy=" not in text:
+                fail("/admin/: missing copy buttons for sitemap/RSS")
+            for m in re.finditer(r'(?:href|src)="([^"]+)"', text):
+                value = m.group(1)
+                if value.startswith(("http://", "https://", "mailto:", "#", "data:", "javascript:")):
+                    continue
+                path = value.split("#")[0].split("?")[0]
+                if path and resolve(path) is None:
+                    fail(f"/admin/: broken internal link/asset: {value}")
+            continue
+
         title = re.search(r"<title>(.*?)</title>", text, re.S)
         if not title or not title.group(1).strip():
             fail(f"{url_path}: missing <title>")
@@ -141,6 +171,8 @@ def main() -> int:
                 fail(f"{url_path}: missing {name}")
         if '<link rel="alternate" type="application/rss+xml"' not in text:
             fail(f"{url_path}: missing RSS alternate link")
+        if f'href="{PREFIX}/admin/" rel="nofollow"' not in text:
+            fail(f"{url_path}: missing footer admin link to {PREFIX}/admin/")
 
         # Search-engine verification meta tags must appear on every page.
         for meta_name, value in (
@@ -347,6 +379,8 @@ def main() -> int:
                 path = url_from_abs(loc)
                 if path is None or resolve(path) is None:
                     fail(f"sitemap.xml: loc does not resolve: {loc}")
+                elif path.rstrip("/") == "/admin" or path.startswith("/admin/"):
+                    fail(f"sitemap.xml: must not include the noindex admin page: {loc}")
                 lastmod = u.findtext("s:lastmod", default="", namespaces=ns)
                 if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", lastmod or ""):
                     fail(f"sitemap.xml: {loc} lastmod is not an ISO date: {lastmod!r}")
@@ -389,6 +423,8 @@ def main() -> int:
                 path = url_from_abs(link or "")
                 if path is None or resolve(path) is None:
                     fail(f"{rel}: item link does not resolve: {link}")
+                elif path.rstrip("/") == "/admin" or path.startswith("/admin/"):
+                    fail(f"{rel}: must not include the noindex admin page: {link}")
             print(f"{rel} items checked: {len(items)}")
         except ET.ParseError as exc:
             fail(f"{rel} parse error: {exc}")
@@ -428,6 +464,8 @@ def main() -> int:
     llms_path = DIST / "llms.txt"
     if llms_path.is_file():
         llms = llms_path.read_text(encoding="utf-8")
+        if f"{SITE}/admin" in llms:
+            fail("llms.txt: must not include the noindex admin page (/admin/)")
         for lang in LANGS:
             if f"{SITE}{home_path(lang)}" not in llms:
                 fail(f"llms.txt: missing home link for {lang}")

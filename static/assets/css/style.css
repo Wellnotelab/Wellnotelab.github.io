@@ -1468,6 +1468,23 @@ p {
   color: #b9d2c9;
 }
 
+.footer-admin {
+  margin: 0.4rem 0 0;
+  font-size: 0.75rem;
+  line-height: 1.4;
+}
+
+.footer-admin a {
+  color: #6f8c83;
+  text-decoration: none;
+}
+
+.footer-admin a:hover,
+.footer-admin a:focus-visible {
+  color: #b9d2c9;
+  text-decoration: underline;
+}
+
 /* ---------- Language-specific typography ---------- */
 
 html[lang="th"] body,

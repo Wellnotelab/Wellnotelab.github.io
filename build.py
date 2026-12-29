@@ -20,6 +20,7 @@ What it does
       /en/<slug>/            English post / page
       /ko/category/<cat>/    Korean topic page
       /en/category/<cat>/    English topic page
+      /admin/                noindex operator page (search-engine submission)
       404.html
 4. Generates sitemap.xml, robots.txt, rss.xml, en/rss.xml, ads.txt, CNAME (optional).
 5. Copies static/assets/** into dist/assets/**.
@@ -2039,6 +2040,7 @@ def render_page(
         "alt_home_href": href(home_path(footer_alt_lang)),
         "alt_lang": footer_alt_lang,
         "alt_home_label": "한국어" if footer_alt_lang == "ko" else "English",
+        "footer_admin_label": "관리자" if lang == DEFAULT_LANG else "Admin",
         "verification_meta_placeholder": "",
     }
     return fill("base.html", mapping)
@@ -2487,6 +2489,60 @@ def build_category(lang: str, cat: dict) -> tuple[str, bool]:
     return html_out, bool(posts)
 
 
+def build_admin(html_pages: int, sitemap_urls: int) -> str:
+    """Build /admin/ — a noindex operator page for search-engine submission.
+
+    Values (language count, page/sitemap counts, verification meta count,
+    AdSense ID, URLs) come from site.config.json and the current build, so the
+    page never drifts from the site. Nothing secret or private is shown: only
+    facts that are already public in the HTML (verification meta count and the
+    AdSense client ID).
+    """
+    verify_fields = [
+        ("google_site_verification", "Google"),
+        ("naver_site_verification", "Naver"),
+        ("bing_site_verification", "Bing"),
+        ("yandex_verification", "Yandex"),
+    ]
+    configured = [label for key, label in verify_fields if str(CFG.get(key, "")).strip()]
+    verify_text = (
+        f"인증 메타 {len(configured)}종 ({' · '.join(configured)})" if configured else "인증 메타 0종"
+    )
+    adsense_client = str(CFG.get("adsense", {}).get("client", "")).strip()
+    adsense_text = f"AdSense {adsense_client}" if adsense_client else "AdSense 미설정"
+    summary = " · ".join(
+        [
+            f"언어 {len(LANGS)}개",
+            f"HTML {html_pages}개",
+            f"사이트맵 {sitemap_urls}개",
+            verify_text,
+            adsense_text,
+        ]
+    )
+
+    def pill(cfg_key: str) -> str:
+        if str(CFG.get(cfg_key, "")).strip():
+            return '<span class="admin-pill admin-pill--on">메타 인증됨</span>'
+        return '<span class="admin-pill">메타 미설정</span>'
+
+    mapping = {
+        "prefix": PREFIX,
+        "asset_ver": ASSET_VER,
+        "canonical": attr(abs_url("/admin/")),
+        "home_href": attr(href(home_path(DEFAULT_LANG))),
+        "sitemap_url": attr(abs_url("/sitemap.xml")),
+        "rss_url": attr(abs_url(rss_path(DEFAULT_LANG))),
+        "pages_settings_url": attr("https://github.com/Wellnotelab/Wellnotelab.github.io/settings/pages"),
+        "adsense_url": attr("https://adsense.google.com/"),
+        "summary": esc(summary),
+        "google_pill": pill("google_site_verification"),
+        "naver_pill": pill("naver_site_verification"),
+        "bing_pill": pill("bing_site_verification"),
+        "yandex_pill": pill("yandex_verification"),
+    }
+    return fill("admin.html", mapping)
+
+
 def build_404() -> str:
     lang = DEFAULT_LANG
     ui = ui_for(lang)
@@ -2811,6 +2867,11 @@ def build() -> dict:
 
     # 6. 404
     write(DIST_DIR / "404.html", build_404())
+    html_count += 1
+
+    # 6b. Admin page (/admin/): noindex,nofollow and kept out of sitemap,
+    # RSS, and llms.txt. The summary shows public page counts (admin excluded).
+    write(DIST_DIR / "admin" / "index.html", build_admin(html_count, len(sitemap_entries)))
     html_count += 1
 
     # 7. Feeds

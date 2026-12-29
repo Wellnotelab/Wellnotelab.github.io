@@ -17,7 +17,7 @@ wellnotelab-blog/
 ├── content/
 │   ├── ko/*.md              # 한국어 글/페이지 (front matter + Markdown)
 │   └── en/*.md              # 영어 글/페이지
-├── templates/               # base / home / post / page / category / notfound
+├── templates/               # base / home / post / page / category / notfound / admin
 ├── static/assets/           # dist/assets 로 그대로 복사 (css, js, img)
 ├── tools/
 │   ├── make_og_images.py    # OG 미리보기 이미지 생성 (선택, Pillow 필요)
@@ -204,6 +204,16 @@ rm -rf /tmp/wn-ghpages && cp -r dist /tmp/wn-ghpages && cd /tmp/wn-ghpages \
 
 > 참고: 네이버·다음은 동영상/블로그 콘텐츠 품질과 독창성을 중요하게 봅니다.
 > 자체 블로그 글과 티스토리 글은 제목·도입부·문장을 서로 다르게 쓰세요(1호 글은 이미 그렇게 준비되어 있습니다).
+
+### 3) `/admin/` 관리자 페이지
+
+빌드하면 `dist/admin/index.html` 이 자동 생성됩니다. 모든 페이지 푸터 맨 아래의 작은 **`관리자`** 링크
+(`<a href="/admin/" rel="nofollow">`, 한국어 외 언어는 `Admin`)로 들어갑니다.
+
+- `<meta name="robots" content="noindex, nofollow">` — `sitemap.xml` · `rss.xml` · `llms.txt` 에는 넣지 않습니다.
+- Google Search Console · Naver Search Advisor · Bing Webmaster · Yandex Webmaster · 다음 검색 등록 바로가기와
+  `sitemap.xml` / `rss.xml` 원클릭 복사 버튼(인라인 JS만, 외부 스크립트 없음).
+- 상단 요약줄의 언어 수 · HTML/사이트맵 수 · 인증 메타 수 · AdSense ID 는 `site.config.json` 과 빌드 결과에서 자동으로 읽습니다.
 
 ## OG 이미지 재생성 (선택)
 
