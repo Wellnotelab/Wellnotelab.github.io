@@ -139,8 +139,15 @@ def main() -> int:
                 fail("/admin/: must not load external or ad scripts")
             if 'rel="alternate" hreflang=' in text:
                 fail("/admin/: must not emit hreflang alternates")
-            if "data-copy=" not in text:
-                fail("/admin/: missing copy buttons for sitemap/RSS")
+            # The page is public: operator links belong behind the Google login.
+            for host in ("search.google.com", "searchadvisor.naver.com", "webmaster.yandex.com"):
+                if host in text:
+                    fail(f"/admin/: operator link must not be public: {host}")
+            app_url = str(CFG.get("admin_app_url", "")).strip()
+            if app_url and not app_url.startswith("https://script.google.com/macros/s/"):
+                fail("/admin/: admin_app_url must be an Apps Script web app URL")
+            if app_url and f'href="{app_url}"' not in text:
+                fail("/admin/: missing Google login link")
             for m in re.finditer(r'(?:href|src)="([^"]+)"', text):
                 value = m.group(1)
                 if value.startswith(("http://", "https://", "mailto:", "#", "data:", "javascript:")):
