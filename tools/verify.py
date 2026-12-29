@@ -3,15 +3,22 @@
 """
 Verify the built WellNote Lab site in dist/ (stdlib only).
 
-Checks:
-  - required pages and feed files exist
+Checks (multi-language: every configured language in site.config.json):
+  - required pages, feeds, llms.txt, ads.txt, robots.txt, sitemap.xml exist
   - every HTML page has <title>, meta description, canonical, og:*, twitter:*
-  - exactly one <h1> per page
+  - exactly one <h1> per page; every <img> has alt + loading="lazy"
+  - search-engine verification meta tags (google / naver / yandex) on every page
+  - AdSense script + ads.txt line when adsense.client is configured
+  - <html lang> matches the page language; Arabic (RTL) pages have dir="rtl"
+  - hreflang alternates cover all languages + x-default and are reciprocal
+  - header language switcher lists every language and is reciprocal
+  - root home has the inline language-redirect script (and only the root home)
+  - JSON-LD blocks parse; BlogPosting includes the expected SEO fields
   - every internal link / asset resolves to a file in dist/
-  - hreflang alternates are reciprocal and point to existing pages
-  - header language switch resolves and is reciprocal
-  - JSON-LD blocks parse and contain @context/@type
-  - sitemap URLs exist; RSS files are well-formed XML; robots.txt lists sitemap
+  - sitemap URLs exist with ISO lastmod + xhtml:link alternates
+  - RSS files (one per language) are well-formed XML; item links resolve
+  - robots.txt allows search + AI crawlers and lists the sitemap
+  - llms.txt lists all language homes and articles with resolving links
 
 Exit code 0 if everything passes, 1 otherwise.
 """
@@ -32,23 +39,29 @@ SITE = CFG["site_url"].rstrip("/")
 PARSED = urlparse(SITE)
 ORIGIN = f"{PARSED.scheme}://{PARSED.netloc}"
 PREFIX = PARSED.path.rstrip("/")
+LANGS: list[str] = list(CFG.get("languages", ["ko", "en"]))
+DEFAULT_LANG = CFG.get("default_lang", "ko")
+RTL_LANGS = {"ar", "he", "fa", "ur"}
 
-REQUIRED = [
-    "index.html",
-    "en/index.html",
-    "ko/magnesium-types-comparison/index.html",
-    "en/magnesium-types-comparison/index.html",
-    "ko/about/index.html",
-    "en/about/index.html",
-    "ko/category/supplement-comparisons/index.html",
-    "en/category/supplement-comparisons/index.html",
-    "sitemap.xml",
-    "robots.txt",
-    "rss.xml",
-    "en/rss.xml",
-    "ads.txt",
-    "404.html",
-]
+
+def home_path(lang: str) -> str:
+    return "/" if lang == DEFAULT_LANG else f"/{lang}/"
+
+
+def rss_path(lang: str) -> str:
+    return "/rss.xml" if lang == DEFAULT_LANG else f"/{lang}/rss.xml"
+
+
+REQUIRED: list[str] = ["sitemap.xml", "robots.txt", "ads.txt", "llms.txt", "404.html"]
+for _lang in LANGS:
+    _home = "" if _lang == DEFAULT_LANG else f"{_lang}/"
+    REQUIRED += [
+        f"{_home}index.html",
+        f"{_lang}/magnesium-types-comparison/index.html",
+        f"{_lang}/about/index.html",
+        f"{_lang}/category/supplement-comparisons/index.html",
+        rss_path(_lang).lstrip("/"),
+    ]
 
 errors: list[str] = []
 warnings: list[str] = []
@@ -93,6 +106,11 @@ def main() -> int:
         if not (DIST / rel).is_file():
             fail(f"missing required file: dist/{rel}")
 
+    google_v = str(CFG.get("google_site_verification", "")).strip()
+    naver_v = str(CFG.get("naver_site_verification", "")).strip()
+    yandex_v = str(CFG.get("yandex_verification", "")).strip()
+    adsense_client = str(CFG.get("adsense", {}).get("client", "")).strip()
+
     html_files = sorted(DIST.rglob("*.html"))
     page_info: dict[str, dict] = {}
 
@@ -100,7 +118,7 @@ def main() -> int:
         rel = "/" + fp.relative_to(DIST).as_posix()
         url_path = rel[: -len("index.html")] if rel.endswith("/index.html") else rel
         text = fp.read_text(encoding="utf-8")
-        info = {"path": url_path, "file": fp}
+        info: dict = {"path": url_path, "file": fp}
 
         title = re.search(r"<title>(.*?)</title>", text, re.S)
         if not title or not title.group(1).strip():
@@ -124,13 +142,49 @@ def main() -> int:
         if '<link rel="alternate" type="application/rss+xml"' not in text:
             fail(f"{url_path}: missing RSS alternate link")
 
+        # Search-engine verification meta tags must appear on every page.
+        for meta_name, value in (
+            ("google-site-verification", google_v),
+            ("naver-site-verification", naver_v),
+            ("yandex-verification", yandex_v),
+        ):
+            if value and f'<meta name="{meta_name}" content="{value}">' not in text:
+                fail(f"{url_path}: missing {meta_name} meta tag")
+
+        # AdSense script on every page when configured.
+        if adsense_client and f"adsbygoogle.js?client={adsense_client}" not in text:
+            fail(f"{url_path}: missing AdSense script for {adsense_client}")
+
         h1s = re.findall(r"<h1[^>]*>", text)
         if len(h1s) != 1:
             fail(f"{url_path}: expected exactly one <h1>, found {len(h1s)}")
 
-        html_lang = re.search(r'<html lang="([^"]+)"', text)
-        if not html_lang:
+        # Images: alt + lazy loading.
+        for tag in re.findall(r"<img\b[^>]*>", text):
+            if 'alt="' not in tag:
+                fail(f"{url_path}: <img> without alt: {tag[:80]}")
+            if 'loading="lazy"' not in tag:
+                fail(f"{url_path}: <img> without loading=lazy: {tag[:80]}")
+
+        m_html = re.search(r'<html\b[^>]*>', text)
+        if not m_html:
+            fail(f"{url_path}: missing <html> tag")
+            html_tag = ""
+        else:
+            html_tag = m_html.group(0)
+        html_lang_m = re.search(r'lang="([^"]+)"', html_tag)
+        if not html_lang_m:
             fail(f"{url_path}: missing html lang")
+            html_lang = ""
+        else:
+            html_lang = html_lang_m.group(1)
+        info["html_lang"] = html_lang
+        requires_rtl = html_lang in RTL_LANGS
+        has_rtl = 'dir="rtl"' in html_tag
+        if requires_rtl and not has_rtl:
+            fail(f"{url_path}: <html lang=\"{html_lang}\"> must have dir=\"rtl\"")
+        if has_rtl and not requires_rtl:
+            fail(f"{url_path}: dir=\"rtl\" on non-RTL language {html_lang}")
 
         # hreflang block
         hr = {}
@@ -144,18 +198,61 @@ def main() -> int:
             if code != "x-default" and resolve(path) is None:
                 fail(f"{url_path}: hreflang {code} target missing: {path}")
         if url_path != "/404.html":
-            if "ko" not in hr and "en" not in hr:
-                fail(f"{url_path}: no hreflang alternates")
+            for code in LANGS:
+                if code not in hr:
+                    fail(f"{url_path}: missing hreflang for {code}")
+            if "x-default" not in hr:
+                fail(f"{url_path}: missing hreflang x-default")
+        info["hreflang"] = hr
 
-        # language switch
-        sw = re.search(r'<a class="lang-switch" href="([^"]+)" hreflang="([^"]+)"', text)
-        if not sw:
-            fail(f"{url_path}: missing lang-switch")
+        # language switcher (dropdown with one option per language)
+        sw_block = re.search(r'<details class="lang-switch">(.*?)</details>', text, re.S)
+        if not sw_block:
+            fail(f"{url_path}: missing language switcher")
+            info["lang_switch"] = {}
         else:
-            sw_path = sw.group(1)
-            if resolve(sw_path) is None:
-                fail(f"{url_path}: lang-switch target missing: {sw_path}")
-            info["lang_switch"] = sw_path
+            options: dict[str, str] = {}
+            for m in re.finditer(
+                r'<a class="lang-option[^"]*" href="([^"]+)" hreflang="([^"]+)" lang="([^"]+)" data-lang="([^"]+)"',
+                sw_block.group(1),
+            ):
+                href, hreflang, dlang = m.group(1), m.group(2), m.group(4)
+                if hreflang != dlang:
+                    fail(f"{url_path}: lang option hreflang {hreflang} != data-lang {dlang}")
+                if resolve(href) is None:
+                    fail(f"{url_path}: lang-switch target missing: {href}")
+                options[dlang] = href
+            for code in LANGS:
+                if code not in options:
+                    fail(f"{url_path}: language switcher missing option {code}")
+            current = re.search(r'<a class="lang-option is-current" href="([^"]+)"[^>]*data-lang="([^"]+)"', sw_block.group(1))
+            if not current:
+                fail(f"{url_path}: language switcher has no current-language option")
+            elif current.group(2) != html_lang:
+                fail(f"{url_path}: current language option is {current.group(2)} but html lang is {html_lang}")
+            info["lang_switch"] = options
+
+        # Root-home language redirect script: root only.
+        root_home = url_path == home_path(DEFAULT_LANG)
+        if root_home:
+            if "data-wellnote-lang-redirect" not in text:
+                fail(f"{url_path}: root home missing language-redirect script")
+            else:
+                script = re.search(r"<script data-wellnote-lang-redirect>(.*?)</script>", text, re.S)
+                js = script.group(1) if script else ""
+                for code in LANGS:
+                    if f'"{code}"' not in js:
+                        fail(f"{url_path}: redirect script does not include language {code}")
+                if "wellnote_lang" not in js:
+                    fail(f"{url_path}: redirect script does not use localStorage key wellnote_lang")
+                if "/bot|crawl|spider" not in js or "lighthouse" not in js:
+                    fail(f"{url_path}: redirect script missing bot exclusion regex")
+                if f'"{home_path("en")}"' not in js:
+                    fail(f"{url_path}: redirect script missing /en/ fallback")
+                if "navigator.languages" not in js or "location.replace" not in js:
+                    fail(f"{url_path}: redirect script missing auto-detect/location.replace logic")
+        elif "data-wellnote-lang-redirect" in text:
+            fail(f"{url_path}: redirect script must only exist on the root home")
 
         # JSON-LD
         types = []
@@ -170,8 +267,21 @@ def main() -> int:
                 if "@context" not in b or "@type" not in b:
                     fail(f"{url_path}: JSON-LD block missing @context/@type")
                 types.append(b.get("@type"))
+                if b.get("@type") == "BlogPosting":
+                    for key in (
+                        "inLanguage",
+                        "datePublished",
+                        "dateModified",
+                        "mainEntityOfPage",
+                        "image",
+                        "author",
+                        "publisher",
+                    ):
+                        if not b.get(key):
+                            fail(f"{url_path}: BlogPosting JSON-LD missing {key}")
+                    if b.get("inLanguage") != html_lang:
+                        fail(f"{url_path}: BlogPosting inLanguage {b.get('inLanguage')} != html lang {html_lang}")
         info["jsonld_types"] = types
-        info["hreflang"] = hr
         page_info[url_path] = info
 
         # internal links + assets
@@ -185,9 +295,10 @@ def main() -> int:
             if resolve(path) is None:
                 fail(f"{url_path}: broken internal link/asset: {value}")
 
-    # hreflang reciprocity: ko <-> en and x-default == default lang
+    # hreflang reciprocity across all languages
     for url_path, info in page_info.items():
         hr = info.get("hreflang", {})
+        own_lang = info.get("html_lang", "")
         for code, target in hr.items():
             if code == "x-default":
                 continue
@@ -196,62 +307,145 @@ def main() -> int:
                 fail(f"{url_path}: hreflang {code} target is not a built page: {target}")
                 continue
             back = other.get("hreflang", {})
-            own_lang = "ko" if url_path == "/" or url_path.startswith("/ko/") else "en"
             if back.get(own_lang) != url_path:
-                fail(f"{url_path}: hreflang not reciprocal with {target} (got {back.get(own_lang)})")
-        if "x-default" in hr and "ko" in hr and hr["x-default"] != hr["ko"]:
-            fail(f"{url_path}: x-default does not point to ko alternate")
+                fail(
+                    f"{url_path}: hreflang not reciprocal with {target} "
+                    f"(expected {own_lang} -> {url_path}, got {back.get(own_lang)})"
+                )
+        if "x-default" in hr and DEFAULT_LANG in hr and hr["x-default"] != hr[DEFAULT_LANG]:
+            fail(f"{url_path}: x-default does not point to {DEFAULT_LANG} alternate")
 
-    # language switch reciprocity
+    # language-switch reciprocity (404 is a single page whose options point at homes)
     for url_path, info in page_info.items():
-        sw = info.get("lang_switch")
-        if sw and sw in page_info:
-            back = page_info[sw].get("lang_switch")
-            if back != url_path:
-                warnings.append(f"{url_path}: lang-switch to {sw} but back switch is {back}")
+        if url_path == "/404.html":
+            continue
+        options = info.get("lang_switch", {})
+        own_lang = info.get("html_lang", "")
+        for code, href in options.items():
+            if href not in page_info:
+                continue
+            back = page_info[href].get("lang_switch", {})
+            if back.get(own_lang) != url_path:
+                warnings.append(
+                    f"{url_path}: language switch to {href} ({code}) but back switch for {own_lang} is {back.get(own_lang)}"
+                )
 
     # sitemap
     sm_path = DIST / "sitemap.xml"
     if sm_path.is_file():
         try:
             tree = ET.parse(sm_path)
-            ns = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
-            locs = [e.text for e in tree.findall(".//s:loc", ns)]
-            if not locs:
-                fail("sitemap.xml has no <loc> entries")
-            for loc in locs:
+            ns = {
+                "s": "http://www.sitemaps.org/schemas/sitemap/0.9",
+                "x": "http://www.w3.org/1999/xhtml",
+            }
+            urls = tree.findall(".//s:url", ns)
+            locs = []
+            for u in urls:
+                loc = u.findtext("s:loc", default="", namespaces=ns)
+                locs.append(loc)
                 path = url_from_abs(loc)
                 if path is None or resolve(path) is None:
                     fail(f"sitemap.xml: loc does not resolve: {loc}")
+                lastmod = u.findtext("s:lastmod", default="", namespaces=ns)
+                if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", lastmod or ""):
+                    fail(f"sitemap.xml: {loc} lastmod is not an ISO date: {lastmod!r}")
+                links = {}
+                for lk in u.findall("x:link", ns):
+                    links[lk.get("hreflang")] = lk.get("href")
+                if not links:
+                    fail(f"sitemap.xml: {loc} has no xhtml:link alternates")
+                for code in LANGS:
+                    if code not in links:
+                        fail(f"sitemap.xml: {loc} missing xhtml:link for {code}")
+                    else:
+                        alt_path = url_from_abs(links[code] or "")
+                        if alt_path is None or resolve(alt_path) is None:
+                            fail(f"sitemap.xml: {loc} alternate {code} does not resolve: {links[code]}")
+                if "x-default" not in links:
+                    fail(f"sitemap.xml: {loc} missing x-default link")
+                elif DEFAULT_LANG in links and links["x-default"] != links[DEFAULT_LANG]:
+                    fail(f"sitemap.xml: {loc} x-default is not the {DEFAULT_LANG} alternate")
+            if not locs:
+                fail("sitemap.xml has no <loc> entries")
             print(f"sitemap URLs checked: {len(locs)}")
         except ET.ParseError as exc:
             fail(f"sitemap.xml parse error: {exc}")
 
-    # RSS
-    for rel in ("rss.xml", "en/rss.xml"):
+    # RSS: one feed per language
+    for lang in LANGS:
+        rel = rss_path(lang).lstrip("/")
         p = DIST / rel
-        if p.is_file():
-            try:
-                tree = ET.parse(p)
-                items = tree.findall(".//item")
-                for item in items:
-                    link = item.findtext("link")
-                    path = url_from_abs(link or "")
-                    if path is None or resolve(path) is None:
-                        fail(f"{rel}: item link does not resolve: {link}")
-                print(f"{rel} items checked: {len(items)}")
-            except ET.ParseError as exc:
-                fail(f"{rel} parse error: {exc}")
+        if not p.is_file():
+            continue
+        try:
+            tree = ET.parse(p)
+            channel_lang = tree.findtext(".//channel/language")
+            if not channel_lang:
+                fail(f"{rel}: missing <language>")
+            items = tree.findall(".//item")
+            for item in items:
+                link = item.findtext("link")
+                path = url_from_abs(link or "")
+                if path is None or resolve(path) is None:
+                    fail(f"{rel}: item link does not resolve: {link}")
+            print(f"{rel} items checked: {len(items)}")
+        except ET.ParseError as exc:
+            fail(f"{rel} parse error: {exc}")
 
     # robots.txt
     robots = (DIST / "robots.txt").read_text(encoding="utf-8") if (DIST / "robots.txt").is_file() else ""
-    for bot in ("Googlebot", "Yeti", "Daumoa", "Bingbot", "Yandex"):
+    for bot in (
+        "Googlebot",
+        "Yeti",
+        "Daumoa",
+        "Bingbot",
+        "Yandex",
+        "GPTBot",
+        "OAI-SearchBot",
+        "ClaudeBot",
+        "PerplexityBot",
+        "Google-Extended",
+        "CCBot",
+    ):
         if f"User-agent: {bot}" not in robots:
             fail(f"robots.txt: missing {bot} block")
     if f"Sitemap: {SITE}/sitemap.xml" not in robots:
         fail("robots.txt: missing Sitemap line")
+    if "/llms.txt" not in robots:
+        fail("robots.txt: missing llms.txt reference")
+
+    # ads.txt
+    ads_path = DIST / "ads.txt"
+    if ads_path.is_file() and adsense_client:
+        pub = re.sub(r"^ca-", "", adsense_client)
+        expected_line = f"google.com, {pub}, DIRECT, f08c47fec0942fa0"
+        ads_text = ads_path.read_text(encoding="utf-8")
+        if expected_line not in ads_text:
+            fail(f"ads.txt: missing line '{expected_line}'")
+
+    # llms.txt
+    llms_path = DIST / "llms.txt"
+    if llms_path.is_file():
+        llms = llms_path.read_text(encoding="utf-8")
+        for lang in LANGS:
+            if f"{SITE}{home_path(lang)}" not in llms:
+                fail(f"llms.txt: missing home link for {lang}")
+        for url_path, info in page_info.items():
+            if "BlogPosting" in info.get("jsonld_types", []):
+                if f"{SITE}{url_path}" not in llms:
+                    fail(f"llms.txt: missing article link {url_path}")
+        for m in re.finditer(r"\((https?://[^)]+)\)", llms):
+            link = m.group(1)
+            if link.startswith(SITE):
+                path = url_from_abs(link)
+                if path is None or resolve(path) is None:
+                    fail(f"llms.txt: link does not resolve: {link}")
+        if len(llms.splitlines()) < 20:
+            fail("llms.txt: unexpectedly short")
 
     print(f"HTML pages checked: {len(html_files)}")
+    print(f"Languages verified: {', '.join(LANGS)}")
     if warnings:
         print("WARNINGS:")
         for w in warnings:

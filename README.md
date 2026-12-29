@@ -65,6 +65,20 @@ cover_sub: "Magnesium · 24.305"    # 카드 커버 작은 글자
 - 콜아웃: `> [!SUMMARY]`, `> [!NOTE]`, `> [!WARNING]` 뒤에 목록/문장
 - 광고·제휴 자리: `<!-- COUPANG_SLOT: 설명 -->`, `<!-- AMAZON_SLOT: 설명 -->` (빌드 시 HTML 주석 그대로 유지)
 
+## 다국어 (6개 언어 · 확장 가능)
+
+`site.config.json` 의 `languages` 배열(`["ko", "en", "tr", "ar", "th", "bg"]`)이 단일 기준입니다.
+언어를 추가하려면 (1) `languages` 에 코드 추가, (2) `build.py` 의 `STRINGS`·`CALLOUT_LABELS` 에 UI 문자열 추가,
+(3) `content/<lang>/` 에 글·about 작성, (4) 필요 시 `site.config.json` 카테고리 번역 추가 후 `python3 build.py`.
+
+- 홈: `/`(ko) · `/en/` · `/tr/` · `/ar/` · `/th/` · `/bg/`
+- 글/페이지: `/<lang>/<slug>/`, 카테고리: `/<lang>/category/<slug>/`, 피드: `/<lang>/rss.xml`
+- 아랍어(`ar`)는 `<html lang="ar" dir="rtl">` + CSS RTL 보정 적용
+- 헤더 언어 전환기: `<details class="lang-switch">` 드롭다운(목록은 `languages` 로 자동 생성, 15개 이상이어도 스크롤)
+- 루트 홈(`/`)만 브라우저 언어/저장 선택(`localStorage.wellnote_lang`)으로 자동 이동, 봇은 제외, 미지원 언어는 `/en/`
+- `hreflang`(전 언어 + `x-default` → ko) · `og:locale:alternate` · sitemap `xhtml:link` 자동 생성
+- `/llms.txt` (AI 검색용 마크다운 인덱스) 자동 생성, `robots.txt` 에 주요 검색봇·AI 크롤러 허용
+
 ## 도메인 설정 (한 곳에서 변경)
 
 `site.config.json` 의 `site_url` 만 바꾸면 canonical · OG · hreflang · sitemap · RSS · 내부 링크가 모두 바뀝니다.

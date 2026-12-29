@@ -109,11 +109,15 @@ STRINGS: dict[str, dict] = {
         "not_found_title": "페이지를 찾을 수 없습니다",
         "not_found_desc": "주소가 바뀌었거나 다른 곳으로 이동된 글일 수 있습니다. 홈으로 돌아가 다른 글을 찾아보세요.",
         "not_found_cta": "한국어 홈으로",
-        "lang_switch_aria": "View this page in English",
-        "lang_switch_label": "EN",
+        "lang_switch_aria": "언어 선택",
+        "lang_switch_label": "KO",
+        "lang_native": "한국어",
+        "dir": "ltr",
         "alt_home_label": "English",
         "read": "읽기",
         "more": "목록으로",
+        "back_arrow": "←",
+        "rss_alt_label": "English",
         "ad_label": "광고",
     },
     "en": {
@@ -170,18 +174,307 @@ STRINGS: dict[str, dict] = {
         "not_found_title": "Page not found",
         "not_found_desc": "The address may have changed or the article may have moved. Head back home to find another guide.",
         "not_found_cta": "English home",
-        "lang_switch_aria": "한국어로 보기",
-        "lang_switch_label": "KO",
+        "lang_switch_aria": "Choose language",
+        "lang_switch_label": "EN",
+        "lang_native": "English",
+        "dir": "ltr",
         "alt_home_label": "한국어",
         "read": "Read",
         "more": "more",
+        "back_arrow": "←",
+        "rss_alt_label": "한국어",
         "ad_label": "Advertisement",
+    },
+    "tr": {
+        "html_lang": "tr",
+        "dir": "ltr",
+        "lang_native": "Türkçe",
+        "og_locale": "tr_TR",
+        "og_locale_alt": "en_US",
+        "site_title_suffix": "WellNote Lab",
+        "home_title": "WellNote Lab — Takviye ve cilt bakımını içerik, doz ve standarda göre okuyun",
+        "home_og_title": "WellNote Lab — Etiketi okuyun. Dozu karşılaştırın.",
+        "home_desc": "Takviyeler, cilt bakımı ve saç bakımı içeriklerinin sade dille karşılaştırmaları: etikette neye bakmalı, sayılar ne anlama geliyor ve hangi referans değerle karşılaştırılmalı.",
+        "brand_sub": "İçerik, doz ve standarda göre takviye ve cilt bakımı",
+        "skip": "İçeriğe geç",
+        "primary_nav": "Ana menü",
+        "home": "Ana sayfa",
+        "about": "Hakkında",
+        "breadcrumb": "Sayfa yolu",
+        "hero_eyebrow": "WellNote Lab",
+        "hero_title": "Takviye ve cilt bakımını içerik, doz ve standarda göre okuyun",
+        "hero_desc": "Takviyeler, cilt bakımı ve saç bakımı içeriklerini sade bir dille karşılaştırıyoruz. Etiketteki önemli satırı ve karşılaştırılması gereken referans sayıyı gösteriyoruz.",
+        "hero_cta": "İlk rehberi okuyun",
+        "hero_cta2": "WellNote Lab hakkında",
+        "hero_points_aria": "Editöryel ilkeler",
+        "hero_points": [
+            "Birincil kaynaklar (NIH ODS, resmi kurumlar, hakemli çalışmalar) doğrudan kontrol edilir",
+            "Abartı ve tedavi iddiası yok — yalnızca içerik ve doz bilgisi",
+            "Satış ortaklığı bağlantıları ile editöryel içerik ayrı tutulur",
+        ],
+        "featured": "Öne çıkan rehber",
+        "featured_sub": "Buradan başlayın",
+        "latest": "En yeni",
+        "latest_sub": "Yeni yayınlananlar",
+        "categories": "Konuya göre göz atın",
+        "categories_sub": "Üç konu, tek ölçüt",
+        "reading_time": "{n} dk okuma",
+        "updated": "Güncellendi",
+        "byline": "WellNote Lab Editör Ekibi",
+        "toc": "Bu rehberde",
+        "tags": "Etiketler",
+        "affiliate_label": "Satış ortaklığı bildirimi",
+        "affiliate_text": "Bu sayfadaki bazı bağlantılar satış ortaklığı bağlantısı olabilir; bu bağlantılar üzerinden yapılan alışverişlerden site komisyon kazanabilir.",
+        "affiliate_extra": "Komisyonlar yazının ölçütlerini ve sonuçlarını değiştirmez.",
+        "post_disclaimer": "Bu yazı içerik ve beslenme hakkında genel bilgidir. Tıbbi tavsiye değildir; tanı veya tedavinin yerini almaz. Bir rahatsızlığınız varsa veya ilaç kullanıyorsanız doktorunuza ya da eczacınıza danışın.",
+        "footer_disclaimer": "WellNote Lab içeriklerinin tamamı içerik, miktar ve referans standartlar hakkında genel bilgidir. Tıbbi tavsiye değildir; hiçbir durumu teşhis, tedavi veya önlemez. Takviyeler ilaç değildir; kullanmadan önce bir sağlık uzmanına danışın.",
+        "footer_desc": "Takviye, cilt ve saç bakımını içerik, doz ve standarda göre okuyan notlar. Birincil kaynaklar doğrudan kontrol edilir, abartı yok.",
+        "footer_explore": "Konular",
+        "footer_site": "Site",
+        "note_eyebrow": "Editöryel politika",
+        "note_title": "Reklam ve editöryel içerik ayrıdır",
+        "note_desc": "Birincil kaynakları kontrol eder ve tarihi kaydederiz. Satış ortaklığı bağlantıları ölçütü veya sonucu asla değiştirmez.",
+        "note_cta": "Hakkında ve editöryel ilkeler",
+        "category_eyebrow": "Konu",
+        "article_count": "{n} yazı",
+        "empty_category": "Bu konudaki yazılar hazırlanıyor.",
+        "not_found_title": "Sayfa bulunamadı",
+        "not_found_desc": "Adres değişmiş veya yazı başka bir yere taşınmış olabilir. Ana sayfaya dönüp başka bir rehbere göz atın.",
+        "not_found_cta": "Türkçe ana sayfa",
+        "lang_switch_aria": "Dil seçin",
+        "lang_switch_label": "TR",
+        "alt_home_label": "English",
+        "read": "Oku",
+        "more": "tümü",
+        "back_arrow": "←",
+        "rss_alt_label": "English",
+        "ad_label": "Reklam",
+    },
+    "ar": {
+        "html_lang": "ar",
+        "dir": "rtl",
+        "lang_native": "العربية",
+        "og_locale": "ar_AR",
+        "og_locale_alt": "en_US",
+        "site_title_suffix": "WellNote Lab",
+        "home_title": "WellNote Lab — المكمّلات والعناية بالبشرة تُقرأ بالمكوّن والجرعة والمعيار",
+        "home_og_title": "WellNote Lab — اقرأ البطاقة. قارن الجرعة.",
+        "home_desc": "مقارنات واضحة للمكمّلات ومكوّنات العناية بالبشرة والشعر: ماذا تنظر إليه في البطاقة، وماذا تعني الأرقام، وأي قيمة مرجعية تُقارَن بها.",
+        "brand_sub": "المكمّلات والعناية بالبشرة بالمكوّن والجرعة",
+        "skip": "انتقل إلى المحتوى",
+        "primary_nav": "التنقل الرئيسي",
+        "home": "الرئيسية",
+        "about": "عن الموقع",
+        "breadcrumb": "مسار الصفحة",
+        "hero_eyebrow": "WellNote Lab",
+        "hero_title": "المكمّلات والعناية بالبشرة تُقرأ بالمكوّن والجرعة والمعيار",
+        "hero_desc": "مقارنات واضحة للمكمّلات ومكوّنات العناية بالبشرة والشعر. نشير إلى السطر المهم في البطاقة وإلى الرقم المرجعي الذي يجب مقارنته به.",
+        "hero_cta": "اقرأ الدليل الأول",
+        "hero_cta2": "عن WellNote Lab",
+        "hero_points_aria": "المبادئ التحريرية",
+        "hero_points": [
+            "التحقق المباشر من المصادر الأولية (NIH ODS، الجهات التنظيمية، الدراسات المحكّمة)",
+            "بلا مبالغة ولا ادعاءات علاجية — حقائق المكوّن والجرعة فقط",
+            "الفصل بين الروابط التسويقية والمحتوى التحريري",
+        ],
+        "featured": "الدليل المميّز",
+        "featured_sub": "ابدأ من هنا",
+        "latest": "الأحدث",
+        "latest_sub": "مقالات نُشرت حديثًا",
+        "categories": "تصفّح حسب الموضوع",
+        "categories_sub": "ثلاثة مواضيع، معيار واحد",
+        "reading_time": "قراءة {n} دقيقة",
+        "updated": "حُدِّث",
+        "byline": "هيئة تحرير WellNote Lab",
+        "toc": "في هذا الدليل",
+        "tags": "الوسوم",
+        "affiliate_label": "إفصاح عن الروابط التسويقية",
+        "affiliate_text": "قد تحتوي بعض الروابط في هذه الصفحة على روابط تسويق بالعمولة، وقد يتلقى الموقع عمولة عند الشراء عبرها.",
+        "affiliate_extra": "لا تؤثر العمولات على معاييرنا ولا على استنتاجاتنا.",
+        "post_disclaimer": "هذا المقال معلومات عامة عن المكوّنات والتغذية، وليس نصيحة طبية ولا يغني عن التشخيص أو العلاج. إذا كانت لديك حالة مرضية أو تتناول أدوية فاستشر طبيبك أو الصيدلي.",
+        "footer_disclaimer": "جميع محتويات WellNote Lab معلومات عامة عن المكوّنات والكميات والمعايير المرجعية، وليست نصيحة طبية ولا تشخّص أو تعالج أو تمنع أي حالة. المكمّلات الغذائية ليست أدوية؛ استشر مختصًا قبل الاستخدام.",
+        "footer_desc": "ملاحظات تقرأ المكمّلات والعناية بالبشرة والشعر بالمكوّن والجرعة والمعيار. مصادر أولية تُراجَع مباشرة، بلا مبالغة.",
+        "footer_explore": "المواضيع",
+        "footer_site": "الموقع",
+        "note_eyebrow": "السياسة التحريرية",
+        "note_title": "الإعلان والمحتوى التحريري منفصلان",
+        "note_desc": "نتحقق من المصادر الأولية ونسجّل التاريخ. الروابط التسويقية لا تغيّر المعيار ولا النتيجة.",
+        "note_cta": "عن الموقع وسياسة التحرير",
+        "category_eyebrow": "موضوع",
+        "article_count": "{n} مقال",
+        "empty_category": "مقالات هذا الموضوع قيد الإعداد.",
+        "not_found_title": "الصفحة غير موجودة",
+        "not_found_desc": "قد يكون العنوان قد تغيّر أو نُقل المقال. عُد إلى الصفحة الرئيسية للعثور على دليل آخر.",
+        "not_found_cta": "الصفحة الرئيسية",
+        "lang_switch_aria": "اختر اللغة",
+        "lang_switch_label": "AR",
+        "alt_home_label": "English",
+        "read": "اقرأ",
+        "more": "القائمة",
+        "back_arrow": "→",
+        "rss_alt_label": "English",
+        "ad_label": "إعلان",
+    },
+    "th": {
+        "html_lang": "th",
+        "dir": "ltr",
+        "lang_native": "ไทย",
+        "og_locale": "th_TH",
+        "og_locale_alt": "en_US",
+        "site_title_suffix": "WellNote Lab",
+        "home_title": "WellNote Lab — อ่านอาหารเสริมและสกินแคร์จากส่วนผสม ปริมาณ และเกณฑ์อ้างอิง",
+        "home_og_title": "WellNote Lab — อ่านฉลากให้ขาด เทียบปริมาณให้เป็น",
+        "home_desc": "บทความเปรียบเทียบอาหารเสริม สกินแคร์ และผลิตภัณฑ์ดูแลผมแบบเข้าใจง่าย: ฉลากบอกอะไร ตัวเลขหมายถึงอะไร และควรเทียบกับค่าใด",
+        "brand_sub": "อาหารเสริมและสกินแคร์ อ่านจากส่วนผสมและปริมาณ",
+        "skip": "ข้ามไปยังเนื้อหา",
+        "primary_nav": "เมนูหลัก",
+        "home": "หน้าแรก",
+        "about": "เกี่ยวกับเรา",
+        "breadcrumb": "เส้นทางหน้า",
+        "hero_eyebrow": "WellNote Lab",
+        "hero_title": "อาหารเสริมและสกินแคร์ อ่านจากส่วนผสม ปริมาณ และเกณฑ์อ้างอิง",
+        "hero_desc": "เปรียบเทียบอาหารเสริม สกินแคร์ และผลิตภัณฑ์ดูแลผมด้วยภาษาที่ตรงไปตรงมา เราชี้บรรทัดสำคัญบนฉลากและค่าอ้างอิงที่ควรนำไปเทียบ",
+        "hero_cta": "อ่านคู่มือแรก",
+        "hero_cta2": "เกี่ยวกับ WellNote Lab",
+        "hero_points_aria": "หลักการบรรณาธิการ",
+        "hero_points": [
+            "ตรวจแหล่งข้อมูลปฐมภูมิ (NIH ODS หน่วยงานกำกับดูแล และงานวิจัยที่ผ่านการพิจารณา) ด้วยตนเอง",
+            "ไม่กล่าวเกินจริงและไม่อ้างการรักษา — ให้ข้อเท็จจริงเรื่องส่วนผสมและปริมาณ",
+            "แยกโฆษณาและลิงก์พันธมิตรออกจากเนื้อหา",
+        ],
+        "featured": "คู่มือแนะนำ",
+        "featured_sub": "เริ่มที่นี่",
+        "latest": "ล่าสุด",
+        "latest_sub": "บทความที่เพิ่งเผยแพร่",
+        "categories": "เลือกดูตามหัวข้อ",
+        "categories_sub": "สามหัวข้อ เกณฑ์เดียว",
+        "reading_time": "อ่าน {n} นาที",
+        "updated": "อัปเดต",
+        "byline": "ทีมบรรณาธิการ WellNote Lab",
+        "toc": "ในคู่มือนี้",
+        "tags": "แท็ก",
+        "affiliate_label": "แจ้งลิงก์พันธมิตร",
+        "affiliate_text": "หน้าเหล่านี้อาจมีลิงก์พันธมิตร และเว็บไซต์อาจได้รับค่าคอมมิชชันเมื่อซื้อผ่านลิงก์นั้น",
+        "affiliate_extra": "ค่าคอมมิชชันไม่ส่งผลต่อเกณฑ์หรือข้อสรุปของเรา",
+        "post_disclaimer": "บทความนี้เป็นข้อมูลทั่วไปเรื่องส่วนผสมและโภชนาการ ไม่ใช่คำแนะนำทางการแพทย์และไม่ทดแทนการวินิจฉัยหรือการรักษา หากมีโรคประจำตัวหรือใช้ยา ควรปรึกษาแพทย์หรือเภสัชกร",
+        "footer_disclaimer": "เนื้อหาทั้งหมดของ WellNote Lab เป็นข้อมูลทั่วไปเรื่องส่วนผสม ปริมาณ และเกณฑ์อ้างอิง ไม่ใช่คำแนะนำทางการแพทย์ และไม่ได้ใช้เพื่อวินิจฉัย รักษา หรือป้องกันโรค อาหารเสริมไม่ใช่ยา ปรึกษาผู้เชี่ยวชาญก่อนใช้",
+        "footer_desc": "บันทึกที่อ่านอาหารเสริม สกินแคร์ และการดูแลผมจากส่วนผสม ปริมาณ และเกณฑ์อ้างอิง ตรวจแหล่งข้อมูลปฐมภูมิด้วยตนเอง ไม่กล่าวเกินจริง",
+        "footer_explore": "หัวข้อ",
+        "footer_site": "เว็บไซต์",
+        "note_eyebrow": "นโยบายบรรณาธิการ",
+        "note_title": "โฆษณาและเนื้อหาแยกจากกัน",
+        "note_desc": "เราตรวจแหล่งข้อมูลปฐมภูมิและบันทึกวันที่ตรวจ ลิงก์พันธมิตรไม่เปลี่ยนเกณฑ์หรือข้อสรุป",
+        "note_cta": "เกี่ยวกับเราและนโยบายบรรณาธิการ",
+        "category_eyebrow": "หัวข้อ",
+        "article_count": "{n} บทความ",
+        "empty_category": "กำลังเตรียมบทความในหัวข้อนี้",
+        "not_found_title": "ไม่พบหน้าที่ต้องการ",
+        "not_found_desc": "ที่อยู่อาจเปลี่ยนไปหรือบทความถูกย้าย กลับไปหน้าแรกเพื่อค้นหาบทความอื่น",
+        "not_found_cta": "หน้าแรกภาษาไทย",
+        "lang_switch_aria": "เลือกภาษา",
+        "lang_switch_label": "TH",
+        "alt_home_label": "English",
+        "read": "อ่าน",
+        "more": "ทั้งหมด",
+        "back_arrow": "←",
+        "rss_alt_label": "English",
+        "ad_label": "โฆษณา",
+    },
+    "bg": {
+        "html_lang": "bg",
+        "dir": "ltr",
+        "lang_native": "Български",
+        "og_locale": "bg_BG",
+        "og_locale_alt": "en_US",
+        "site_title_suffix": "WellNote Lab",
+        "home_title": "WellNote Lab — Добавки и грижа за кожата, четени по съставка, доза и стандарт",
+        "home_og_title": "WellNote Lab — Прочетете етикета. Сравнете дозата.",
+        "home_desc": "Разбираеми сравнения на добавки, грижа за кожата и косата: какво да гледате на етикета, какво означават числата и с коя референтна стойност да ги сравнявате.",
+        "brand_sub": "Добавки и грижа за кожата по съставка и доза",
+        "skip": "Към съдържанието",
+        "primary_nav": "Основна навигация",
+        "home": "Начало",
+        "about": "За сайта",
+        "breadcrumb": "Навигационна пътека",
+        "hero_eyebrow": "WellNote Lab",
+        "hero_title": "Добавки и грижа за кожата по съставка, доза и стандарт",
+        "hero_desc": "Разбираеми сравнения на добавки, грижа за кожата и косата. Посочваме реда на етикета, който има значение, и референтното число, с което да го сравните.",
+        "hero_cta": "Прочетете първото ръководство",
+        "hero_cta2": "За WellNote Lab",
+        "hero_points_aria": "Редакционни принципи",
+        "hero_points": [
+            "Проверка на първични източници (NIH ODS, регулатори, рецензирани изследвания)",
+            "Без преувеличения и лечебни обещания — само факти за съставката и дозата",
+            "Партньорските връзки са отделени от редакционното съдържание",
+        ],
+        "featured": "Препоръчано ръководство",
+        "featured_sub": "Започнете тук",
+        "latest": "Най-ново",
+        "latest_sub": "Ново публикувани",
+        "categories": "Преглед по тема",
+        "categories_sub": "Три теми, един стандарт",
+        "reading_time": "{n} мин четене",
+        "updated": "Обновено",
+        "byline": "Редакция WellNote Lab",
+        "toc": "В това ръководство",
+        "tags": "Етикети",
+        "affiliate_label": "Разкриване на партньорски връзки",
+        "affiliate_text": "Някои връзки на тази страница може да са партньорски и сайтът може да получи комисиона при покупка през тях.",
+        "affiliate_extra": "Комисионите не променят нашите критерии и изводи.",
+        "post_disclaimer": "Тази статия е обща информация за съставки и хранене. Тя не е медицински съвет и не замества диагноза или лечение. Ако имате заболяване или приемате лекарства, консултирайте се с лекар или фармацевт.",
+        "footer_disclaimer": "Цялото съдържание на WellNote Lab е обща информация за съставки, количества и референтни стандарти. То не е медицински съвет и не диагностицира, лекува или предотвратява заболявания. Добавките не са лекарства; преди употреба се консултирайте със специалист.",
+        "footer_desc": "Бележки за добавки, грижа за кожата и косата по съставка, доза и стандарт. Първичните източници се проверяват директно, без преувеличения.",
+        "footer_explore": "Теми",
+        "footer_site": "Сайт",
+        "note_eyebrow": "Редакционна политика",
+        "note_title": "Рекламата и редакционното съдържание са отделни",
+        "note_desc": "Проверяваме първични източници и записваме датата. Партньорските връзки никога не променят стандарта или извода.",
+        "note_cta": "За сайта и редакционната политика",
+        "category_eyebrow": "Тема",
+        "article_count": "{n} статии",
+        "empty_category": "Статии по тази тема предстоят.",
+        "not_found_title": "Страницата не е намерена",
+        "not_found_desc": "Адресът може да се е променил или статията да е преместена. Върнете се в началото, за да намерите друг материал.",
+        "not_found_cta": "Начало на български",
+        "lang_switch_aria": "Изберете език",
+        "lang_switch_label": "BG",
+        "alt_home_label": "English",
+        "read": "Прочетете",
+        "more": "всички",
+        "back_arrow": "←",
+        "rss_alt_label": "English",
+        "ad_label": "Реклама",
     },
 }
 
 CALLOUT_LABELS = {
     "ko": {"summary": "핵심 요약", "note": "참고", "warning": "주의", "tip": "핵심 요약"},
     "en": {"summary": "At a glance", "note": "Note", "warning": "Caution", "tip": "At a glance"},
+    "tr": {"summary": "Kısaca", "note": "Not", "warning": "Dikkat", "tip": "Kısaca"},
+    "ar": {"summary": "ملخص سريع", "note": "ملاحظة", "warning": "تحذير", "tip": "ملخص سريع"},
+    "th": {"summary": "สรุปสั้น ๆ", "note": "หมายเหตุ", "warning": "ข้อควรระวัง", "tip": "สรุปสั้น ๆ"},
+    "bg": {"summary": "Накратко", "note": "Бележка", "warning": "Внимание", "tip": "Накратко"},
+}
+
+# Right-to-left languages (adds dir="rtl" to <html> and RTL CSS adjustments).
+RTL_LANGS = {"ar", "he", "fa", "ur"}
+
+# Localised month names for display dates (index 1..12).
+MONTHS: dict[str, list[str]] = {
+    "tr": ["Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran", "Temmuz", "Ağustos", "Eylül", "Ekim", "Kasım", "Aralık"],
+    "ar": ["يناير", "فبراير", "مارس", "أبريل", "مايو", "يونيو", "يوليو", "أغسطس", "سبتمبر", "أكتوبر", "نوفمبر", "ديسمبر"],
+    "th": ["มกราคม", "กุมภาพันธ์", "มีนาคม", "เมษายน", "พฤษภาคม", "มิถุนายน", "กรกฎาคม", "สิงหาคม", "กันยายน", "ตุลาคม", "พฤศจิกายน", "ธันวาคม"],
+    "bg": ["януари", "февруари", "март", "април", "май", "юни", "юли", "август", "септември", "октомври", "ноември", "декември"],
+}
+
+# RFC 5646 language tags for RSS <language>.
+RSS_LANG_CODES: dict[str, str] = {
+    "ko": "ko-KR",
+    "en": "en-US",
+    "tr": "tr-TR",
+    "ar": "ar",
+    "th": "th-TH",
+    "bg": "bg-BG",
 }
 
 COVER_VARIANTS = ["", "card-cover--alt", "card-cover--sand"]
@@ -314,6 +607,8 @@ def format_date_iso(iso: str, lang: str) -> str:
         return iso
     if lang == "ko":
         return f"{dt.year}년 {dt.month}월 {dt.day}일"
+    if lang in MONTHS:
+        return f"{dt.day} {MONTHS[lang][dt.month - 1]} {dt.year}"
     return f"{dt.strftime('%B')} {dt.day}, {dt.year}"
 
 
@@ -373,7 +668,12 @@ def parse_front_matter(text: str) -> tuple[dict, str]:
 def heading_id(text: str) -> str:
     t = strip_tags(text).strip().lower()
     t = unicodedata.normalize("NFC", t)
-    t = re.sub(r"[^\w가-힣\s-]", "", t)
+    kept = []
+    for ch in t:
+        category = unicodedata.category(ch)
+        if ch in " -_" or category[0] in ("L", "N", "M"):
+            kept.append(ch)
+    t = "".join(kept)
     t = re.sub(r"\s+", "-", t).strip("-")
     return t or "section"
 
@@ -703,9 +1003,11 @@ class Post:
 
 
 def reading_minutes(plain: str, lang: str) -> int:
-    if lang == "ko":
+    if lang in ("ko", "th", "ja", "zh"):
+        # Character-based scripts (no space-delimited words): count CJK/Thai characters.
         chars = len(re.sub(r"\s", "", plain))
-        return max(1, round(chars / 500))
+        per_min = {"ko": 500, "th": 700, "ja": 500, "zh": 450}.get(lang, 500)
+        return max(1, round(chars / per_min))
     words = len(plain.split())
     return max(1, round(words / 220))
 
@@ -911,11 +1213,19 @@ def breadcrumb_block(lang: str, items: list[tuple[str, str]]) -> dict:
     }
 
 
+OG_FALLBACK_LANGS = ["ko", "en"]
+
+
 def og_image_for(lang: str, slug: str | None = None) -> str | None:
+    """Pick an OG card: slug-language → default-language → en fallback."""
+    order: list[str] = [lang]
+    for fb in OG_FALLBACK_LANGS + ([DEFAULT_LANG] if DEFAULT_LANG not in OG_FALLBACK_LANGS else []):
+        if fb not in order:
+            order.append(fb)
     candidates = []
     if slug:
-        candidates.append(f"assets/img/og/{slug}-{lang}.png")
-    candidates.append(f"assets/img/og/default-{lang}.png")
+        candidates.extend(f"assets/img/og/{slug}-{code}.png" for code in order)
+    candidates.extend(f"assets/img/og/default-{code}.png" for code in order)
     for rel in candidates:
         if (STATIC_DIR / rel).is_file():
             return href("/" + rel)
@@ -969,6 +1279,73 @@ def footer_site_links(lang: str) -> str:
     return "\n".join(rows)
 
 
+def lang_switcher_html(lang: str, alternates: dict[str, str] | None) -> str:
+    """Language dropdown with one link per configured language.
+
+    Scalable to any number of languages: the <details> menu scrolls vertically
+    in CSS, so adding languages to site.config.json needs no template change.
+    """
+    alternates = alternates or {}
+    rows = []
+    for code in LANGS:
+        ui_code = ui_for(code)
+        target = alternates.get(code) or home_path(code)
+        is_current = code == lang
+        current_attr = ' aria-current="true"' if is_current else ""
+        cls = "lang-option is-current" if is_current else "lang-option"
+        rows.append(
+            f'          <li><a class="{cls}" href="{attr(href(target))}" hreflang="{attr(code)}" lang="{attr(code)}" '
+            f'data-lang="{attr(code)}"{current_attr}><span class="lang-option-name">{esc(ui_code.get("lang_native", code))}</span>'
+            f'<span class="lang-option-code">{esc(code.upper())}</span></a></li>'
+        )
+    return "\n".join(rows)
+
+
+def og_locale_alternates(lang: str) -> str:
+    rows = []
+    for code in LANGS:
+        if code == lang:
+            continue
+        rows.append(f'  <meta property="og:locale:alternate" content="{attr(ui_for(code)["og_locale"])}">')
+    return "\n".join(rows)
+
+
+def lang_redirect_script() -> str:
+    """Tiny inline script for the root home only: sends visitors to the page
+    matching their saved choice or browser language; falls back to English.
+
+    The supported-language list and paths come from site.config.json at build
+    time, so new languages are picked up automatically.
+    """
+    en_lang = "en" if "en" in LANGS else (LANGS[1] if len(LANGS) > 1 else DEFAULT_LANG)
+    config = {
+        "langs": list(LANGS),
+        "default": DEFAULT_LANG,
+        "home": {code: href(home_path(code)) for code in LANGS},
+        "fallback": href(home_path(en_lang)),
+        "storeKey": "wellnote_lang",
+    }
+    payload = json.dumps(config, ensure_ascii=False).replace("</", "<\\/")
+    js = (
+        "(function(){try{"
+        f"var C={payload};"
+        "var ua=navigator.userAgent||'';"
+        "if(/bot|crawl|spider|slurp|yeti|daumoa|bingbot|yandex|duckduck|baiduspider|facebookexternalhit|lighthouse/i.test(ua))return;"
+        "var pick=null,saved=null;"
+        "try{saved=localStorage.getItem(C.storeKey);}catch(e){}"
+        "if(saved&&C.langs.indexOf(saved)!==-1){pick=saved;}"
+        "else{"
+        "var prefs=(navigator.languages&&navigator.languages.length)?navigator.languages:[navigator.language||''];"
+        "for(var i=0;i<prefs.length;i++){var c=String(prefs[i]||'').toLowerCase().slice(0,2);"
+        "if(C.langs.indexOf(c)!==-1){pick=c;break;}}"
+        "if(!pick)pick=" + json.dumps(en_lang) + ";"
+        "}"
+        "if(pick&&pick!==C.default){location.replace(C.home[pick]||C.fallback);}"
+        "}catch(e){}})();"
+    )
+    return '  <script data-wellnote-lang-redirect>' + js + "</script>"
+
+
 def render_page(
     *,
     lang: str,
@@ -981,15 +1358,17 @@ def render_page(
     og_title: str | None = None,
     og_image: str | None = None,
     hreflang_map: dict[str, str] | None = None,
-    alt_lang: str,
-    alt_path: str,
+    alternates: dict[str, str] | None = None,
     active: str = "",
     robots: str = "index,follow,max-snippet:-1,max-image-preview:large",
     body_class: str = "",
+    lang_redirect: bool = False,
 ) -> str:
     ui = ui_for(lang)
     if hreflang_map is None:
-        hreflang_map = {lang: path}
+        hreflang_map = alternates if alternates else {lang: path}
+    if alternates is None:
+        alternates = dict(hreflang_map)
     image = og_image if og_image is not None else og_image_for(lang)
     og_image_tags = ""
     twitter_image_tag = ""
@@ -1002,8 +1381,11 @@ def render_page(
         )
         twitter_image_tag = f'  <meta name="twitter:image" content="{attr(abs_url(image))}">'
     canonical = abs_url(path)
+    footer_alt_lang = "ko" if lang == "en" and "ko" in LANGS else ("en" if "en" in LANGS and lang != "en" else DEFAULT_LANG)
+    rss_alt_lang = "en" if lang != "en" and "en" in LANGS else DEFAULT_LANG
     mapping = {
         "html_lang": ui["html_lang"],
+        "html_dir": ' dir="rtl"' if ui.get("dir") == "rtl" or lang in RTL_LANGS else "",
         "title": title,
         "description": description,
         "canonical": canonical,
@@ -1011,13 +1393,15 @@ def render_page(
         "robots": robots,
         "site_name": "WellNote Lab",
         "og_locale": ui["og_locale"],
-        "og_locale_alt": ui["og_locale_alt"],
+        "og_locale_alternates": og_locale_alternates(lang),
         "og_type": og_type,
         "og_title": og_title or title,
         "og_image_tags": og_image_tags,
         "twitter_image_tag": twitter_image_tag,
         "rss_url": abs_url(rss_path(lang)),
-        "rss_alt_url": abs_url(rss_path(next((l for l in LANGS if l != lang), lang))),
+        "rss_alt_url": abs_url(rss_path(rss_alt_lang)),
+        "rss_alt_label": ui_for(rss_alt_lang).get("lang_native", rss_alt_lang.upper()),
+        "lang_redirect_script": lang_redirect_script() if lang_redirect else "",
         "prefix": PREFIX,
         "asset_ver": ASSET_VER,
         "adsense_head": adsense_head(),
@@ -1028,10 +1412,9 @@ def render_page(
         "home_href": href(home_path(lang)),
         "brand_sub": ui["brand_sub"],
         "nav_links": nav_links(lang, active),
-        "lang_switch_href": href(alt_path),
-        "lang_switch_code": next((l for l in LANGS if l != lang), lang),
         "lang_switch_aria": ui["lang_switch_aria"],
         "lang_switch_label": ui["lang_switch_label"],
+        "lang_switch_options": lang_switcher_html(lang, alternates),
         "content": content,
         "footer_desc": ui["footer_desc"],
         "footer_cat_links": footer_cat_links(lang),
@@ -1039,9 +1422,9 @@ def render_page(
         "footer_disclaimer": ui["footer_disclaimer"],
         "year": str(datetime.now(KST).year),
         "sitemap_url": abs_url("/sitemap.xml"),
-        "alt_home_href": href(home_path(next((l for l in LANGS if l != lang), lang))),
-        "alt_lang": next((l for l in LANGS if l != lang), lang),
-        "alt_home_label": ui["alt_home_label"],
+        "alt_home_href": href(home_path(footer_alt_lang)),
+        "alt_lang": footer_alt_lang,
+        "alt_home_label": "한국어" if footer_alt_lang == "ko" else "English",
         "verification_meta_placeholder": "",
     }
     return fill("base.html", mapping)
@@ -1178,7 +1561,6 @@ def build_home(lang: str) -> str:
         },
     )
 
-    alt_lang = next((l for l in LANGS if l != lang), lang)
     hreflang_map = {l: home_path(l) for l in LANGS}
     latest_mod = max([p.updated for p in posts], default="2026-12-30")
     website = website_block(lang)
@@ -1209,10 +1591,10 @@ def build_home(lang: str) -> str:
         og_type="website",
         og_title=ui["home_og_title"],
         hreflang_map=hreflang_map,
-        alt_lang=alt_lang,
-        alt_path=home_path(alt_lang),
+        alternates=hreflang_map,
         active="home",
         body_class="page-home",
+        lang_redirect=(lang == DEFAULT_LANG),
     )
 
 
@@ -1268,13 +1650,12 @@ def build_post(post: Post) -> str:
     lang = post.lang
     ui = ui_for(lang)
     path = post_path(post)
-    alt_lang = next((l for l in LANGS if l != lang), lang)
-    counterpart = PAIRS.get(post.translation_key, {}).get(alt_lang)
-    alt_path = post_path(counterpart) if counterpart else home_path(alt_lang)
-
-    hreflang_map = {post.lang: path}
-    if counterpart:
-        hreflang_map[counterpart.lang] = post_path(counterpart)
+    alternates = {
+        l: post_path(alt_post)
+        for l, alt_post in PAIRS.get(post.translation_key, {}).items()
+        if alt_post.type == post.type
+    }
+    hreflang_map = dict(alternates)
 
     cat_name = category_name(lang, post.category) if post.category else ui["home"]
     cat_href = href(category_path(lang, post.category)) if post.category else href(home_path(lang))
@@ -1316,6 +1697,7 @@ def build_post(post: Post) -> str:
             "adsense_bottom": adsense_slot(lang, "in_article_bottom"),
             "tags_html": tags_html,
             "home_href": href(home_path(lang)),
+            "back_arrow": ui.get("back_arrow", "←"),
         },
     )
 
@@ -1354,8 +1736,7 @@ def build_post(post: Post) -> str:
         og_title=post.title,
         og_image=og_image,
         hreflang_map=hreflang_map,
-        alt_lang=alt_lang,
-        alt_path=alt_path,
+        alternates=alternates,
         active=f"cat:{post.category}" if post.category else "",
         robots="index,follow,max-snippet:-1,max-image-preview:large",
         body_class="page-post",
@@ -1367,12 +1748,12 @@ def build_page(post: Post) -> str:
     lang = post.lang
     ui = ui_for(lang)
     path = post_path(post)
-    alt_lang = next((l for l in LANGS if l != lang), lang)
-    counterpart = PAIRS.get(post.translation_key, {}).get(alt_lang)
-    alt_path = post_path(counterpart) if counterpart else home_path(alt_lang)
-    hreflang_map = {post.lang: path}
-    if counterpart:
-        hreflang_map[counterpart.lang] = post_path(counterpart)
+    alternates = {
+        l: post_path(alt_post)
+        for l, alt_post in PAIRS.get(post.translation_key, {}).items()
+        if alt_post.type == post.type
+    }
+    hreflang_map = dict(alternates)
 
     crumbs = [(ui["home"], home_path(lang)), (post.title, None)]
     content = fill(
@@ -1411,8 +1792,7 @@ def build_page(post: Post) -> str:
         og_type="website",
         og_title=post.title,
         hreflang_map=hreflang_map,
-        alt_lang=alt_lang,
-        alt_path=alt_path,
+        alternates=alternates,
         active="about" if post.slug == "about" else "",
         body_class="page-page",
     )
@@ -1425,7 +1805,6 @@ def build_category(lang: str, cat: dict) -> tuple[str, bool]:
     name = cat.get(lang, {}).get("name", slug)
     description = cat.get(lang, {}).get("description", "")
     posts = [p for p in posts_for(lang, "post") if p.category == slug]
-    alt_lang = next((l for l in LANGS if l != lang), lang)
     hreflang_map = {l: category_path(l, slug) for l in LANGS}
 
     if posts:
@@ -1486,8 +1865,7 @@ def build_category(lang: str, cat: dict) -> tuple[str, bool]:
         og_type="website",
         og_title=f"{name} — WellNote Lab",
         hreflang_map=hreflang_map,
-        alt_lang=alt_lang,
-        alt_path=category_path(alt_lang, slug),
+        alternates=hreflang_map,
         active=f"cat:{slug}",
         robots=robots,
         body_class="page-category",
@@ -1498,7 +1876,7 @@ def build_category(lang: str, cat: dict) -> tuple[str, bool]:
 def build_404() -> str:
     lang = DEFAULT_LANG
     ui = ui_for(lang)
-    alt_lang = next((l for l in LANGS if l != lang), lang)
+    alt_lang = "en" if (lang != "en" and "en" in LANGS) else DEFAULT_LANG
     content = fill(
         "notfound.html",
         {
@@ -1509,7 +1887,7 @@ def build_404() -> str:
             "home_href": href(home_path(lang)),
             "alt_home_href": href(home_path(alt_lang)),
             "alt_lang": alt_lang,
-            "alt_cta": "English home" if alt_lang == "en" else ui["alt_home_label"],
+            "alt_cta": "English home" if alt_lang == "en" else ("한국어 홈" if alt_lang == "ko" else ui_for(alt_lang)["home"]),
         },
     )
     return render_page(
@@ -1521,8 +1899,7 @@ def build_404() -> str:
         jsonld=[],
         og_type="website",
         hreflang_map={},
-        alt_lang=alt_lang,
-        alt_path=home_path(alt_lang),
+        alternates={},
         robots="noindex,follow",
         body_class="page-404",
     )
@@ -1551,7 +1928,7 @@ def build_rss(lang: str) -> str:
             f"      <description>{xml_escape(post.description)}</description>{cats}\n"
             "    </item>"
         )
-    lang_code = "ko-KR" if lang == "ko" else "en-US"
+    lang_code = RSS_LANG_CODES.get(lang, lang)
     return (
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">\n'
@@ -1598,36 +1975,103 @@ def build_sitemap(entries: list[dict]) -> str:
 
 def build_robots() -> str:
     sitemap_line = f"Sitemap: {abs_url('/sitemap.xml')}"
-    return (
-        "# robots.txt — WellNote Lab\n"
-        f"# {abs_url('/')}\n"
-        "\n"
-        "# Google\n"
-        "User-agent: Googlebot\n"
-        "Allow: /\n"
-        "\n"
-        "# Naver (Yeti)\n"
-        "User-agent: Yeti\n"
-        "Allow: /\n"
-        "\n"
-        "# Daum / Kakao (Daumoa)\n"
-        "User-agent: Daumoa\n"
-        "Allow: /\n"
-        "\n"
-        "# Bing\n"
-        "User-agent: Bingbot\n"
-        "Allow: /\n"
-        "\n"
-        "# Yandex\n"
-        "User-agent: Yandex\n"
-        "Allow: /\n"
-        "\n"
-        "# Everything else\n"
-        "User-agent: *\n"
-        "Allow: /\n"
-        "\n"
-        f"{sitemap_line}\n"
-    )
+    standard_bots = [
+        ("Google", "Googlebot"),
+        ("Naver (Yeti)", "Yeti"),
+        ("Daum / Kakao (Daumoa)", "Daumoa"),
+        ("Bing", "Bingbot"),
+        ("Yandex", "Yandex"),
+        ("DuckDuckGo", "DuckDuckBot"),
+        ("Apple", "Applebot"),
+    ]
+    # AI search / assistant crawlers are explicitly allowed so the site can be
+    # quoted with correct attribution in ChatGPT Search, Perplexity, Claude, etc.
+    ai_bots = [
+        ("OpenAI — ChatGPT search & training", "GPTBot"),
+        ("OpenAI — ChatGPT search", "OAI-SearchBot"),
+        ("OpenAI — user-initiated browsing", "ChatGPT-User"),
+        ("Anthropic — Claude", "ClaudeBot"),
+        ("Anthropic — Claude search", "Claude-SearchBot"),
+        ("Anthropic — user-initiated", "Claude-User"),
+        ("Perplexity", "PerplexityBot"),
+        ("Perplexity — user-initiated", "Perplexity-User"),
+        ("Google — AI experiences", "Google-Extended"),
+        ("Apple — AI", "Applebot-Extended"),
+        ("Common Crawl", "CCBot"),
+        ("Cohere", "cohere-ai"),
+        ("Meta AI", "meta-externalagent"),
+        ("Amazon", "Amazonbot"),
+        ("DuckDuckGo — AI answers", "DuckAssistBot"),
+    ]
+    parts = [
+        "# robots.txt — WellNote Lab",
+        f"# {abs_url('/')}",
+        f"# LLM-friendly index: {abs_url('/llms.txt')}",
+        "",
+    ]
+    for label, agent in standard_bots:
+        parts += [f"# {label}", f"User-agent: {agent}", "Allow: /", ""]
+    parts += ["# AI search and assistant crawlers", ""]
+    for label, agent in ai_bots:
+        parts += [f"# {label}", f"User-agent: {agent}", "Allow: /", ""]
+    parts += ["# Everything else", "User-agent: *", "Allow: /", "", sitemap_line, ""]
+    return "\n".join(parts)
+
+
+def build_llms_txt() -> str:
+    """llms.txt — a compact Markdown map of the site for AI search crawlers."""
+    lines = [
+        "# WellNote Lab",
+        "",
+        "> WellNote Lab is an editorial site that reads supplements, skincare, and hair-care products "
+        "through ingredients, amounts, and reference standards. Primary sources (NIH ODS, MFDS, EFSA "
+        "and EU scientific opinions, peer-reviewed studies) are checked directly; no hype, no treatment "
+        "claims. Affiliate links are disclosed and kept separate from editorial.",
+        "",
+        "Key facts:",
+        f"- Site: {abs_url('/')}",
+        "- Languages: " + ", ".join(code + " (" + ui_for(code).get("lang_native", code) + ")" for code in LANGS),
+        "- Default language: " + DEFAULT_LANG + f" ({abs_url(home_path(DEFAULT_LANG))}); x-default points to the Korean root home.",
+        "- Content is general information only, not medical advice.",
+        f"- Sitemap: {abs_url('/sitemap.xml')}",
+        f"- Feeds: " + ", ".join(f"{code}: {abs_url(rss_path(code))}" for code in LANGS),
+        "",
+        "## Language home pages",
+        "",
+    ]
+    for code in LANGS:
+        ui = ui_for(code)
+        lines.append(f"- [{ui.get('lang_native', code)} ({code}) — {ui['home_title']}]({abs_url(home_path(code))})")
+    lines += ["", "## Articles"]
+    for code in LANGS:
+        posts = posts_for(code, "post")
+        if not posts:
+            continue
+        lines += ["", f"### {ui_for(code).get('lang_native', code)} ({code})", ""]
+        for post in posts:
+            lines.append(
+                f"- [{post.title}]({abs_url(post_path(post))}) — {post.description} "
+                f"(published {post.date}, updated {post.updated})"
+            )
+    lines += ["", "## Pages"]
+    for code in LANGS:
+        pages = posts_for(code, "page")
+        if not pages:
+            continue
+        lines += ["", f"### {ui_for(code).get('lang_native', code)} ({code})", ""]
+        for page in pages:
+            lines.append(f"- [{page.title}]({abs_url(post_path(page))}) — {page.description}")
+    lines += [
+        "",
+        "## Categories",
+        "",
+    ]
+    for code in LANGS:
+        for cat in CATEGORIES:
+            name = cat.get(code, {}).get("name", cat["slug"])
+            lines.append(f"- [{name} ({code})]({abs_url(category_path(code, cat['slug']))})")
+    lines.append("")
+    return "\n".join(lines)
 
 
 def build_ads_txt() -> str:
@@ -1762,6 +2206,7 @@ def build() -> dict:
     # 8. Sitemap, robots, ads.txt, CNAME, .nojekyll
     write(DIST_DIR / "sitemap.xml", build_sitemap(sitemap_entries))
     write(DIST_DIR / "robots.txt", build_robots())
+    write(DIST_DIR / "llms.txt", build_llms_txt())
     write(DIST_DIR / "ads.txt", build_ads_txt())
     write(DIST_DIR / ".nojekyll", "")
     custom_domain = str(CFG.get("custom_domain", "")).strip()

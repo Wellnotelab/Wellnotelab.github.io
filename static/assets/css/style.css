@@ -101,7 +101,7 @@ p {
 
 .skip-link {
   position: absolute;
-  left: 1rem;
+  inset-inline-start: 1rem;
   top: -100px;
   z-index: 200;
   padding: 0.6rem 1rem;
@@ -192,7 +192,7 @@ p {
   display: flex;
   align-items: center;
   gap: 0.25rem;
-  margin-left: auto;
+  margin-inline-start: auto;
   flex-wrap: wrap;
 }
 
@@ -219,28 +219,141 @@ p {
 
 .header-actions {
   flex-shrink: 0;
+  position: relative;
 }
 
+/* Language switcher: <details> dropdown that scrolls when many languages exist.
+   Adding languages to site.config.json needs no CSS change. */
 .lang-switch {
+  position: relative;
+}
+
+.lang-switch-toggle {
   display: inline-flex;
   align-items: center;
-  justify-content: center;
-  min-width: 46px;
-  padding: 0.42rem 0.8rem;
+  gap: 0.4rem;
+  min-width: 54px;
+  padding: 0.42rem 0.75rem;
   border: 1px solid var(--line-strong);
   border-radius: 999px;
   background: var(--surface);
   color: var(--green-800);
   font-size: 0.82rem;
   font-weight: 700;
-  letter-spacing: 0.06em;
-  text-decoration: none;
+  letter-spacing: 0.04em;
+  line-height: 1.2;
+  cursor: pointer;
+  list-style: none;
+  user-select: none;
   transition: border-color 0.15s ease, background 0.15s ease;
 }
 
-.lang-switch:hover {
+.lang-switch-toggle::-webkit-details-marker {
+  display: none;
+}
+
+.lang-switch-toggle:hover,
+.lang-switch[open] .lang-switch-toggle {
   border-color: var(--green-700);
   background: var(--surface-tint);
+}
+
+.lang-switch-toggle:focus-visible {
+  outline: 2px solid var(--green-600);
+  outline-offset: 2px;
+}
+
+.lang-switch-globe {
+  flex-shrink: 0;
+  color: var(--green-700);
+}
+
+.lang-switch-code {
+  letter-spacing: 0.06em;
+}
+
+.lang-switch-caret {
+  width: 0;
+  height: 0;
+  border-inline-start: 4px solid transparent;
+  border-inline-end: 4px solid transparent;
+  border-top: 5px solid currentColor;
+  transition: transform 0.15s ease;
+}
+
+.lang-switch[open] .lang-switch-caret {
+  transform: rotate(180deg);
+}
+
+.lang-menu {
+  position: absolute;
+  top: calc(100% + 0.45rem);
+  inset-inline-end: 0;
+  z-index: 150;
+  width: max-content;
+  min-width: 190px;
+  max-width: min(92vw, 420px);
+  max-height: min(70vh, 420px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 0.4rem;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  box-shadow: var(--shadow-md);
+}
+
+.lang-menu-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0.15rem;
+}
+
+.lang-option {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.45rem 0.65rem;
+  border-radius: var(--radius-sm);
+  color: var(--ink-soft);
+  font-size: 0.88rem;
+  font-weight: 500;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background 0.12s ease, color 0.12s ease;
+}
+
+.lang-option:hover {
+  background: var(--surface-tint);
+  color: var(--green-800);
+}
+
+.lang-option.is-current {
+  background: var(--green-800);
+  color: #fff;
+  font-weight: 700;
+}
+
+.lang-option-code {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+}
+
+.lang-option.is-current .lang-option-code {
+  color: #cfe5dd;
+}
+
+/* Two columns when there is room (suits 6+ languages and scales to 15+). */
+@media (min-width: 640px) {
+  .lang-menu-list {
+    grid-template-columns: repeat(2, minmax(150px, 1fr));
+  }
 }
 
 /* ---------- Buttons ---------- */
@@ -815,6 +928,12 @@ p {
   max-width: 860px;
 }
 
+[dir="rtl"] .post-header {
+  background:
+    radial-gradient(900px 420px at 12% -18%, rgba(47, 156, 139, 0.13), transparent 62%),
+    var(--bg);
+}
+
 .post-kicker {
   display: flex;
   flex-wrap: wrap;
@@ -924,14 +1043,15 @@ p {
   display: flex;
   flex-direction: column;
   gap: 0.25rem;
-  border-left: 2px solid var(--line);
+  border-inline-start: 2px solid var(--line);
 }
 
 .toc-link {
   display: block;
-  padding: 0.22rem 0 0.22rem 0.75rem;
-  margin-left: -2px;
-  border-left: 2px solid transparent;
+  padding-block: 0.22rem;
+  padding-inline: 0.75rem 0;
+  margin-inline-start: -2px;
+  border-inline-start: 2px solid transparent;
   color: var(--ink-soft);
   line-height: 1.5;
   text-decoration: none;
@@ -942,13 +1062,13 @@ p {
 }
 
 .toc-link.is-active {
-  border-left-color: var(--green-700);
+  border-inline-start-color: var(--green-700);
   color: var(--green-800);
   font-weight: 600;
 }
 
 .toc-link--sub {
-  padding-left: 1.4rem;
+  padding-inline-start: 1.4rem;
   font-size: 0.78rem;
   color: var(--muted);
 }
@@ -1004,12 +1124,12 @@ p {
 .prose ul,
 .prose ol {
   margin: 0 0 1.25em;
-  padding-left: 1.35em;
+  padding-inline-start: 1.35em;
 }
 
 .prose li {
   margin-bottom: 0.45em;
-  padding-left: 0.15em;
+  padding-inline-start: 0.15em;
 }
 
 .prose li::marker {
@@ -1063,8 +1183,9 @@ p {
 .prose blockquote {
   margin: 0 0 1.3em;
   padding: 0.9rem 1.2rem;
-  border-left: 3px solid var(--green-600);
-  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  border-inline-start: 3px solid var(--green-600);
+  border-start-end-radius: var(--radius-sm);
+  border-end-end-radius: var(--radius-sm);
   background: var(--surface-tint);
   color: var(--ink-soft);
 }
@@ -1160,7 +1281,7 @@ p {
 .table-wrap td {
   padding: 0.75rem 0.95rem;
   border-bottom: 1px solid var(--line);
-  text-align: left;
+  text-align: start;
   vertical-align: top;
 }
 
@@ -1206,7 +1327,7 @@ p {
   font-weight: 700;
   color: var(--muted);
   letter-spacing: 0.06em;
-  margin-right: 0.2rem;
+  margin-inline-end: 0.2rem;
 }
 
 .tag {
@@ -1280,7 +1401,7 @@ p {
 }
 
 .footer-logo span {
-  margin-left: 0.35rem;
+  margin-inline-start: 0.35rem;
   font-family: var(--font-sans);
   font-size: 0.85rem;
   font-weight: 500;
@@ -1345,6 +1466,99 @@ p {
   color: #b9d2c9;
 }
 
+/* ---------- Language-specific typography ---------- */
+
+html[lang="th"] body,
+html[lang="th"] h1,
+html[lang="th"] h2,
+html[lang="th"] h3,
+html[lang="th"] h4 {
+  font-family: "Noto Sans Thai", "Sarabun", "Leelawadee UI", "Tahoma", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  word-break: normal;
+  line-height: 1.9;
+}
+
+html[lang="th"] h1,
+html[lang="th"] h2,
+html[lang="th"] h3 {
+  line-height: 1.55;
+}
+
+html[lang="ar"] body {
+  font-family: "Noto Sans Arabic", "Segoe UI", Tahoma, "Geeza Pro", "Dubai", -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+  line-height: 1.9;
+}
+
+html[lang="ar"] h1,
+html[lang="ar"] h2,
+html[lang="ar"] h3,
+html[lang="ar"] h4 {
+  font-family: "Noto Naskh Arabic", "Amiri", "Segoe UI", Tahoma, "Geeza Pro", serif;
+  letter-spacing: 0;
+  line-height: 1.5;
+}
+
+/* ---------- RTL layout adjustments (Arabic and future RTL languages) ---------- */
+
+[dir="rtl"] body {
+  text-align: right;
+}
+
+[dir="rtl"] .eyebrow,
+[dir="rtl"] .toc-title,
+[dir="rtl"] .callout-title,
+[dir="rtl"] .footer-title,
+[dir="rtl"] .tags-label,
+[dir="rtl"] .badge,
+[dir="rtl"] .nav-link,
+[dir="rtl"] .lang-switch-toggle,
+[dir="rtl"] .lang-option-code {
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+[dir="rtl"] .reading-progress {
+  inset: 0 0 auto auto;
+  background: linear-gradient(270deg, var(--teal-500), var(--green-800));
+}
+
+[dir="rtl"] .hero {
+  background:
+    radial-gradient(1100px 520px at 12% -12%, rgba(47, 156, 139, 0.16), transparent 62%),
+    radial-gradient(760px 420px at 108% 108%, rgba(180, 133, 58, 0.1), transparent 60%),
+    var(--bg);
+}
+
+[dir="rtl"] .prose h2::before {
+  margin-inline-start: auto;
+}
+
+[dir="rtl"] .table-wrap tbody td:first-child {
+  font-weight: 600;
+}
+
+[dir="rtl"] .hero-actions,
+[dir="rtl"] .post-kicker,
+[dir="rtl"] .post-meta,
+[dir="rtl"] .breadcrumb,
+[dir="rtl"] .section-head {
+  text-align: right;
+}
+
+[dir="rtl"] .lang-menu {
+  inset-inline-end: 0;
+}
+
+[dir="rtl"] .post-back a,
+[dir="rtl"] .breadcrumb a {
+  unicode-bidi: plaintext;
+}
+
+[dir="rtl"] .prose code {
+  direction: ltr;
+  unicode-bidi: embed;
+}
+
 /* ---------- Responsive ---------- */
 
 @media (max-width: 1024px) {
@@ -1367,7 +1581,7 @@ p {
   .site-nav {
     order: 3;
     width: 100%;
-    margin-left: 0;
+    margin-inline-start: 0;
     flex-wrap: nowrap;
     overflow-x: auto;
     padding-bottom: 0.15rem;
@@ -1379,7 +1593,7 @@ p {
   }
 
   .header-actions {
-    margin-left: auto;
+    margin-inline-start: auto;
   }
 
   .featured-card {

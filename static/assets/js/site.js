@@ -73,4 +73,31 @@
       observer.observe(p.target);
     });
   }
+  /* Language switcher: remember the visitor's manual choice and close on outside click */
+  var langSwitch = document.querySelector(".lang-switch");
+  if (langSwitch) {
+    Array.prototype.slice.call(langSwitch.querySelectorAll(".lang-option")).forEach(function (link) {
+      link.addEventListener("click", function () {
+        var code = link.getAttribute("data-lang");
+        if (!code) return;
+        try {
+          window.localStorage.setItem("wellnote_lang", code);
+        } catch (e) {
+          /* storage blocked: ignore */
+        }
+      });
+    });
+    document.addEventListener("click", function (event) {
+      if (langSwitch.hasAttribute("open") && !langSwitch.contains(event.target)) {
+        langSwitch.removeAttribute("open");
+      }
+    });
+    document.addEventListener("keydown", function (event) {
+      if (event.key === "Escape" && langSwitch.hasAttribute("open")) {
+        langSwitch.removeAttribute("open");
+        var summary = langSwitch.querySelector("summary");
+        if (summary) summary.focus();
+      }
+    });
+  }
 })();

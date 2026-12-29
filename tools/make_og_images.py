@@ -12,13 +12,19 @@ Usage:
     python3 tools/make_og_images.py
 """
 
+import json
+import shutil
 from pathlib import Path
+from urllib.parse import urlparse
 
 from PIL import Image, ImageDraw, ImageFont
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT_DIR = ROOT / "static" / "assets" / "img" / "og"
 OUT_DIR.mkdir(parents=True, exist_ok=True)
+
+_cfg = json.loads((ROOT / "site.config.json").read_text(encoding="utf-8"))
+SITE_HOST = _cfg.get("custom_domain") or urlparse(_cfg.get("site_url", "")).netloc or "wellnotelab.github.io"
 
 W, H = 1200, 630
 BG = (251, 250, 246)
@@ -105,7 +111,7 @@ def make_card(
     # Small rule + site url at panel bottom
     d.rectangle([52, H - 92, 112, H - 88], fill=MINT)
     f_url = font(LATIN_SANS_BOLD, 21)
-    d.text((52, H - 74), "wellnotelab.github.io", font=f_url, fill=(196, 220, 212))
+    d.text((52, H - 74), SITE_HOST, font=f_url, fill=(196, 220, 212))
 
     # Right side
     rx = panel_w + 66
@@ -172,5 +178,63 @@ def main():
     )
 
 
+def main_extra_languages():
+    """Right-to-left / non-Latin scripts without installed fonts reuse the
+    English card; Latin-script languages get their own localised card."""
+    make_card(
+        "default-tr.png",
+        label="WN",
+        label_sub="WellNote Lab",
+        eyebrow="İçerik · Doz · Standart",
+        title="Etiketi okuyun.\nDozu karşılaştırın.",
+        subtitle="Takviye ve cilt bakımı içerikleri, sade bir dille",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=60,
+    )
+    make_card(
+        "magnesium-types-comparison-tr.png",
+        label="Mg",
+        label_sub="Magnezyum · 24,305",
+        eyebrow="Takviye Karşılaştırmaları",
+        title="Magnezyum: Oksit, Sitrat, Glisinat",
+        subtitle="Etiket aslında ne söylüyor",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=54,
+    )
+    make_card(
+        "default-bg.png",
+        label="WN",
+        label_sub="WellNote Lab",
+        eyebrow="Съставка · Доза · Стандарт",
+        title="Прочетете етикета.\nСравнете дозата.",
+        subtitle="Добавки и грижа за кожата на разбираем език",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=58,
+    )
+    make_card(
+        "magnesium-types-comparison-bg.png",
+        label="Mg",
+        label_sub="Магнезий · 24,305",
+        eyebrow="Сравнения на добавки",
+        title="Магнезий: оксид, цитрат, глицинат",
+        subtitle="Какво всъщност казва етикетът",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=52,
+    )
+    # Arabic and Thai have no installed display font for Pillow: reuse the English card.
+    shutil.copyfile(OUT_DIR / "default-en.png", OUT_DIR / "default-ar.png")
+    shutil.copyfile(OUT_DIR / "default-en.png", OUT_DIR / "default-th.png")
+    shutil.copyfile(
+        OUT_DIR / "magnesium-types-comparison-en.png",
+        OUT_DIR / "magnesium-types-comparison-ar.png",
+    )
+    shutil.copyfile(
+        OUT_DIR / "magnesium-types-comparison-en.png",
+        OUT_DIR / "magnesium-types-comparison-th.png",
+    )
+    print("copied en cards for ar/th")
+
+
 if __name__ == "__main__":
     main()
+    main_extra_languages()

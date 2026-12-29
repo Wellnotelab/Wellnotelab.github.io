@@ -6,12 +6,19 @@
   "bing_site_verification": "",
   "yandex_verification": "8ab9c87498069eb0",
   "default_lang": "ko",
-  "languages": ["ko", "en"],
+  "languages": [
+    "ko",
+    "en",
+    "tr",
+    "ar",
+    "th",
+    "bg"
+  ],
   "brand": "WellNote Lab",
   "brand_ko": "웰노트랩",
   "author": "WellNote Lab Editorial",
   "adsense": {
-    "client": "",
+    "client": "ca-pub-2593360757733558",
     "slots": {
       "in_article_top": "",
       "in_article_bottom": "",
@@ -32,6 +39,22 @@
       "en": {
         "name": "Supplement Comparisons",
         "description": "Similar-looking supplements differ in form, elemental dose, and price. We break down how to read the label and compare options."
+      },
+      "tr": {
+        "name": "Takviye Karşılaştırmaları",
+        "description": "Benzer görünen takviyeler form, elementel doz ve fiyat bakımından farklıdır. Etiketi okumanın kurallarını ve seçenekleri karşılaştırıyoruz."
+      },
+      "ar": {
+        "name": "مقارنات المكمّلات",
+        "description": "المكمّلات المتشابهة تختلف في الشكل والجرعة العنصرية والسعر. نشرح كيف تقرأ البطاقة ونقارن الخيارات."
+      },
+      "th": {
+        "name": "เปรียบเทียบอาหารเสริม",
+        "description": "อาหารเสริมที่ดูคล้ายกันต่างกันที่รูปแบบ ปริมาณธาตุจริง และราคา เราอธิบายวิธีอ่านฉลากและเปรียบเทียบทางเลือก"
+      },
+      "bg": {
+        "name": "Сравнения на добавки",
+        "description": "Еднакви на вид добавки се различават по форма, елементарна доза и цена. Показваме как да четете етикета и да сравнявате."
       }
     },
     {
@@ -43,6 +66,22 @@
       "en": {
         "name": "Safety & Timing",
         "description": "What to take, when, and what to separate it from: upper limits, spacing, and interactions."
+      },
+      "tr": {
+        "name": "Güvenlik ve Zamanlama",
+        "description": "Neyi ne zaman ve neyden ayrı almalı? Üst limitler, zaman aralıkları ve etkileşimler."
+      },
+      "ar": {
+        "name": "السلامة والتوقيت",
+        "description": "ماذا تأخذ، ومتى، وعمّا تفصله: الحدود العليا، والفترات الزمنية، والتفاعلات."
+      },
+      "th": {
+        "name": "ความปลอดภัยและเวลารับประทาน",
+        "description": "กินอะไร เมื่อไหร่ และต้องห่างจากอะไร: ขีดจำกัดสูงสุด ช่วงเวลา และปฏิกิริยาระหว่างกัน"
+      },
+      "bg": {
+        "name": "Безопасност и време",
+        "description": "Какво, кога и от какво да отделяте: горни граници, интервали и взаимодействия."
       }
     },
     {
@@ -54,6 +93,22 @@
       "en": {
         "name": "Skin & Hair Ingredients",
         "description": "Topical and oral ingredients compared on the same plain terms."
+      },
+      "tr": {
+        "name": "Cilt ve Saç İçerikleri",
+        "description": "Topikal ve oral içerikler aynı sade ölçütlerle karşılaştırılır."
+      },
+      "ar": {
+        "name": "مكوّنات العناية بالبشرة والشعر",
+        "description": "مقارنة المكوّنات الموضعية والفموية بالمعايير نفسها."
+      },
+      "th": {
+        "name": "ส่วนผสมดูแลผิวและผม",
+        "description": "เปรียบเทียบส่วนผสมแบบทาและแบบกินด้วยเกณฑ์เดียวกัน"
+      },
+      "bg": {
+        "name": "Съставки за кожа и коса",
+        "description": "Локални и перорални съставки, сравнени по едни и същи ясни критерии."
       }
     }
   ]
