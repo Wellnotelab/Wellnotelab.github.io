@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="{{html_lang}}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{title}}</title>
+  <meta name="description" content="{{description}}">
+  <link rel="canonical" href="{{canonical}}">
+{{hreflang_links}}
+  <meta name="robots" content="{{robots}}">
+{{verification_meta}}
+  <meta name="theme-color" content="#14544c">
+  <meta name="color-scheme" content="light">
+  <meta property="og:site_name" content="{{site_name}}">
+  <meta property="og:locale" content="{{og_locale}}">
+  <meta property="og:locale:alternate" content="{{og_locale_alt}}">
+  <meta property="og:type" content="{{og_type}}">
+  <meta property="og:title" content="{{og_title}}">
+  <meta property="og:description" content="{{description}}">
+  <meta property="og:url" content="{{canonical}}">
+{{og_image_tags}}
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{og_title}}">
+  <meta name="twitter:description" content="{{description}}">
+{{twitter_image_tag}}
+  <link rel="alternate" type="application/rss+xml" title="{{site_name}} RSS" href="{{rss_url}}">
+  <link rel="alternate" type="application/rss+xml" title="{{site_name}} English RSS" href="{{rss_alt_url}}">
+  <link rel="icon" href="{{prefix}}/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="{{prefix}}/assets/css/style.css">
+{{adsense_head}}
+{{jsonld}}
+</head>
+<body class="{{body_class}}">
+  <div class="reading-progress" aria-hidden="true"></div>
+  <a class="skip-link" href="#main">{{ui.skip}}</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="{{home_href}}" aria-label="{{site_name}} {{ui.home}}">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" width="38" height="38" focusable="false" aria-hidden="true">
+            <rect width="40" height="40" rx="11" fill="#14544c"/>
+            <path d="M20 7.5c6.4 3.6 9.6 8.5 9.6 14 0 5.6-4.2 9.4-9.6 9.4s-9.6-3.8-9.6-9.4c0-5.5 3.2-10.4 9.6-14Z" fill="#fbfaf6"/>
+            <path d="M20 14.2v11.6M14.2 20h11.6" stroke="#14544c" stroke-width="2.3" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">WellNote Lab</span>
+          <span class="brand-sub">{{brand_sub}}</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="{{ui.primary_nav}}">
+{{nav_links}}
+      </nav>
+
+      <div class="header-actions">
+        <a class="lang-switch" href="{{lang_switch_href}}" hreflang="{{lang_switch_code}}" lang="{{lang_switch_code}}" aria-label="{{lang_switch_aria}}">{{lang_switch_label}}</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="site-main">
+{{content}}
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <p class="footer-logo">WellNote Lab <span>웰노트랩</span></p>
+        <p class="footer-desc">{{footer_desc}}</p>
+      </div>
+      <div class="footer-col">
+        <h2 class="footer-title">{{ui.footer_explore}}</h2>
+        <ul class="footer-list">
+{{footer_cat_links}}
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2 class="footer-title">{{ui.footer_site}}</h2>
+        <ul class="footer-list">
+{{footer_site_links}}
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-notice">
+      <p class="footer-disclaimer">{{footer_disclaimer}}</p>
+      <p class="footer-meta">© {{year}} WellNote Lab · <a href="{{rss_url}}">RSS</a> · <a href="{{sitemap_url}}">Sitemap</a> · <a href="{{alt_home_href}}" hreflang="{{alt_lang}}">{{alt_home_label}}</a></p>
+    </div>
+  </footer>
+
+  <script src="{{prefix}}/assets/js/site.js" defer></script>
+</body>
+</html>

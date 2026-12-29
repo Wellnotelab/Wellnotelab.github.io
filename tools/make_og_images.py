@@ -1,0 +1,176 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+Generate 1200x630 Open Graph / social preview images for WellNote Lab.
+
+This is an optional local asset tool: it needs Pillow (PIL) and the Noto CJK
+fonts, but build.py itself has zero third-party dependencies. The generated
+PNGs are committed under static/assets/img/og/ so the site build never needs
+to run this script.
+
+Usage:
+    python3 tools/make_og_images.py
+"""
+
+from pathlib import Path
+
+from PIL import Image, ImageDraw, ImageFont
+
+ROOT = Path(__file__).resolve().parent.parent
+OUT_DIR = ROOT / "static" / "assets" / "img" / "og"
+OUT_DIR.mkdir(parents=True, exist_ok=True)
+
+W, H = 1200, 630
+BG = (251, 250, 246)
+GREEN = (20, 84, 76)
+GREEN_DARK = (13, 56, 50)
+TEAL = (47, 156, 139)
+MINT = (143, 201, 186)
+INK = (22, 32, 30)
+MUTED = (102, 115, 111)
+GOLD = (180, 133, 58)
+SAND_BG = (95, 69, 26)
+
+CJK_SANS = "/usr/share/fonts/pickle-hwp/NotoSansCJKkr-Regular.ttf"
+CJK_SERIF = "/usr/share/fonts/pickle-hwp/NotoSerifCJKkr-Regular.ttf"
+LATIN_SANS_BOLD = "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf"
+LATIN_SERIF_BOLD = "/usr/share/fonts/truetype/liberation/LiberationSerif-Bold.ttf"
+
+
+def font(path: str, size: int) -> ImageFont.FreeTypeFont:
+    return ImageFont.truetype(path, size)
+
+
+def wrap(draw: ImageDraw.ImageDraw, text: str, fnt: ImageFont.FreeTypeFont, max_width: int) -> list[str]:
+    lines: list[str] = []
+    for paragraph in text.split("\n"):
+        words = paragraph.split(" ")
+        current = ""
+        for word in words:
+            trial = (current + " " + word).strip()
+            if draw.textlength(trial, font=fnt) <= max_width or not current:
+                current = trial
+            else:
+                lines.append(current)
+                current = word
+        lines.append(current)
+    return lines
+
+
+def draw_lines(draw, lines, fnt, x, y, fill, line_height, bold_stroke=0):
+    for line in lines:
+        draw.text((x, y), line, font=fnt, fill=fill, stroke_width=bold_stroke, stroke_fill=fill)
+        y += line_height
+    return y
+
+
+def make_card(
+    filename: str,
+    label: str,
+    label_sub: str,
+    eyebrow: str,
+    title: str,
+    subtitle: str,
+    panel_color=GREEN,
+    panel_dark=GREEN_DARK,
+    serif_font=CJK_SERIF,
+    title_size=64,
+    kicker: str = "WELLNOTE LAB",
+):
+    img = Image.new("RGB", (W, H), BG)
+    d = ImageDraw.Draw(img)
+
+    # Left panel (drawn on its own layer so decorative rings are clipped to the panel)
+    panel_w = 420
+    panel = Image.new("RGB", (panel_w, H), panel_color)
+    pd = ImageDraw.Draw(panel)
+    for r, width in ((230, 2), (300, 2), (370, 2)):
+        pd.ellipse(
+            [panel_w - 30 - r, H - 80 - r, panel_w - 30 + r, H - 80 + r],
+            outline=panel_dark,
+            width=width,
+        )
+    pd.ellipse([panel_w - 140, -140, panel_w + 90, 90], outline=panel_dark, width=2)
+    img.paste(panel, (0, 0))
+    d = ImageDraw.Draw(img)
+
+    f_kicker = font(LATIN_SANS_BOLD, 22)
+    d.text((48, 48), kicker, font=f_kicker, fill=MINT)
+
+    f_label = font(serif_font, 150)
+    d.text((42, 128), label, font=f_label, fill=(255, 255, 255), stroke_width=1, stroke_fill=(255, 255, 255))
+    f_sub = font(CJK_SANS, 24)
+    d.text((52, 372), label_sub, font=f_sub, fill=(214, 232, 226))
+
+    # Small rule + site url at panel bottom
+    d.rectangle([52, H - 92, 112, H - 88], fill=MINT)
+    f_url = font(LATIN_SANS_BOLD, 21)
+    d.text((52, H - 74), "wellnotelab.github.io", font=f_url, fill=(196, 220, 212))
+
+    # Right side
+    rx = panel_w + 66
+    rw = W - rx - 58
+    f_eye = font(CJK_SANS, 25)
+    d.text((rx, 70), eyebrow.upper(), font=f_eye, fill=GOLD)
+    d.rectangle([rx, 110, rx + 54, 114], fill=TEAL)
+
+    f_title = font(serif_font, title_size)
+    title_lines = wrap(d, title, f_title, rw)
+    line_height = int(title_size * 1.34)
+    y = 142
+    y = draw_lines(d, title_lines, f_title, rx, y, INK, line_height, bold_stroke=1 if serif_font == CJK_SERIF else 0)
+
+    if subtitle:
+        f_subtitle = font(CJK_SANS, 28)
+        sub_lines = wrap(d, subtitle, f_subtitle, rw)
+        y += 14
+        draw_lines(d, sub_lines, f_subtitle, rx, y, MUTED, 42)
+
+    # Bottom accent
+    d.rectangle([rx, H - 88, rx + 90, H - 84], fill=GOLD)
+    img.save(OUT_DIR / filename, "PNG", optimize=True)
+    print("wrote", OUT_DIR / filename)
+
+
+def main():
+    make_card(
+        "default-ko.png",
+        label="WN",
+        label_sub="웰노트랩 · WellNote Lab",
+        eyebrow="성분 · 함량 · 기준",
+        title="성분과 함량,\n기준으로 읽는\n건강 노트",
+        subtitle="영양제 · 스킨케어 · 헤어케어 성분 비교",
+    )
+    make_card(
+        "default-en.png",
+        label="WN",
+        label_sub="WellNote Lab",
+        eyebrow="Ingredient · Dose · Standard",
+        title="Read the label.\nCompare the dose.",
+        subtitle="Plain-English supplement & skincare comparisons",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=62,
+    )
+    make_card(
+        "magnesium-types-comparison-ko.png",
+        label="Mg",
+        label_sub="Magnesium · 24.305",
+        eyebrow="영양제 성분 비교",
+        title="마그네슘 종류 비교",
+        subtitle="산화 · 구연산 · 글리시네이트, 라벨에서 '진짜 함량'과 형태 읽기",
+        title_size=70,
+    )
+    make_card(
+        "magnesium-types-comparison-en.png",
+        label="Mg",
+        label_sub="Magnesium · 24.305",
+        eyebrow="Supplement Comparisons",
+        title="Magnesium: Oxide vs Citrate vs Glycinate",
+        subtitle="What the label actually tells you",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=58,
+    )
+
+
+if __name__ == "__main__":
+    main()
