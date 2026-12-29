@@ -207,13 +207,13 @@ rm -rf /tmp/wn-ghpages && cp -r dist /tmp/wn-ghpages && cd /tmp/wn-ghpages \
 
 ### 3) `/admin/` 관리자 페이지
 
-빌드하면 `dist/admin/index.html` 이 자동 생성됩니다. 모든 페이지 푸터 맨 아래의 작은 **`관리자`** 링크
-(`<a href="/admin/" rel="nofollow">`, 한국어 외 언어는 `Admin`)로 들어갑니다.
+모든 페이지 푸터 맨 아래의 **`관리자`** 링크가 `/admin/` 으로 연결됩니다. 이 사이트와 저장소는 공개이므로
+`/admin/` 에는 로그인 버튼만 있고, 검색엔진 링크 등 실제 내용은 Google Apps Script 웹 앱에 있습니다.
 
-- `<meta name="robots" content="noindex, nofollow">` — `sitemap.xml` · `rss.xml` · `llms.txt` 에는 넣지 않습니다.
-- Google Search Console · Naver Search Advisor · Bing Webmaster · Yandex Webmaster · 다음 검색 등록 바로가기와
-  `sitemap.xml` / `rss.xml` 원클릭 복사 버튼(인라인 JS만, 외부 스크립트 없음).
-- 상단 요약줄의 언어 수 · HTML/사이트맵 수 · 인증 메타 수 · AdSense ID 는 `site.config.json` 과 빌드 결과에서 자동으로 읽습니다.
+- 웹 앱은 **실행 계정: 나 / 액세스 권한: 나만** 으로 배포해, 구글이 소유자 계정에만 열어 줍니다.
+- 웹 앱 주소(`https://script.google.com/macros/s/.../exec`)는 `site.config.json` 의 `admin_app_url` 에 넣습니다.
+- `/admin/` 은 `noindex, nofollow` 이며 `sitemap.xml` · `rss.xml` · `llms.txt` 에 넣지 않습니다.
+- 운영용 내용을 `templates/admin.html` 에 다시 넣지 마세요. 누구나 볼 수 있습니다.
 
 ## OG 이미지 재생성 (선택)
 

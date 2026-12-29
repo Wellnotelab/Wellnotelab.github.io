@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>관리자 — WellNote Lab</title>
-  <meta name="description" content="WellNote Lab 검색엔진 등록·사이트맵 제출용 관리자 페이지입니다. 검색 결과에 노출되지 않습니다.">
+  <meta name="description" content="WellNote Lab 관리자 로그인 페이지입니다.">
   <meta name="robots" content="noindex, nofollow">
   <link rel="canonical" href="{{canonical}}">
   <meta name="theme-color" content="#14544c">
@@ -80,15 +80,6 @@
       margin-inline: auto;
     }
 
-    .admin-eyebrow {
-      margin: 0 0 0.35rem;
-      font-size: 0.76rem;
-      font-weight: 700;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--green-700);
-    }
-
     .admin-wrap h1 {
       margin: 0 0 0.5rem;
       font-size: clamp(1.55rem, 4vw, 2rem);
@@ -98,83 +89,6 @@
       margin: 0 0 1.15rem;
       font-size: 0.92rem;
       color: var(--muted);
-    }
-
-    .admin-summary {
-      margin: 0 0 1.35rem;
-      padding: 0.65rem 0.9rem;
-      border: 1px solid var(--line);
-      border-radius: var(--radius-md);
-      background: var(--surface-tint);
-      font-size: 0.8rem;
-      line-height: 1.6;
-      color: var(--ink-soft);
-      word-break: keep-all;
-    }
-
-    .admin-grid {
-      display: grid;
-      gap: 0.8rem;
-    }
-
-    .admin-card {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 0.7rem 1rem;
-      padding: 1rem 1.1rem;
-      border: 1px solid var(--line);
-      border-radius: var(--radius-md);
-      background: var(--surface);
-      box-shadow: var(--shadow-sm);
-    }
-
-    .admin-card-main {
-      min-width: 0;
-    }
-
-    .admin-card h2 {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 0.45rem;
-      margin: 0;
-      font-size: 1.02rem;
-      line-height: 1.35;
-    }
-
-    .admin-card-desc {
-      margin: 0.2rem 0 0;
-      font-size: 0.83rem;
-      line-height: 1.5;
-      color: var(--muted);
-    }
-
-    .admin-card-note {
-      margin: 0.3rem 0 0;
-      font-size: 0.78rem;
-      line-height: 1.5;
-      color: var(--gold);
-    }
-
-    .admin-pill {
-      font-family: var(--font-sans);
-      font-size: 0.68rem;
-      font-weight: 600;
-      letter-spacing: 0.02em;
-      padding: 0.08rem 0.45rem;
-      border-radius: 999px;
-      border: 1px solid var(--line-strong);
-      color: var(--muted);
-      background: var(--surface);
-      white-space: nowrap;
-    }
-
-    .admin-pill--on {
-      border-color: #b9ddd2;
-      background: var(--teal-100);
-      color: var(--green-800);
     }
 
     .admin-actions {
@@ -225,87 +139,10 @@
       color: #fff;
     }
 
-    .admin-btn.is-copied {
-      border-color: var(--teal-500);
-      background: var(--teal-100);
-      color: var(--green-900);
-    }
-
-    .admin-quick {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 0.3rem 0.45rem;
-      margin-top: 1.6rem;
-      padding-top: 1rem;
-      border-top: 1px solid var(--line);
-      font-size: 0.78rem;
-      color: var(--muted);
-    }
-
-    .admin-quick-title {
-      font-size: 0.68rem;
-      font-weight: 700;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      color: var(--green-700);
-      margin-inline-end: 0.15rem;
-    }
-
-    .admin-quick a {
-      padding: 0.12rem 0.4rem;
-      border-radius: 6px;
-      color: var(--ink-soft);
-      text-decoration: none;
-    }
-
-    .admin-quick a:hover {
-      background: var(--surface-tint);
-      color: var(--green-800);
-      text-decoration: underline;
-    }
-
-    .admin-toast {
-      position: fixed;
-      left: 50%;
-      bottom: 1.25rem;
-      z-index: 50;
-      max-width: calc(100% - 2rem);
-      padding: 0.55rem 0.95rem;
-      border-radius: 999px;
-      background: var(--green-900);
-      color: #fff;
-      font-size: 0.8rem;
-      line-height: 1.4;
-      text-align: center;
-      opacity: 0;
-      transform: translate(-50%, 0.6rem);
-      pointer-events: none;
-      transition: opacity 0.18s ease, transform 0.18s ease;
-    }
-
-    .admin-toast.is-visible {
-      opacity: 1;
-      transform: translate(-50%, 0);
-    }
-
-    @media (max-width: 560px) {
-      .admin-card {
-        flex-direction: column;
-        align-items: stretch;
-      }
-
-      .admin-actions .admin-btn {
-        flex: 1 1 auto;
-      }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      .admin-btn,
+    .admin-btn,
       .admin-toast {
         transition: none;
       }
-    }
   </style>
 </head>
 <body class="admin-body">
@@ -328,155 +165,9 @@
 
   <main id="main" class="admin-main">
     <div class="container admin-wrap">
-      <p class="admin-eyebrow">WellNote Lab · 운영 도구</p>
-      <h1>검색엔진 등록·확인</h1>
-      <p class="admin-lead">사이트맵과 RSS를 복사해 각 검색엔진에 제출하고, 색인 상태를 확인하는 페이지입니다. 이 페이지는 검색 결과에 노출되지 않습니다.</p>
-
-      <p class="admin-summary" aria-label="현재 세팅 요약">{{summary}}</p>
-
-      <div class="admin-grid">
-        <section class="admin-card" aria-labelledby="admin-google">
-          <div class="admin-card-main">
-            <h2 id="admin-google">Google Search Console {{google_pill}}</h2>
-            <p class="admin-card-desc">색인 상태 확인 · sitemap.xml 제출</p>
-          </div>
-          <div class="admin-actions">
-            <a class="admin-btn admin-btn--primary" href="https://search.google.com/search-console" target="_blank" rel="noopener noreferrer">Search Console 열기 <span aria-hidden="true">↗</span></a>
-            <button type="button" class="admin-btn admin-copy" data-copy="{{sitemap_url}}">sitemap.xml 복사</button>
-          </div>
-        </section>
-
-        <section class="admin-card" aria-labelledby="admin-naver">
-          <div class="admin-card-main">
-            <h2 id="admin-naver">Naver Search Advisor {{naver_pill}}</h2>
-            <p class="admin-card-desc">사이트맵·RSS 제출 · 수집 요청(하루 1회)</p>
-          </div>
-          <div class="admin-actions">
-            <a class="admin-btn admin-btn--primary" href="https://searchadvisor.naver.com/console/board" target="_blank" rel="noopener noreferrer">Search Advisor 열기 <span aria-hidden="true">↗</span></a>
-            <button type="button" class="admin-btn admin-copy" data-copy="{{sitemap_url}}">sitemap.xml 복사</button>
-            <button type="button" class="admin-btn admin-copy" data-copy="{{rss_url}}">rss.xml 복사</button>
-          </div>
-        </section>
-
-        <section class="admin-card" aria-labelledby="admin-bing">
-          <div class="admin-card-main">
-            <h2 id="admin-bing">Bing Webmaster Tools {{bing_pill}}</h2>
-            <p class="admin-card-desc">sitemap.xml 제출</p>
-            <p class="admin-card-note">Google Search Console에서 가져오기 가능</p>
-          </div>
-          <div class="admin-actions">
-            <a class="admin-btn admin-btn--primary" href="https://www.bing.com/webmasters" target="_blank" rel="noopener noreferrer">Bing Webmaster 열기 <span aria-hidden="true">↗</span></a>
-            <button type="button" class="admin-btn admin-copy" data-copy="{{sitemap_url}}">sitemap.xml 복사</button>
-          </div>
-        </section>
-
-        <section class="admin-card" aria-labelledby="admin-yandex">
-          <div class="admin-card-main">
-            <h2 id="admin-yandex">Yandex Webmaster {{yandex_pill}}</h2>
-            <p class="admin-card-desc">사이트 추가 · sitemap.xml 제출</p>
-          </div>
-          <div class="admin-actions">
-            <a class="admin-btn admin-btn--primary" href="https://webmaster.yandex.com/" target="_blank" rel="noopener noreferrer">Yandex Webmaster 열기 <span aria-hidden="true">↗</span></a>
-            <button type="button" class="admin-btn admin-copy" data-copy="{{sitemap_url}}">sitemap.xml 복사</button>
-          </div>
-        </section>
-
-        <section class="admin-card" aria-labelledby="admin-daum">
-          <div class="admin-card-main">
-            <h2 id="admin-daum">다음 검색 등록</h2>
-            <p class="admin-card-desc">사이트 등록 · 소유 확인 후 사이트맵 제출</p>
-          </div>
-          <div class="admin-actions">
-            <a class="admin-btn admin-btn--primary" href="https://register.search.daum.net/index.daum" target="_blank" rel="noopener noreferrer">다음 검색 등록 열기 <span aria-hidden="true">↗</span></a>
-          </div>
-        </section>
-      </div>
-
-      <nav class="admin-quick" aria-label="빠른 확인">
-        <span class="admin-quick-title">빠른 확인</span>
-        <a href="{{prefix}}/sitemap.xml" target="_blank" rel="noopener">sitemap.xml</a>
-        <a href="{{prefix}}/robots.txt" target="_blank" rel="noopener">robots.txt</a>
-        <a href="{{prefix}}/ads.txt" target="_blank" rel="noopener">ads.txt</a>
-        <a href="{{prefix}}/llms.txt" target="_blank" rel="noopener">llms.txt</a>
-        <a href="{{pages_settings_url}}" target="_blank" rel="noopener noreferrer">GitHub Pages 설정</a>
-        <a href="{{adsense_url}}" target="_blank" rel="noopener noreferrer">Google AdSense</a>
-      </nav>
+      <h1>관리자 로그인</h1>
+{{gate}}
     </div>
   </main>
-
-  <div id="admin-toast" class="admin-toast" role="status" aria-live="polite"></div>
-  <script>
-    (function () {
-      var toastEl = document.getElementById('admin-toast');
-      var toastTimer = null;
-
-      function showToast(msg) {
-        if (!toastEl) return;
-        toastEl.textContent = msg;
-        toastEl.classList.add('is-visible');
-        clearTimeout(toastTimer);
-        toastTimer = setTimeout(function () {
-          toastEl.classList.remove('is-visible');
-        }, 2200);
-      }
-
-      function legacyCopy(text) {
-        var ta = document.createElement('textarea');
-        ta.value = text;
-        ta.setAttribute('readonly', '');
-        ta.style.position = 'fixed';
-        ta.style.top = '-1000px';
-        ta.style.opacity = '0';
-        document.body.appendChild(ta);
-        ta.select();
-        var ok = false;
-        try {
-          ok = document.execCommand('copy');
-        } catch (e) {
-          ok = false;
-        }
-        document.body.removeChild(ta);
-        return ok;
-      }
-
-      function markCopied(btn) {
-        var label = btn.getAttribute('data-label') || btn.textContent;
-        btn.setAttribute('data-label', label);
-        btn.textContent = '복사됨 ✓';
-        btn.classList.add('is-copied');
-        clearTimeout(btn._copiedTimer);
-        btn._copiedTimer = setTimeout(function () {
-          btn.textContent = label;
-          btn.classList.remove('is-copied');
-        }, 1800);
-      }
-
-      document.addEventListener('click', function (event) {
-        var target = event.target;
-        var btn = target && target.closest ? target.closest('.admin-copy') : null;
-        if (!btn) return;
-        var text = btn.getAttribute('data-copy') || '';
-        if (!text) return;
-
-        function done(ok) {
-          if (ok) {
-            markCopied(btn);
-            showToast('복사했습니다 · ' + text);
-          } else {
-            showToast('복사하지 못했습니다. 주소를 길게 눌러 직접 복사하세요.');
-          }
-        }
-
-        if (navigator.clipboard && window.isSecureContext) {
-          navigator.clipboard.writeText(text).then(
-            function () { done(true); },
-            function () { done(legacyCopy(text)); }
-          );
-        } else {
-          done(legacyCopy(text));
-        }
-      });
-    })();
-  </script>
 </body>
 </html>
