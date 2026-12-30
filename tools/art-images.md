@@ -14,3 +14,5 @@ summary callout in every language.
 - `sunscreen-chem.webp` — Post 6 (`mineral-vs-chemical-vs-hybrid-sunscreen`)
 - `vitd3k2-chem.webp` — Post 7 (`vitamin-d3-and-k2-why-paired-and-dosage`)
 - `interactions-sketch.webp` — Post 8 (`supplements-you-should-not-take-together`)
+- `probiotics-sketch.webp` — Post 9 (`probiotics-cfu-guarantee-coating-and-timing`)
+- `haircare-chem.webp` — Post 10 (`hair-loss-shampoo-ingredients-biotin-caffeine-minoxidil`)

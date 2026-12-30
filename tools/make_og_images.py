@@ -318,6 +318,50 @@ def main():
         title_size=48,
         sub_font=LATIN_SANS_REGULAR,
     )
+    make_card(
+        "probiotics-cfu-guarantee-coating-and-timing-ko.png",
+        label="CFU",
+        label_sub="프로바이오틱스 · 장용 코팅",
+        eyebrow="영양제 성분 비교",
+        title="유산균 투입균수 vs 보장균수, 장용 코팅과 복용 타이밍",
+        subtitle="1억~100억 CFU · 위산 생존율 · 식전·식후 · 항생제 2시간 · 균주별 근거",
+        title_size=46,
+        label_size=122,
+    )
+    make_card(
+        "probiotics-cfu-guarantee-coating-and-timing-en.png",
+        label="CFU",
+        label_sub="Probiotics · Enteric coating · Timing",
+        eyebrow="Supplement Comparisons",
+        title="Probiotics: Time-of-Manufacture vs Guaranteed CFU",
+        subtitle="Enteric coating, meals, antibiotic spacing, strain evidence",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=46,
+        sub_font=LATIN_SANS_REGULAR,
+        label_size=122,
+    )
+    make_card(
+        "hair-loss-shampoo-ingredients-biotin-caffeine-minoxidil-ko.png",
+        label="5%",
+        label_sub="비오틴 · 카페인 · 미녹시딜",
+        eyebrow="스킨·헤어케어 성분",
+        title="탈모 샴푸 성분 비교: 비오틴·카페인·미녹시딜",
+        subtitle="2–3분 대 4시간 · 성분별 임상 근거 · 식약처 기능성 기준 · 비오틴 검사 간섭",
+        title_size=48,
+        label_size=138,
+    )
+    make_card(
+        "hair-loss-shampoo-ingredients-biotin-caffeine-minoxidil-en.png",
+        label="5%",
+        label_sub="Biotin · Caffeine · Minoxidil",
+        eyebrow="Skin & Hair Ingredients",
+        title="Hair-Loss Shampoo Ingredients Compared",
+        subtitle="2–3 min vs 4 hours, biotin, caffeine, salicylic acid, niacinamide, minoxidil",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=46,
+        sub_font=LATIN_SANS_REGULAR,
+        label_size=138,
+    )
 
 
 def main_extra_languages():
@@ -516,6 +560,54 @@ def main_extra_languages():
         title_size=40,
         sub_font=LATIN_SANS_REGULAR,
     )
+    make_card(
+        "probiotics-cfu-guarantee-coating-and-timing-tr.png",
+        label="CFU",
+        label_sub="Probiyotik · Enterik kaplama · Zamanlama",
+        eyebrow="Takviye karşılaştırmaları",
+        title="Probiyotikte üretim CFU'su mu, garanti CFU mu?",
+        subtitle="Enterik kaplama, öğün, antibiyotik aralığı, suş kanıtları",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=42,
+        sub_font=LATIN_SANS_REGULAR,
+        label_size=122,
+    )
+    make_card(
+        "probiotics-cfu-guarantee-coating-and-timing-bg.png",
+        label="CFU",
+        label_sub="Пробиотици · Чревно покритие · Време",
+        eyebrow="Сравнения на добавки",
+        title="Пробиотици: CFU при производство или гарантирано CFU?",
+        subtitle="Чревно покритие, хранене, антибиотици, данни по щамове",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=38,
+        sub_font=LATIN_SANS_REGULAR,
+        label_size=122,
+    )
+    make_card(
+        "hair-loss-shampoo-ingredients-biotin-caffeine-minoxidil-tr.png",
+        label="5%",
+        label_sub="Biyotin · Kafein · Minoksidil",
+        eyebrow="Cilt ve saç içerikleri",
+        title="Saç dökülmesine karşı şampuan içerikleri",
+        subtitle="2–3 dakika ile 4 saat arasındaki fark; biyotin, kafein, minoksidil kanıtı",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=42,
+        sub_font=LATIN_SANS_REGULAR,
+        label_size=138,
+    )
+    make_card(
+        "hair-loss-shampoo-ingredients-biotin-caffeine-minoxidil-bg.png",
+        label="5%",
+        label_sub="Биотин · Кофеин · Миноксидил",
+        eyebrow="Съставки за кожа и коса",
+        title="Съставки на шампоани при косопад: какво има доказателства?",
+        subtitle="2–3 мин срещу 4 часа, биотин, кофеин, салицилова киселина, миноксидил",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=36,
+        sub_font=LATIN_SANS_REGULAR,
+        label_size=138,
+    )
     # Arabic and Thai have no installed display font for Pillow: reuse the English card.
     shutil.copyfile(OUT_DIR / "default-en.png", OUT_DIR / "default-ar.png")
     shutil.copyfile(OUT_DIR / "default-en.png", OUT_DIR / "default-th.png")
@@ -582,6 +674,22 @@ def main_extra_languages():
     shutil.copyfile(
         OUT_DIR / "supplements-you-should-not-take-together-en.png",
         OUT_DIR / "supplements-you-should-not-take-together-th.png",
+    )
+    shutil.copyfile(
+        OUT_DIR / "probiotics-cfu-guarantee-coating-and-timing-en.png",
+        OUT_DIR / "probiotics-cfu-guarantee-coating-and-timing-ar.png",
+    )
+    shutil.copyfile(
+        OUT_DIR / "probiotics-cfu-guarantee-coating-and-timing-en.png",
+        OUT_DIR / "probiotics-cfu-guarantee-coating-and-timing-th.png",
+    )
+    shutil.copyfile(
+        OUT_DIR / "hair-loss-shampoo-ingredients-biotin-caffeine-minoxidil-en.png",
+        OUT_DIR / "hair-loss-shampoo-ingredients-biotin-caffeine-minoxidil-ar.png",
+    )
+    shutil.copyfile(
+        OUT_DIR / "hair-loss-shampoo-ingredients-biotin-caffeine-minoxidil-en.png",
+        OUT_DIR / "hair-loss-shampoo-ingredients-biotin-caffeine-minoxidil-th.png",
     )
     print("copied en cards for ar/th")
 

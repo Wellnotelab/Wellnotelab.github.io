@@ -68,6 +68,8 @@ for _lang in LANGS:
         f"{_lang}/mineral-vs-chemical-vs-hybrid-sunscreen/index.html",
         f"{_lang}/vitamin-d3-and-k2-why-paired-and-dosage/index.html",
         f"{_lang}/supplements-you-should-not-take-together/index.html",
+        f"{_lang}/probiotics-cfu-guarantee-coating-and-timing/index.html",
+        f"{_lang}/hair-loss-shampoo-ingredients-biotin-caffeine-minoxidil/index.html",
         f"{_lang}/about/index.html",
         f"{_lang}/category/supplement-comparisons/index.html",
         f"{_lang}/category/safety-timing/index.html",
