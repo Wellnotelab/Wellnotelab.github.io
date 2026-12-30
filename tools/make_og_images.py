@@ -84,6 +84,7 @@ def make_card(
     title_size=64,
     kicker: str = "WELLNOTE LAB",
     sub_font=CJK_SANS,
+    label_size: int = 150,
 ):
     img = Image.new("RGB", (W, H), BG)
     d = ImageDraw.Draw(img)
@@ -105,7 +106,7 @@ def make_card(
     f_kicker = font(LATIN_SANS_BOLD, 22)
     d.text((48, 48), kicker, font=f_kicker, fill=MINT)
 
-    f_label = font(serif_font, 150)
+    f_label = font(serif_font, label_size)
     d.text((42, 128), label, font=f_label, fill=(255, 255, 255), stroke_width=1, stroke_fill=(255, 255, 255))
     f_sub = font(sub_font, 24)
     d.text((52, 372), label_sub, font=f_sub, fill=(214, 232, 226))
@@ -275,6 +276,48 @@ def main():
         title_size=46,
         sub_font=LATIN_SANS_REGULAR,
     )
+    make_card(
+        "vitamin-d3-and-k2-why-paired-and-dosage-ko.png",
+        label="D3+K2",
+        label_sub="비타민 D3 · K2 MK-7",
+        eyebrow="영양제 성분 비교",
+        title="비타민 D3 + K2, 왜 같이 먹고 얼마나?",
+        subtitle="MK-7 반감기 · 권장량과 상한섭취량 · 식사 지방 · 와파린 주의",
+        title_size=50,
+        label_size=116,
+    )
+    make_card(
+        "vitamin-d3-and-k2-why-paired-and-dosage-en.png",
+        label="D3+K2",
+        label_sub="Vitamin D3 · K2 MK-7",
+        eyebrow="Supplement Comparisons",
+        title="Vitamin D3 + K2: Why Paired, How Much to Take",
+        subtitle="D2 vs D3, MK-7 half-life, intakes and upper limits, warfarin warning",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=46,
+        sub_font=LATIN_SANS_REGULAR,
+        label_size=116,
+    )
+    make_card(
+        "supplements-you-should-not-take-together-ko.png",
+        label="2h",
+        label_sub="칼슘 · 철분 · 아연 · 마그네슘",
+        eyebrow="복용법·안전 체크",
+        title="같이 먹으면 안 되는 영양제 조합",
+        subtitle="2시간 간격 · 아연과 구리 · 철분과 커피 · 처방약 주의",
+        title_size=52,
+    )
+    make_card(
+        "supplements-you-should-not-take-together-en.png",
+        label="2h",
+        label_sub="Calcium · Iron · Zinc",
+        eyebrow="Safety & Timing",
+        title="Supplements You Should Not Take Together",
+        subtitle="2-hour spacing, zinc & copper, iron & coffee, medication tips",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=48,
+        sub_font=LATIN_SANS_REGULAR,
+    )
 
 
 def main_extra_languages():
@@ -427,6 +470,52 @@ def main_extra_languages():
         title_size=38,
         sub_font=LATIN_SANS_REGULAR,
     )
+    make_card(
+        "vitamin-d3-and-k2-why-paired-and-dosage-tr.png",
+        label="D3+K2",
+        label_sub="D Vitamini · K2 MK-7",
+        eyebrow="TAKVIYE KARSILASTIRMALARI",
+        title="D3 + K2: neden birlikte, ne kadar alınmalı?",
+        subtitle="MK-7 yarı ömrü, doz ve üst sınır, yağlı öğün, varfarin uyarısı",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=42,
+        sub_font=LATIN_SANS_REGULAR,
+        label_size=116,
+    )
+    make_card(
+        "vitamin-d3-and-k2-why-paired-and-dosage-bg.png",
+        label="D3+K2",
+        label_sub="Витамин D3 · K2 MK-7",
+        eyebrow="Сравнения на добавки",
+        title="Витамин D3 + K2: защо заедно и колко?",
+        subtitle="Полуживот на MK-7, дози и горен предел, мазна храна, варфарин",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=40,
+        sub_font=LATIN_SANS_REGULAR,
+        label_size=116,
+    )
+    make_card(
+        "supplements-you-should-not-take-together-tr.png",
+        label="2h",
+        label_sub="Kalsiyum · Demir · Çinko",
+        eyebrow="GUVENLIK VE ZAMANLAMA",
+        title="Birlikte alınmaması gereken takviyeler",
+        subtitle="2 saat ara, çinko–bakır, demir–kahve, reçeteli ilaç uyarısı",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=42,
+        sub_font=LATIN_SANS_REGULAR,
+    )
+    make_card(
+        "supplements-you-should-not-take-together-bg.png",
+        label="2h",
+        label_sub="Калций · Желязо · Цинк",
+        eyebrow="Безопасност и време",
+        title="Добавки, които не се приемат заедно",
+        subtitle="2 часа интервал, цинк–мед, желязо–кафе, предписани лекарства",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=40,
+        sub_font=LATIN_SANS_REGULAR,
+    )
     # Arabic and Thai have no installed display font for Pillow: reuse the English card.
     shutil.copyfile(OUT_DIR / "default-en.png", OUT_DIR / "default-ar.png")
     shutil.copyfile(OUT_DIR / "default-en.png", OUT_DIR / "default-th.png")
@@ -477,6 +566,22 @@ def main_extra_languages():
     shutil.copyfile(
         OUT_DIR / "mineral-vs-chemical-vs-hybrid-sunscreen-en.png",
         OUT_DIR / "mineral-vs-chemical-vs-hybrid-sunscreen-th.png",
+    )
+    shutil.copyfile(
+        OUT_DIR / "vitamin-d3-and-k2-why-paired-and-dosage-en.png",
+        OUT_DIR / "vitamin-d3-and-k2-why-paired-and-dosage-ar.png",
+    )
+    shutil.copyfile(
+        OUT_DIR / "vitamin-d3-and-k2-why-paired-and-dosage-en.png",
+        OUT_DIR / "vitamin-d3-and-k2-why-paired-and-dosage-th.png",
+    )
+    shutil.copyfile(
+        OUT_DIR / "supplements-you-should-not-take-together-en.png",
+        OUT_DIR / "supplements-you-should-not-take-together-ar.png",
+    )
+    shutil.copyfile(
+        OUT_DIR / "supplements-you-should-not-take-together-en.png",
+        OUT_DIR / "supplements-you-should-not-take-together-th.png",
     )
     print("copied en cards for ar/th")
 

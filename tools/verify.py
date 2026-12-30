@@ -66,6 +66,8 @@ for _lang in LANGS:
         f"{_lang}/niacinamide-vs-vitamin-c-order/index.html",
         f"{_lang}/retinol-beginner-strength-and-sandwich-routine/index.html",
         f"{_lang}/mineral-vs-chemical-vs-hybrid-sunscreen/index.html",
+        f"{_lang}/vitamin-d3-and-k2-why-paired-and-dosage/index.html",
+        f"{_lang}/supplements-you-should-not-take-together/index.html",
         f"{_lang}/about/index.html",
         f"{_lang}/category/supplement-comparisons/index.html",
         f"{_lang}/category/safety-timing/index.html",

@@ -12,3 +12,5 @@ summary callout in every language.
 - `niacinamide-vitc-chem.webp` — Post 4 (`niacinamide-vs-vitamin-c-order`)
 - `retinol-chem.webp` — Post 5 (`retinol-beginner-strength-and-sandwich-routine`)
 - `sunscreen-chem.webp` — Post 6 (`mineral-vs-chemical-vs-hybrid-sunscreen`)
+- `vitd3k2-chem.webp` — Post 7 (`vitamin-d3-and-k2-why-paired-and-dosage`)
+- `interactions-sketch.webp` — Post 8 (`supplements-you-should-not-take-together`)
