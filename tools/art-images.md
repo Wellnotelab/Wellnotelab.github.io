@@ -11,3 +11,4 @@ summary callout in every language.
 - `timing-sketch.webp` — Post 3 (`supplement-timing-empty-stomach-vs-with-food`)
 - `niacinamide-vitc-chem.webp` — Post 4 (`niacinamide-vs-vitamin-c-order`)
 - `retinol-chem.webp` — Post 5 (`retinol-beginner-strength-and-sandwich-routine`)
+- `sunscreen-chem.webp` — Post 6 (`mineral-vs-chemical-vs-hybrid-sunscreen`)

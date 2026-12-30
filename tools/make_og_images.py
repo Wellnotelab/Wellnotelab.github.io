@@ -255,6 +255,26 @@ def main():
         title_size=44,
         sub_font=LATIN_SANS_REGULAR,
     )
+    make_card(
+        "mineral-vs-chemical-vs-hybrid-sunscreen-ko.png",
+        label="SPF",
+        label_sub="무기자차 · 유기자차 · 혼합자차",
+        eyebrow="스킨·헤어케어 성분",
+        title="무기자차 vs 유기자차 vs 혼합자차",
+        subtitle="산화아연·이산화티타늄 차이 · SPF·PA 읽는 법 · 백탁과 재도포",
+        title_size=48,
+    )
+    make_card(
+        "mineral-vs-chemical-vs-hybrid-sunscreen-en.png",
+        label="SPF",
+        label_sub="Mineral · Chemical · Hybrid",
+        eyebrow="Skin & Hair Ingredients",
+        title="Mineral vs. Chemical vs. Hybrid Sunscreen",
+        subtitle="Zinc oxide, titanium dioxide, SPF & PA, white cast, reapplication",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=46,
+        sub_font=LATIN_SANS_REGULAR,
+    )
 
 
 def main_extra_languages():
@@ -385,6 +405,28 @@ def main_extra_languages():
         title_size=38,
         sub_font=LATIN_SANS_REGULAR,
     )
+    make_card(
+        "mineral-vs-chemical-vs-hybrid-sunscreen-tr.png",
+        label="SPF",
+        label_sub="Mineral · Kimyasal · Hibrit",
+        eyebrow="Cilt ve Saç İçerikleri",
+        title="Mineral, kimyasal ve hibrit güneş kremi",
+        subtitle="Çinko oksit, SPF–PA okuma, beyaz iz ve yeniden sürme",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=42,
+        sub_font=LATIN_SANS_REGULAR,
+    )
+    make_card(
+        "mineral-vs-chemical-vs-hybrid-sunscreen-bg.png",
+        label="SPF",
+        label_sub="Минерален · Химичен · Хибриден",
+        eyebrow="Съставки за кожа и коса",
+        title="Минерален, химичен или хибриден слънцезащитен крем",
+        subtitle="Цинков оксид, SPF–PA, бял отпечатък и обновяване",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=38,
+        sub_font=LATIN_SANS_REGULAR,
+    )
     # Arabic and Thai have no installed display font for Pillow: reuse the English card.
     shutil.copyfile(OUT_DIR / "default-en.png", OUT_DIR / "default-ar.png")
     shutil.copyfile(OUT_DIR / "default-en.png", OUT_DIR / "default-th.png")
@@ -427,6 +469,14 @@ def main_extra_languages():
     shutil.copyfile(
         OUT_DIR / "retinol-beginner-strength-and-sandwich-routine-en.png",
         OUT_DIR / "retinol-beginner-strength-and-sandwich-routine-th.png",
+    )
+    shutil.copyfile(
+        OUT_DIR / "mineral-vs-chemical-vs-hybrid-sunscreen-en.png",
+        OUT_DIR / "mineral-vs-chemical-vs-hybrid-sunscreen-ar.png",
+    )
+    shutil.copyfile(
+        OUT_DIR / "mineral-vs-chemical-vs-hybrid-sunscreen-en.png",
+        OUT_DIR / "mineral-vs-chemical-vs-hybrid-sunscreen-th.png",
     )
     print("copied en cards for ar/th")
 
