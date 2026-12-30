@@ -16,3 +16,5 @@ summary callout in every language.
 - `interactions-sketch.webp` — Post 8 (`supplements-you-should-not-take-together`)
 - `probiotics-sketch.webp` — Post 9 (`probiotics-cfu-guarantee-coating-and-timing`)
 - `haircare-chem.webp` — Post 10 (`hair-loss-shampoo-ingredients-biotin-caffeine-minoxidil`)
+- `iron-chem.webp` — Post 11 (`iron-supplement-absorption-heme-vs-non-heme-coffee-timing`)
+- `collagen-chem.webp` — Post 12 (`low-molecular-weight-collagen-peptides-dalton-guide`)

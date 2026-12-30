@@ -362,6 +362,50 @@ def main():
         sub_font=LATIN_SANS_REGULAR,
         label_size=138,
     )
+    make_card(
+        "iron-supplement-absorption-heme-vs-non-heme-coffee-timing-ko.png",
+        label="Fe",
+        label_sub="헴철 · 비헴철 · 흡수 타이밍",
+        eyebrow="복용 시간과 안전",
+        title="철분제 흡수율 높이는 법: 헴철 vs 비헴철",
+        subtitle="비타민C 2–5배 · 커피 39%·차 64%·칼슘 50–60% ↓ · 격일 복용 · 레보티록신 4시간",
+        title_size=46,
+        label_size=128,
+    )
+    make_card(
+        "iron-supplement-absorption-heme-vs-non-heme-coffee-timing-en.png",
+        label="Fe",
+        label_sub="Heme vs Non-heme · Absorption Timing",
+        eyebrow="Safety & Timing",
+        title="How to Absorb More Iron from Supplements",
+        subtitle="Vitamin C 2–5×, coffee 39%, tea 64%, calcium 50–60% lower; alternate-day dosing; levothyroxine 4 h",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=44,
+        sub_font=LATIN_SANS_REGULAR,
+        label_size=128,
+    )
+    make_card(
+        "low-molecular-weight-collagen-peptides-dalton-guide-ko.png",
+        label="Da",
+        label_sub="콜라겐 펩타이드 · 분자량 · 근거",
+        eyebrow="영양제 성분 비교",
+        title="저분자 콜라겐 분자량 비교: 피쉬 vs 동물성",
+        subtitle="300 kDa → 2–6 kDa → 300 Da · 비타민C · 식약처 인정 · 메타분석의 한계",
+        title_size=46,
+        label_size=138,
+    )
+    make_card(
+        "low-molecular-weight-collagen-peptides-dalton-guide-en.png",
+        label="Da",
+        label_sub="Collagen Peptides · Dalton · Evidence",
+        eyebrow="Supplement Comparisons",
+        title="Collagen Peptides by Dalton: Fish vs Bovine",
+        subtitle="300 kDa → 2–6 kDa → 300 Da, vitamin C, MFDS doses, limits of meta-analyses",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=44,
+        sub_font=LATIN_SANS_REGULAR,
+        label_size=138,
+    )
 
 
 def main_extra_languages():
@@ -608,6 +652,54 @@ def main_extra_languages():
         sub_font=LATIN_SANS_REGULAR,
         label_size=138,
     )
+    make_card(
+        "iron-supplement-absorption-heme-vs-non-heme-coffee-timing-tr.png",
+        label="Fe",
+        label_sub="Hem vs Non-hem · Emilim zamanlaması",
+        eyebrow="Güvenlik ve zamanlama",
+        title="Demir takviyesinin emilimini artırma",
+        subtitle="C vitamini 2–5× · kahve %39, çay %64, kalsiyum %50–60 ↓ · gün aşırı · levotiroksin 4 saat",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=40,
+        sub_font=LATIN_SANS_REGULAR,
+        label_size=128,
+    )
+    make_card(
+        "iron-supplement-absorption-heme-vs-non-heme-coffee-timing-bg.png",
+        label="Fe",
+        label_sub="Хемово · нехемово · време",
+        eyebrow="Безопасност и време",
+        title="Как да подобрим усвояването на желязо",
+        subtitle="Витамин C 2–5× · кафе 39%, чай 64%, калций 50–60% ↓ · през ден · левотироксин 4 ч",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=38,
+        sub_font=LATIN_SANS_REGULAR,
+        label_size=128,
+    )
+    make_card(
+        "low-molecular-weight-collagen-peptides-dalton-guide-tr.png",
+        label="Da",
+        label_sub="Kolajen peptitleri · Dalton · Kanıt",
+        eyebrow="Takviye karşılaştırmaları",
+        title="Kolajen peptitlerinde molekül ağırlığı",
+        subtitle="300 kDa → 2–6 kDa → 300 Da · C vitamini · MFDS · meta-analiz sınırları",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=40,
+        sub_font=LATIN_SANS_REGULAR,
+        label_size=138,
+    )
+    make_card(
+        "low-molecular-weight-collagen-peptides-dalton-guide-bg.png",
+        label="Da",
+        label_sub="Колагенови пептиди · долтони · доказателства",
+        eyebrow="Сравнения на добавки",
+        title="Колагенови пептиди по долтони: риба срещу говеждо",
+        subtitle="300 kDa → 2–6 kDa → 300 Da · витамин C · MFDS · граници на метаанализите",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=36,
+        sub_font=LATIN_SANS_REGULAR,
+        label_size=138,
+    )
     # Arabic and Thai have no installed display font for Pillow: reuse the English card.
     shutil.copyfile(OUT_DIR / "default-en.png", OUT_DIR / "default-ar.png")
     shutil.copyfile(OUT_DIR / "default-en.png", OUT_DIR / "default-th.png")
@@ -690,6 +782,22 @@ def main_extra_languages():
     shutil.copyfile(
         OUT_DIR / "hair-loss-shampoo-ingredients-biotin-caffeine-minoxidil-en.png",
         OUT_DIR / "hair-loss-shampoo-ingredients-biotin-caffeine-minoxidil-th.png",
+    )
+    shutil.copyfile(
+        OUT_DIR / "iron-supplement-absorption-heme-vs-non-heme-coffee-timing-en.png",
+        OUT_DIR / "iron-supplement-absorption-heme-vs-non-heme-coffee-timing-ar.png",
+    )
+    shutil.copyfile(
+        OUT_DIR / "iron-supplement-absorption-heme-vs-non-heme-coffee-timing-en.png",
+        OUT_DIR / "iron-supplement-absorption-heme-vs-non-heme-coffee-timing-th.png",
+    )
+    shutil.copyfile(
+        OUT_DIR / "low-molecular-weight-collagen-peptides-dalton-guide-en.png",
+        OUT_DIR / "low-molecular-weight-collagen-peptides-dalton-guide-ar.png",
+    )
+    shutil.copyfile(
+        OUT_DIR / "low-molecular-weight-collagen-peptides-dalton-guide-en.png",
+        OUT_DIR / "low-molecular-weight-collagen-peptides-dalton-guide-th.png",
     )
     print("copied en cards for ar/th")
 
