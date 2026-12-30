@@ -235,6 +235,26 @@ def main():
         serif_font=LATIN_SERIF_BOLD,
         title_size=50,
     )
+    make_card(
+        "retinol-beginner-strength-and-sandwich-routine-ko.png",
+        label="A",
+        label_sub="레티놀 · 초보자 가이드",
+        eyebrow="스킨·헤어케어 성분",
+        title="레티놀 초보자 함량 선택법과 샌드위치 루틴",
+        subtitle="레티노이드 단계 · 0.01–0.1% 시작법 · 주 1–2회에서 매일까지",
+        title_size=48,
+    )
+    make_card(
+        "retinol-beginner-strength-and-sandwich-routine-en.png",
+        label="A",
+        label_sub="Retinol · Beginner Guide",
+        eyebrow="Skin & Hair Ingredients",
+        title="Retinol for Beginners: Strength & the Sandwich Routine",
+        subtitle="The retinoid ladder, 0.01–0.1% start, and building up to nightly",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=44,
+        sub_font=LATIN_SANS_REGULAR,
+    )
 
 
 def main_extra_languages():
@@ -343,6 +363,28 @@ def main_extra_languages():
         title_size=42,
         sub_font=LATIN_SANS_REGULAR,
     )
+    make_card(
+        "retinol-beginner-strength-and-sandwich-routine-tr.png",
+        label="A",
+        label_sub="Retinol · Yeni Başlayanlar",
+        eyebrow="Yüz ve Saç",
+        title="Retinole yeni başlayanlar: doz ve sandviç rutini",
+        subtitle="Retinoid basamağı, 0.01–0.1% başlangıç ve her geceye geçiş",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=40,
+        sub_font=LATIN_SANS_REGULAR,
+    )
+    make_card(
+        "retinol-beginner-strength-and-sandwich-routine-bg.png",
+        label="A",
+        label_sub="Ретинол · За начинаещи",
+        eyebrow="Съставки за кожа и коса",
+        title="Ретинол за начинаещи: концентрация и сандвич рутина",
+        subtitle="Стълбицата на ретиноидите, старт 0.01–0.1% и до всяка вечер",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=38,
+        sub_font=LATIN_SANS_REGULAR,
+    )
     # Arabic and Thai have no installed display font for Pillow: reuse the English card.
     shutil.copyfile(OUT_DIR / "default-en.png", OUT_DIR / "default-ar.png")
     shutil.copyfile(OUT_DIR / "default-en.png", OUT_DIR / "default-th.png")
@@ -377,6 +419,14 @@ def main_extra_languages():
     shutil.copyfile(
         OUT_DIR / "niacinamide-vs-vitamin-c-order-en.png",
         OUT_DIR / "niacinamide-vs-vitamin-c-order-th.png",
+    )
+    shutil.copyfile(
+        OUT_DIR / "retinol-beginner-strength-and-sandwich-routine-en.png",
+        OUT_DIR / "retinol-beginner-strength-and-sandwich-routine-ar.png",
+    )
+    shutil.copyfile(
+        OUT_DIR / "retinol-beginner-strength-and-sandwich-routine-en.png",
+        OUT_DIR / "retinol-beginner-strength-and-sandwich-routine-th.png",
     )
     print("copied en cards for ar/th")
 

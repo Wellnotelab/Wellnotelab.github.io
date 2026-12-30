@@ -10,3 +10,4 @@ summary callout in every language.
 - `omega3-chem.webp` — Post 2 (`rtg-omega-3-vs-regular`)
 - `timing-sketch.webp` — Post 3 (`supplement-timing-empty-stomach-vs-with-food`)
 - `niacinamide-vitc-chem.webp` — Post 4 (`niacinamide-vs-vitamin-c-order`)
+- `retinol-chem.webp` — Post 5 (`retinol-beginner-strength-and-sandwich-routine`)

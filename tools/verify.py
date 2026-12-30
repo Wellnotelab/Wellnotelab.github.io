@@ -64,6 +64,7 @@ for _lang in LANGS:
         f"{_lang}/rtg-omega-3-vs-regular/index.html",
         f"{_lang}/supplement-timing-empty-stomach-vs-with-food/index.html",
         f"{_lang}/niacinamide-vs-vitamin-c-order/index.html",
+        f"{_lang}/retinol-beginner-strength-and-sandwich-routine/index.html",
         f"{_lang}/about/index.html",
         f"{_lang}/category/supplement-comparisons/index.html",
         f"{_lang}/category/safety-timing/index.html",
