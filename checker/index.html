@@ -1,0 +1,1011 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>영양제 조합 체크기 | WellNote Lab</title>
+<meta name="description" content="먹고 있는 영양제를 선택하면 충돌·주의 조합, 시너지 조합, 자동 하루 복용 시간표를 바로 계산하는 WellNote Lab 무료 도구입니다.">
+<link rel="canonical" href="https://wellnote.semihlee.com/checker/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="영양제 조합 체크기 | WellNote Lab">
+<meta property="og:description" content="14종 인기 영양제의 흡수 충돌, 주의 간격, 시너지 조합과 자동 복용 시간표를 한눈에 확인하세요.">
+<meta property="og:url" content="https://wellnote.semihlee.com/checker/">
+<meta property="og:image" content="https://wellnote.semihlee.com/assets/img/og/default-ko.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="WellNote Lab — 영양제 조합 체크기">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="영양제 조합 체크기 | WellNote Lab">
+<meta name="twitter:description" content="14종 인기 영양제의 흡수 충돌, 주의 간격, 시너지 조합과 자동 복용 시간표를 한눈에 확인하세요.">
+<meta name="twitter:image" content="https://wellnote.semihlee.com/assets/img/og/default-ko.png">
+<link rel="alternate" hreflang="ko" href="https://wellnote.semihlee.com/checker/">
+<link rel="alternate" hreflang="en" href="https://wellnote.semihlee.com/checker/">
+<link rel="alternate" hreflang="tr" href="https://wellnote.semihlee.com/checker/">
+<link rel="alternate" hreflang="ar" href="https://wellnote.semihlee.com/checker/">
+<link rel="alternate" hreflang="th" href="https://wellnote.semihlee.com/checker/">
+<link rel="alternate" hreflang="bg" href="https://wellnote.semihlee.com/checker/">
+<link rel="alternate" hreflang="ru" href="https://wellnote.semihlee.com/checker/">
+<link rel="alternate" hreflang="de" href="https://wellnote.semihlee.com/checker/">
+<link rel="alternate" hreflang="fr" href="https://wellnote.semihlee.com/checker/">
+<link rel="alternate" hreflang="el" href="https://wellnote.semihlee.com/checker/">
+<link rel="alternate" hreflang="pl" href="https://wellnote.semihlee.com/checker/">
+<link rel="alternate" hreflang="ky" href="https://wellnote.semihlee.com/checker/">
+<link rel="alternate" hreflang="ja" href="https://wellnote.semihlee.com/checker/">
+<link rel="alternate" hreflang="zh" href="https://wellnote.semihlee.com/checker/">
+<link rel="alternate" hreflang="es" href="https://wellnote.semihlee.com/checker/">
+<link rel="alternate" hreflang="x-default" href="https://wellnote.semihlee.com/checker/">
+<meta name="google-site-verification" content="KhsmiOM3kZFOu1-_mNyLhc4QZHwD6JP2QFlqEgx0LRE">
+<meta name="naver-site-verification" content="fb998061ea89ab4d4a76316809e86eb548c0e351">
+<meta name="yandex-verification" content="8ab9c87498069eb0">
+<link rel="alternate" type="application/rss+xml" title="WellNote Lab RSS" href="https://wellnote.semihlee.com/rss.xml">
+<link rel="alternate" type="application/rss+xml" title="WellNote Lab English RSS" href="https://wellnote.semihlee.com/en/rss.xml">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2593360757733558" crossorigin="anonymous"></script>
+<link rel="icon" href="/assets/img/art/magnesium-chem.webp">
+<style>
+:root {
+  --ground: #FAF9F5;
+  --card: #FFFFFF;
+  --fill: #EFF2EF;
+  --border: rgba(27, 77, 62, 0.12);
+  --text: #151A17;
+  --quiet: #56605A;
+  --faint: #849088;
+  --key: #1B4D3E;
+  --on-key: #FFFFFF;
+  --warn-bg: #FEF2F2;
+  --warn-text: #B42318;
+  --warn-dot: #D92D20;
+  --caution-bg: #FFFBEB;
+  --caution-text: #92400E;
+  --caution-dot: #D97706;
+  --good-bg: #ECFDF3;
+  --good-text: #067647;
+  --good-dot: #12B76A;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ground: #101412;
+    --card: #181E1B;
+    --fill: rgba(255,255,255,0.08);
+    --border: rgba(255,255,255,0.12);
+    --text: #F2F5F3;
+    --quiet: #AAB5AE;
+    --faint: #78847D;
+    --key: #52B788;
+    --on-key: #0B1914;
+    --warn-bg: rgba(217,45,32,0.16);
+    --warn-text: #FDA29B;
+    --warn-dot: #F04438;
+    --caution-bg: rgba(217,119,6,0.18);
+    --caution-text: #FCD34D;
+    --caution-dot: #F59E0B;
+    --good-bg: rgba(18,183,106,0.16);
+    --good-text: #6CE9A6;
+    --good-dot: #32D583;
+  }
+}
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--ground);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Pretendard", "Segoe UI", "Noto Sans KR", "Noto Sans JP", "Noto Sans Arabic", sans-serif;
+  font-variant-numeric: tabular-nums;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+  -webkit-tap-highlight-color: transparent;
+}
+.topbar {
+  border-bottom: 1px solid var(--border);
+  background: var(--card);
+}
+.topbar-inner {
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 12px 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.brand-link {
+  text-decoration: none;
+  color: var(--key);
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.lang-bar {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.lang-btn {
+  appearance: none;
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--quiet);
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 5px 10px;
+  border-radius: 999px;
+  cursor: pointer;
+}
+.lang-btn.active {
+  background: var(--key);
+  color: var(--on-key);
+  border-color: var(--key);
+}
+.wrap {
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 20px 16px calc(36px + env(safe-area-inset-bottom));
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 12px;
+  padding: 0 2px;
+}
+.title-group h1 {
+  margin: 0;
+  font-size: 26px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+.title-group p {
+  margin: 6px 0 0;
+  font-size: 14px;
+  color: var(--quiet);
+  line-height: 1.5;
+}
+.reset-btn {
+  appearance: none;
+  border: 0;
+  background: var(--fill);
+  color: var(--quiet);
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 0 14px;
+  min-height: 36px;
+  border-radius: 999px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.reset-btn:active { transform: scale(0.96); }
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 18px;
+}
+.section-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  gap: 8px;
+}
+.section-head h2 {
+  margin: 0;
+  font-size: 15.5px;
+  font-weight: 700;
+}
+.count-pill {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--key);
+  white-space: nowrap;
+}
+.presets {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding-bottom: 4px;
+  margin-bottom: 14px;
+  scrollbar-width: none;
+}
+.presets::-webkit-scrollbar { display: none; }
+.preset {
+  appearance: none;
+  border: 0;
+  background: var(--fill);
+  color: var(--text);
+  font-family: inherit;
+  font-size: 12.5px;
+  font-weight: 600;
+  padding: 8px 13px;
+  min-height: 36px;
+  border-radius: 999px;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(126px, 1fr));
+  gap: 8px;
+}
+.chip {
+  appearance: none;
+  border: 1px solid transparent;
+  background: var(--fill);
+  color: var(--text);
+  font-family: inherit;
+  font-size: 13.5px;
+  font-weight: 600;
+  min-height: 48px;
+  padding: 8px 11px;
+  border-radius: 12px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 2px;
+  text-align: start;
+}
+.chip span.sub {
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--quiet);
+}
+.chip.active {
+  background: var(--key);
+  color: var(--on-key);
+}
+.chip.active span.sub {
+  color: var(--on-key);
+  opacity: 0.85;
+}
+.summary-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+.stat {
+  border-radius: 14px;
+  padding: 12px 10px;
+  text-align: center;
+  background: var(--fill);
+}
+.stat.warn { background: var(--warn-bg); color: var(--warn-text); }
+.stat.caution { background: var(--caution-bg); color: var(--caution-text); }
+.stat.good { background: var(--good-bg); color: var(--good-text); }
+.stat .num { font-size: 26px; font-weight: 800; line-height: 1.1; }
+.stat .lbl { margin-top: 4px; font-size: 12px; font-weight: 600; }
+.finding-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 14px;
+}
+.finding {
+  border-radius: 14px;
+  padding: 13px 14px;
+  background: var(--fill);
+}
+.finding.warn { background: var(--warn-bg); }
+.finding.caution { background: var(--caution-bg); }
+.finding.good { background: var(--good-bg); }
+.finding-top {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 700;
+}
+.dot { width: 8px; height: 8px; border-radius: 999px; flex-shrink: 0; }
+.warn .dot { background: var(--warn-dot); }
+.caution .dot { background: var(--caution-dot); }
+.good .dot { background: var(--good-dot); }
+.warn .finding-top { color: var(--warn-text); }
+.caution .finding-top { color: var(--caution-text); }
+.good .finding-top { color: var(--good-text); }
+.finding p { margin: 6px 0 0; font-size: 13.5px; line-height: 1.5; color: var(--text); }
+.finding .tip { margin-top: 6px; font-size: 12.5px; color: var(--quiet); font-weight: 600; }
+.schedule { display: flex; flex-direction: column; gap: 10px; }
+.slot {
+  background: var(--fill);
+  border-radius: 14px;
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.slot-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+.slot-title { font-size: 14px; font-weight: 700; }
+.slot-note { font-size: 12px; color: var(--quiet); }
+.slot-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+.tag {
+  background: var(--card);
+  color: var(--text);
+  font-size: 12.5px;
+  font-weight: 600;
+  padding: 5px 10px;
+  border-radius: 999px;
+}
+.empty { text-align: center; padding: 20px 10px; color: var(--quiet); font-size: 14px; line-height: 1.5; }
+.links { display: flex; flex-wrap: wrap; gap: 8px; }
+.link-pill {
+  text-decoration: none;
+  background: var(--fill);
+  color: var(--text);
+  font-size: 12.5px;
+  font-weight: 600;
+  padding: 9px 12px;
+  border-radius: 999px;
+  min-height: 36px;
+  display: inline-flex;
+  align-items: center;
+}
+.link-pill:hover { background: var(--key); color: var(--on-key); }
+.disclaimer { font-size: 12px; color: var(--quiet); line-height: 1.55; padding: 0 4px; }
+.footer-admin { margin: 8px 0 0; text-align: center; font-size: 12px; }
+.footer-admin a { color: var(--faint); text-decoration: none; }
+.lang-switch { position: relative; font-size: 12px; }
+.lang-switch summary { list-style: none; cursor: pointer; color: var(--quiet); font-weight: 700; padding: 4px 10px; border: 1px solid var(--border); border-radius: 999px; }
+.lang-switch summary::-webkit-details-marker { display: none; }
+.lang-switch-menu { position: absolute; right: 0; top: 100%; margin-top: 6px; background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 6px; display: grid; grid-template-columns: repeat(2, minmax(74px, 1fr)); gap: 2px; z-index: 20; box-shadow: 0 8px 24px rgba(0,0,0,0.08); }
+.lang-option { display: block; padding: 5px 8px; border-radius: 8px; color: var(--text); text-decoration: none; font-size: 12px; }
+.lang-option:hover, .lang-option.is-current { background: var(--fill); font-weight: 700; }
+</style>
+</head>
+<body>
+<nav class="topbar">
+  <div class="topbar-inner">
+    <a class="brand-link" id="homeLink" href="https://wellnote.semihlee.com/ko/">← WellNote Lab</a>
+    <div class="lang-bar" id="langBar">
+      <button type="button" class="lang-btn" data-lang="ko">KO</button>
+      <button type="button" class="lang-btn" data-lang="en">EN</button>
+      <button type="button" class="lang-btn" data-lang="tr">TR</button>
+      <button type="button" class="lang-btn" data-lang="ar">AR</button>
+      <button type="button" class="lang-btn" data-lang="ja">JA</button>
+    </div>
+    <details class="lang-switch">
+      <summary>15 Languages</summary>
+      <div class="lang-switch-menu">
+        <a class="lang-option is-current" href="/checker/" hreflang="ko" lang="ko" data-lang="ko">한국어</a>
+        <a class="lang-option" href="/checker/" hreflang="en" lang="en" data-lang="en">English</a>
+        <a class="lang-option" href="/checker/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a>
+        <a class="lang-option" href="/checker/" hreflang="ar" lang="ar" data-lang="ar">العربية</a>
+        <a class="lang-option" href="/checker/" hreflang="th" lang="th" data-lang="th">ไทย</a>
+        <a class="lang-option" href="/checker/" hreflang="bg" lang="bg" data-lang="bg">Български</a>
+        <a class="lang-option" href="/checker/" hreflang="ru" lang="ru" data-lang="ru">Русский</a>
+        <a class="lang-option" href="/checker/" hreflang="de" lang="de" data-lang="de">Deutsch</a>
+        <a class="lang-option" href="/checker/" hreflang="fr" lang="fr" data-lang="fr">Français</a>
+        <a class="lang-option" href="/checker/" hreflang="el" lang="el" data-lang="el">Ελληνικά</a>
+        <a class="lang-option" href="/checker/" hreflang="pl" lang="pl" data-lang="pl">Polski</a>
+        <a class="lang-option" href="/checker/" hreflang="ky" lang="ky" data-lang="ky">Кыргызча</a>
+        <a class="lang-option" href="/checker/" hreflang="ja" lang="ja" data-lang="ja">日本語</a>
+        <a class="lang-option" href="/checker/" hreflang="zh" lang="zh" data-lang="zh">中文</a>
+        <a class="lang-option" href="/checker/" hreflang="es" lang="es" data-lang="es">Español</a>
+      </div>
+    </details>
+  </div>
+</nav>
+
+<div class="wrap">
+  <header>
+    <div class="title-group">
+      <h1 id="pageTitle"></h1>
+      <p id="pageSub"></p>
+    </div>
+    <button type="button" class="reset-btn" id="resetBtn"></button>
+  </header>
+
+  <section class="card">
+    <div class="section-head">
+      <h2 id="pickHeading"></h2>
+      <span class="count-pill" id="selectedCount"></span>
+    </div>
+    <div class="presets" id="presetBar"></div>
+    <div class="grid" id="itemGrid"></div>
+  </section>
+
+  <section class="card">
+    <div class="section-head">
+      <h2 id="resultHeading"></h2>
+      <span class="count-pill" id="statusLabel"></span>
+    </div>
+    <div class="summary-row">
+      <div class="stat warn"><div class="num" id="warnCount">0</div><div class="lbl" id="lblWarn"></div></div>
+      <div class="stat caution"><div class="num" id="cautionCount">0</div><div class="lbl" id="lblCaution"></div></div>
+      <div class="stat good"><div class="num" id="goodCount">0</div><div class="lbl" id="lblGood"></div></div>
+    </div>
+    <div class="finding-list" id="findingList"></div>
+  </section>
+
+  <section class="card">
+    <div class="section-head">
+      <h2 id="schedHeading"></h2>
+      <span class="count-pill" id="schedBadge"></span>
+    </div>
+    <div class="schedule" id="scheduleList"></div>
+  </section>
+
+  <section class="card">
+    <div class="section-head">
+      <h2 id="guideHeading"></h2>
+    </div>
+    <div class="links" id="guideLinks"></div>
+  </section>
+
+  <p class="disclaimer" id="disclaimerText"></p>
+  <p class="footer-admin"><a href="/admin/" rel="nofollow">관리자</a></p>
+</div>
+
+<script>
+const I18N = {
+  ko: {
+    dir: 'ltr',
+    title: '영양제 조합 체크기',
+    sub: '먹고 있는 영양제를 누르면 충돌·시너지와 하루 복용 시간표를 바로 계산해요.',
+    reset: '전체 해제',
+    pickHeading: '내가 먹는 영양제 선택',
+    count: n => n + '개 선택',
+    presets: { basic: '기본 3종 (오메가3·D·마그네슘)', energy: '피로·철분 체크 조합', senior: '뼈·혈관 조합 (40·50+)' },
+    resultHeading: '조합 분석 결과',
+    lblWarn: '시간 띄우기',
+    lblCaution: '참고·주의',
+    lblGood: '추천 시너지',
+    statusPick2: '2개 이상 선택',
+    statusNone: '특이 충돌 없음',
+    statusWarn: '시간 분리 필요',
+    statusGood: '조합 양호',
+    emptyFindings: '영양제를 2개 이상 고르면 충돌·시너지 분석이 바로 나타납니다.',
+    noConflict: '현재 선택한 조합에서는 알려진 주요 충돌이 없습니다. 식후/공복 시간표만 지켜 주세요!',
+    schedHeading: '자동 하루 복용 시간표',
+    schedBadge: '충돌 자동 분리',
+    emptySched: '위에서 영양제를 선택하면 자동으로 시간표를 나눠 드려요.',
+    guideHeading: '웰노트 근거 가이드 더 보기',
+    disclaimer: '본 도구는 NIH ODS·식품의약품안전처 등 공개 자료를 바탕으로 정리한 일반 건강기능식품 참고 도구입니다. 처방약(혈액응고제, 갑상선호르몬제, 항생제 등)을 복용 중이거나 임신·수유·질환이 있는 경우 반드시 의사·약사와 상담하세요.',
+    guides: [
+      ['supplements-you-should-not-take-together', '같이 먹으면 안 되는 영양제'],
+      ['magnesium-types-comparison', '마그네슘 종류 비교'],
+      ['rtg-omega-3-vs-regular', 'rTG 오메가3 가이드'],
+      ['supplement-timing-empty-stomach-vs-with-food', '공복 vs 식후 시간표'],
+      ['vitamin-d3-and-k2-why-paired-and-dosage', '비타민 D3+K2'],
+      ['probiotics-cfu-guarantee-coating-and-timing', '유산균 복용 타이밍']
+    ],
+    slots: {
+      morning_empty: ['아침 공복 (기상 직후)', '물 한 잔과 함께'],
+      breakfast: ['아침 식후', '활력·지용성 위주'],
+      lunch: ['점심 식후', '칼슘·철분과 분리된 시간'],
+      dinner: ['저녁 식후', '지방 있는 식사 직후'],
+      bedtime: ['취침 전 (30~60분 전)', '이완·수면 보조']
+    },
+    items: {
+      magnesium: ['마그네슘', '근육·수면'],
+      vitd3: ['비타민 D3', '면역·뼈'],
+      vitk2: ['비타민 K2', '칼슘 이동'],
+      omega3: ['오메가3', '혈행·염증'],
+      calcium: ['칼슘', '뼈·치아'],
+      iron: ['철분', '빈혈·피로'],
+      zinc: ['아연', '면역·피부'],
+      copper: ['구리', '미량 미네랄'],
+      vitc: ['비타민 C', '항산화'],
+      vitb: ['비타민 B군', '에너지 대사'],
+      probiotics: ['유산균', '장 건강'],
+      coq10: ['코엔자임 Q10', '항산화·활력'],
+      curcumin: ['커큐민', '관절·항염'],
+      melatonin: ['멜라토닌', '수면 리듬']
+    },
+    rules: [
+      ['칼슘 + 철분 — 최소 2시간 띄우기', '칼슘이 철분(특히 비헴철) 흡수를 방해합니다. 동시에 먹으면 철분 흡수 효율이 크게 떨어질 수 있어요.', '권장 배치: 철분은 아침 공복, 칼슘은 저녁 식후로 분리'],
+      ['칼슘 + 아연 — 고함량 시 2시간 띄우기', '고함량 칼슘과 아연을 함께 먹으면 장내 흡수 경로에서 경쟁해 아연 흡수율이 낮아질 수 있습니다.', '권장 배치: 아연은 점심 식후, 칼슘은 저녁 식후로 분리'],
+      ['철분 + 마그네슘 — 최소 2시간 띄우기', '2가 양이온 미네랄끼리 흡수 경쟁이 생길 수 있고, 동시에 먹으면 속이 불편해지는 분도 많습니다.', '권장 배치: 철분은 아침, 마그네슘은 저녁·취침 전'],
+      ['아연 + 구리 — 장기 고함량 주의 & 분리', '아연을 하루 40~50mg 이상 장기 복용하면 구리 흡수를 억제해 결핍 위험이 생깁니다. 시간차를 두면 더 안정적입니다.', '권장 배치: 아연은 점심, 구리는 저녁 식후로 분리'],
+      ['칼슘 + 마그네슘 — 고함량일 때만 주의', '일반 멀티미네랄 수준의 소량은 괜찮지만, 둘 다 고함량 단독 제품이면 흡수율이 서로 떨어질 수 있습니다.', '권장 배치: 칼슘은 저녁 식후, 마그네슘은 취침 전'],
+      ['철분 + 아연 — 공복 동시 복용 피하기', '공복에 고함량으로 같이 먹으면 흡수 경쟁과 메스꺼움이 생기기 쉽습니다.', '권장 배치: 철분은 아침, 아연은 점심 식후'],
+      ['철분 + 유산균 — 1~2시간 간격 참고', '위장 자극이 있는 분은 철분과 유산균을 같은 시간에 먹지 않고 간격을 두면 속이 훨씬 편안합니다.', '권장 배치: 유산균 기상 직후, 철분은 점심/저녁'],
+      ['비타민 C + 비타민 B12 — 초고함량 시 참고', '비타민 C 1,000mg 이상 초고함량을 비타민 B12와 동시에 먹으면 B12 안정성이 낮아질 수 있습니다.', '권장 배치: 비타민 C와 B군을 2시간 정도 간격 두기'],
+      ['비타민 D3 + K2 — 뼈·혈관 대표 시너지', 'D3가 칼슘 흡수를 돕고, K2가 흡수된 칼슘을 혈관이 아닌 뼈로 안내하는 역할을 합니다.', '식사 중·식후 지방이 있는 식사와 함께 복용 추천'],
+      ['철분 + 비타민 C — 철분 흡수율 상승', '비타민 C가 비헴철을 잘 흡수되는 형태로 바꿔 주어 철분 보충 효율을 높여 줍니다.', '속쓰림이 없다면 공복에 같이, 예민하면 식후에 함께'],
+      ['비타민 D3 + 마그네슘 — 활성화 파트너', '체내에서 비타민 D를 활성형으로 전환할 때 마그네슘이 필수 조효소로 쓰입니다.', 'D3는 아침 식후, 마그네슘은 저녁·취침 전'],
+      ['오메가3 + 비타민 D3 — 지용성 동시 흡수', '둘 다 지방과 함께 흡수되는 지용성 영양소라 같은 식후 시간대에 묶으면 복용하기도 편합니다.', '기름기 있는 식사 직후 복용 추천'],
+      ['오메가3 + 코엔자임 Q10 — 지용성 시너지', 'CoQ10은 지용성이라 오메가3 및 식사와 함께 먹을 때 체내 흡수율이 높아집니다.', '아침 또는 저녁 식후 동시 복용'],
+      ['마그네슘 + 멜라토닌 — 저녁 수면 루틴', '긴장 완화와 수면 리듬 유지를 위해 저녁·취침 전에 함께 묶어 챙기기 좋은 조합입니다.', '취침 30~60분 전 배치']
+    ]
+  },
+  en: {
+    dir: 'ltr',
+    title: 'Supplement Interaction Checker',
+    sub: 'Tap the supplements you take to check spacing rules, synergies, and an auto daily schedule.',
+    reset: 'Clear all',
+    pickHeading: 'Select your supplements',
+    count: n => n + ' selected',
+    presets: { basic: 'Core 3 (Omega-3 · D3 · Mg)', energy: 'Energy & Iron check', senior: 'Bone & Heart (40/50+)' },
+    resultHeading: 'Interaction Summary',
+    lblWarn: 'Space apart',
+    lblCaution: 'Note / Caution',
+    lblGood: 'Synergy',
+    statusPick2: 'Pick 2+',
+    statusNone: 'No major clash',
+    statusWarn: 'Spacing needed',
+    statusGood: 'Good pairing',
+    emptyFindings: 'Select at least 2 supplements to inspect spacing rules and synergies.',
+    noConflict: 'No major known interactions among your selected items. Just follow meal timing.',
+    schedHeading: 'Suggested Daily Schedule',
+    schedBadge: 'Auto-spaced',
+    emptySched: 'Select supplements above to generate your spaced daily routine.',
+    guideHeading: 'Read WellNote Lab Guides',
+    disclaimer: 'Educational reference based on public data from NIH ODS and clinical nutrition reviews. Always consult a doctor or pharmacist if you take prescription drugs (warfarin, levothyroxine, antibiotics) or are pregnant/nursing.',
+    guides: [
+      ['supplements-you-should-not-take-together', 'Supplements Not to Mix'],
+      ['magnesium-types-comparison', 'Magnesium Forms'],
+      ['rtg-omega-3-vs-regular', 'rTG vs Regular Omega-3'],
+      ['supplement-timing-empty-stomach-vs-with-food', 'Timing Guide'],
+      ['vitamin-d3-and-k2-why-paired-and-dosage', 'Vitamin D3 + K2'],
+      ['probiotics-cfu-guarantee-coating-and-timing', 'Probiotics Timing']
+    ],
+    slots: {
+      morning_empty: ['Morning Empty Stomach', 'With a glass of water'],
+      breakfast: ['After Breakfast', 'Energy & fat-soluble'],
+      lunch: ['After Lunch', 'Spaced from calcium & iron'],
+      dinner: ['After Dinner', 'With a fat-containing meal'],
+      bedtime: ['Before Bed (30–60 min)', 'Relaxation & sleep']
+    },
+    items: {
+      magnesium: ['Magnesium', 'Muscle · Sleep'],
+      vitd3: ['Vitamin D3', 'Immune · Bone'],
+      vitk2: ['Vitamin K2', 'Calcium'],
+      omega3: ['Omega-3', 'Heart · EPA/DHA'],
+      calcium: ['Calcium', 'Bone · Teeth'],
+      iron: ['Iron', 'Energy · Blood'],
+      zinc: ['Zinc', 'Immune · Skin'],
+      copper: ['Copper', 'Trace mineral'],
+      vitc: ['Vitamin C', 'Antioxidant'],
+      vitb: ['Vitamin B', 'Energy'],
+      probiotics: ['Probiotics', 'Gut health'],
+      coq10: ['CoQ10', 'Vitality'],
+      curcumin: ['Curcumin', 'Joints'],
+      melatonin: ['Melatonin', 'Sleep rhythm']
+    },
+    rules: [
+      ['Calcium + Iron — Space 2+ hours', 'Calcium inhibits iron absorption (especially non-heme iron). Taking them together reduces uptake.', 'Tip: Iron in the morning, calcium with dinner'],
+      ['Calcium + Zinc — Space 2+ hours', 'High-dose calcium competes with zinc absorption in the gut.', 'Tip: Zinc with lunch, calcium with dinner'],
+      ['Iron + Magnesium — Space 2+ hours', 'Divalent minerals can compete for uptake and irritate the stomach together.', 'Tip: Iron in the morning, magnesium at bedtime'],
+      ['Zinc + Copper — Watch long-term dose', 'Taking 40–50 mg+ zinc daily long-term can lower copper absorption. Spacing helps.', 'Tip: Zinc at lunch, copper at dinner'],
+      ['Calcium + Magnesium — High-dose note', 'Moderate multivitamin amounts are fine; high solo doses absorb better when split.', 'Tip: Calcium at dinner, magnesium before bed'],
+      ['Iron + Zinc — Avoid together fasted', 'High doses together on an empty stomach can cause nausea and absorption competition.', 'Tip: Iron morning, zinc after lunch'],
+      ['Iron + Probiotics — 1–2 hour gap', 'Separating them can help avoid GI discomfort for sensitive stomachs.', 'Tip: Probiotics on waking, iron at lunch'],
+      ['Vitamin C + B12 — Mega-dose note', 'Very high vitamin C (1,000 mg+) may affect B12 stability if taken at the exact same moment.', 'Tip: Space them by about 2 hours'],
+      ['Vitamin D3 + K2 — Classic bone synergy', 'D3 aids calcium absorption while K2 helps direct calcium into bone.', 'Take with a meal containing fat'],
+      ['Iron + Vitamin C — Boosts iron uptake', 'Vitamin C converts non-heme iron into a more absorbable form.', 'Pair together if tolerated'],
+      ['Vitamin D3 + Magnesium — Activation', 'Magnesium is a required cofactor to activate vitamin D in the body.', 'D3 morning, magnesium evening'],
+      ['Omega-3 + Vitamin D3 — Fat-soluble', 'Both absorb better alongside dietary fat from a meal.', 'Take right after a meal'],
+      ['Omega-3 + CoQ10 — Fat-soluble synergy', 'CoQ10 absorbs better when taken with fats like fish oil and food.', 'Take after breakfast or dinner'],
+      ['Magnesium + Melatonin — Sleep stack', 'Commonly paired in the evening for winding down and sleep rhythm.', '30–60 min before bed']
+    ]
+  },
+  tr: {
+    dir: 'ltr',
+    title: 'Takviye Etkileşim Kontrolcüsü',
+    sub: 'Kullandığınız takviyeleri seçin; çakışma, sinerji ve otomatik günlük saat tablosunu anında görün.',
+    reset: 'Temizle',
+    pickHeading: 'Takviyelerinizi seçin',
+    count: n => n + ' seçili',
+    presets: { basic: 'Temel 3 (Omega-3 · D3 · Mg)', energy: 'Enerji & Demir', senior: 'Kemik & Kalp (40/50+)' },
+    resultHeading: 'Analiz Sonucu',
+    lblWarn: 'Ara verin',
+    lblCaution: 'Dikkat',
+    lblGood: 'Sinerji',
+    statusPick2: 'En az 2 seçin',
+    statusNone: 'Çakışma yok',
+    statusWarn: 'Saat ayırma gerekli',
+    statusGood: 'Uyumlu',
+    emptyFindings: 'Analiz için en az 2 takviye seçin.',
+    noConflict: 'Seçiminizde bilinen büyük bir çakışma yok. Yemek/açlık saatlerine dikkat edin.',
+    schedHeading: 'Otomatik Günlük Program',
+    schedBadge: 'Otomatik ayrılmış',
+    emptySched: 'Yukarıdan takviye seçerek günlük planınızı oluşturun.',
+    guideHeading: 'WellNote Lab Rehberleri',
+    disclaimer: 'NIH ODS ve bilimsel kaynaklara dayalı bilgilendirme aracıdır. İlaç kullananlar, hamile veya emzirenler mutlaka doktor/eczacıya danışmalıdır.',
+    guides: [
+      ['supplements-you-should-not-take-together', 'Birlikte Alınmayan Takviyeler'],
+      ['magnesium-types-comparison', 'Magnezyum Türleri'],
+      ['rtg-omega-3-vs-regular', 'rTG Omega-3'],
+      ['supplement-timing-empty-stomach-vs-with-food', 'Zamanlama Tablosu'],
+      ['vitamin-d3-and-k2-why-paired-and-dosage', 'D3 + K2'],
+      ['probiotics-cfu-guarantee-coating-and-timing', 'Probiyotik Zamanı']
+    ],
+    slots: {
+      morning_empty: ['Sabah Aç Karnına', 'Bir bardak su ile'],
+      breakfast: ['Kahvaltı Sonrası', 'Enerji & yağda çözünen'],
+      lunch: ['Öğle Yemeği Sonrası', 'Kalsiyum ve demirden ayrı'],
+      dinner: ['Akşam Yemeği Sonrası', 'Yağlı öğün sonrası'],
+      bedtime: ['Uykudan Önce (30–60 dk)', 'Rahatlama ve uyku']
+    },
+    items: {
+      magnesium: ['Magnezyum', 'Kas · Uyku'],
+      vitd3: ['Vitamin D3', 'Bağışıklık'],
+      vitk2: ['Vitamin K2', 'Kalsiyum'],
+      omega3: ['Omega-3', 'EPA/DHA'],
+      calcium: ['Kalsiyum', 'Kemik'],
+      iron: ['Demir', 'Enerji · Kan'],
+      zinc: ['Çinko', 'Bağışıklık'],
+      copper: ['Bakır', 'Mineral'],
+      vitc: ['C Vitamini', 'Antioksidan'],
+      vitb: ['B Grubu', 'Enerji'],
+      probiotics: ['Probiyotik', 'Bağırsak'],
+      coq10: ['CoQ10', 'Canlılık'],
+      curcumin: ['Kurkumin', 'Eklem'],
+      melatonin: ['Melatonin', 'Uyku']
+    },
+    rules: [
+      ['Kalsiyum + Demir — En az 2 saat ara', 'Kalsiyum demir emilimini azaltır. Aynı anda alınmamalıdır.', 'Öneri: Demir sabah, kalsiyum akşam'],
+      ['Kalsiyum + Çinko — 2 saat ara', 'Yüksek doz kalsiyum ve çinko emilimde yarışır.', 'Öneri: Çinko öğle, kalsiyum akşam'],
+      ['Demir + Magnezyum — 2 saat ara', 'İki mineral emilim için yarışabilir ve mideyi yorabilir.', 'Öneri: Demir sabah, magnezyum gece'],
+      ['Çinko + Bakır — Uzun dönem uyarısı', 'Yüksek doz çinko (40–50 mg+) bakır emilimini düşürebilir.', 'Öneri: Çinko öğle, bakır akşam'],
+      ['Kalsiyum + Magnezyum — Yüksek doz notu', 'Düşük dozlar sorun olmaz; yüksek tekil dozları bölmek daha iyidir.', 'Öneri: Kalsiyum akşam, magnezyum yatmadan'],
+      ['Demir + Çinko — Aç karnına birleştirmeyin', 'Mide bulantısı ve emilim rekabeti yapabilir.', 'Öneri: Demir sabah, çinko öğle'],
+      ['Demir + Probiyotik — 1–2 saat ara', 'Hassas midelerde araya zaman koymak rahatlatır.', 'Öneri: Probiyotik sabah, demir öğle'],
+      ['C Vitamini + B12 — Yüksek doz notu', 'Çok yüksek doz C vitamini B12 kararlılığını etkileyebilir.', 'Öneri: 2 saat ara verin'],
+      ['D3 + K2 — Kemik sinerjisi', 'D3 emilimi artırır, K2 kalsiyumu kemiklere yönlendirmeye yardımcı olur.', 'Yağ içeren öğünle alın'],
+      ['Demir + C Vitamini — Emilimi artırır', 'C vitamini non-hem demirin emilimini yükseltir.', 'Birlikte alabilirsiniz'],
+      ['D3 + Magnezyum — Aktivasyon', 'Magnezyum D vitamininin aktifleşmesinde rol oynar.', 'D3 sabah, magnezyum akşam'],
+      ['Omega-3 + D3 — Yağda çözünen ikili', 'İkisi de yağlı öğünle daha iyi emilir.', 'Yemekten hemen sonra alın'],
+      ['Omega-3 + CoQ10 — Sinerji', 'CoQ10 yağla birlikte alındığında daha iyi emilir.', 'Kahvaltı veya akşam yemeği sonrası'],
+      ['Magnezyum + Melatonin — Uyku rutini', 'Akşam gevşeme için sık tercih edilir.', 'Uykudan 30–60 dk önce']
+    ]
+  },
+  ar: {
+    dir: 'rtl',
+    title: 'فاحص تعارض المكملات الغذائية',
+    sub: 'اختر مكملاتك الغذائية لمعرفة التعارضات والتآزر وجدول التناول اليومي تلقائياً.',
+    reset: 'مسح الكل',
+    pickHeading: 'اختر مكملاتك',
+    count: n => n + ' محدد',
+    presets: { basic: 'الأساسية 3 (أوميغا 3 · D3 · مغنيسيوم)', energy: 'الطاقة والحديد', senior: 'العظام والقلب' },
+    resultHeading: 'نتيجة التحليل',
+    lblWarn: 'افصل الوقت',
+    lblCaution: 'انتبه',
+    lblGood: 'تآزر مفيد',
+    statusPick2: 'اختر 2+',
+    statusNone: 'لا تعارض',
+    statusWarn: 'يلزم الفصل',
+    statusGood: 'تركيبة جيدة',
+    emptyFindings: 'اختر مكملين على الأقل لإظهار التحليل.',
+    noConflict: 'لا توجد تعارضات رئيسية معروفة في اختيارك.',
+    schedHeading: 'الجدول اليومي المقترح',
+    schedBadge: 'مفصول تلقائياً',
+    emptySched: 'اختر المكملات أعلاه لإنشاء الجدول.',
+    guideHeading: 'أدلة WellNote Lab',
+    disclaimer: 'أداة تثقيفية مبنية على مصادر عامة مثل NIH ODS. استشر الطبيب أو الصيدلي عند تناول أدوية بوصفة طبية.',
+    guides: [
+      ['supplements-you-should-not-take-together', 'مكملات لا تُؤخذ معاً'],
+      ['magnesium-types-comparison', 'أنواع المغنيسيوم'],
+      ['rtg-omega-3-vs-regular', 'أوميغا 3'],
+      ['supplement-timing-empty-stomach-vs-with-food', 'جدول التوقيت'],
+      ['vitamin-d3-and-k2-why-paired-and-dosage', 'فيتامين D3+K2'],
+      ['probiotics-cfu-guarantee-coating-and-timing', 'البروبيوتيك']
+    ],
+    slots: {
+      morning_empty: ['الصباح على معدة فارغة', 'مع كوب ماء'],
+      breakfast: ['بعد الإفطار', 'الطاقة والفيتامينات الذائبة بالدهون'],
+      lunch: ['بعد الغداء', 'منفصل عن الكالسيوم والحديد'],
+      dinner: ['بعد العشاء', 'مع وجبة تحتوي دهوناً'],
+      bedtime: ['قبل النوم (30–60 دقيقة)', 'الاسترخاء والنوم']
+    },
+    items: {
+      magnesium: ['مغنيسيوم', 'عضلات · نوم'],
+      vitd3: ['فيتامين D3', 'مناعة · عظام'],
+      vitk2: ['فيتامين K2', 'كالسيوم'],
+      omega3: ['أوميغا 3', 'قلب'],
+      calcium: ['كالسيوم', 'عظام'],
+      iron: ['حديد', 'طاقة · دم'],
+      zinc: ['زنك', 'مناعة'],
+      copper: ['نحاس', 'معدن'],
+      vitc: ['فيتامين C', 'مضاد أكسدة'],
+      vitb: ['فيتامين B', 'طاقة'],
+      probiotics: ['بروبيوتيك', 'أمعاء'],
+      coq10: ['CoQ10', 'نشاط'],
+      curcumin: ['كركمين', 'مفاصل'],
+      melatonin: ['ميلاتونين', 'نوم']
+    },
+    rules: [
+      ['كالسيوم + حديد — افصل ساعتين', 'الكالسيوم يقلل امتصاص الحديد.', 'الحديد صباحاً والكالسيوم مساءً'],
+      ['كالسيوم + زنك — افصل ساعتين', 'الجرعات العالية تتنافس في الامتصاص.', 'الزنك غداءً والكالسيوم عشاءً'],
+      ['حديد + مغنيسيوم — افصل ساعتين', 'قد يتنافسان في الامتصاص.', 'الحديد صباحاً والمغنيسيوم قبل النوم'],
+      ['زنك + نحاس — انتبه للجرعة', 'الزنك العالي طويل المدى قد يقلل النحاس.', 'الزنك غداءً والنحاس عشاءً'],
+      ['كالسيوم + مغنيسيوم — جرعة عالية', 'قسّم الجرعات العالية لتحسين الامتصاص.', 'الكالسيوم عشاءً والمغنيسيوم ليلاً'],
+      ['حديد + زنك — لا تأخذهما على الريق معاً', 'قد يسبب غثياناً ومنافسة في الامتصاص.', 'الحديد صباحاً والزنك غداءً'],
+      ['حديد + بروبيوتيك — فاصل ساعة إلى ساعتين', 'أريح للمعدة الحساسة.', 'البروبيوتيك صباحاً والحديد غداءً'],
+      ['فيتامين C + B12 — جرعات عالية جداً', 'افصل بينهما ساعتين عند الجرعات الكبيرة.', 'فاصل ساعتين'],
+      ['D3 + K2 — تآزر للعظام', 'يساعد D3 في الامتصاص وK2 في التوجيه للعظام.', 'مع وجبة دهنية'],
+      ['حديد + فيتامين C — يعزز الامتصاص', 'يرفع فيتامين C امتصاص الحديد غير الهيمي.', 'معاً إن لم يسبب انزعاجاً'],
+      ['D3 + مغنيسيوم — تنشيط', 'المغنيسيوم ضروري لتفعيل فيتامين D.', 'D3 صباحاً والمغنيسيوم مساءً'],
+      ['أوميغا 3 + D3 — ذائب بالدهون', 'كلاهما يُمتص أفضل مع الطعام.', 'بعد الوجبة مباشرة'],
+      ['أوميغا 3 + CoQ10 — تآزر', 'يعزز الطعام والدهون امتصاص CoQ10.', 'بعد الإفطار أو العشاء'],
+      ['مغنيسيوم + ميلاتونين — روتين نوم', 'يساعد على الاسترخاء قبل النوم.', 'قبل النوم 30–60 دقيقة']
+    ]
+  },
+  ja: {
+    dir: 'ltr',
+    title: 'サプリメント飲み合わせチェッカー',
+    sub: '飲んでいるサプリを選ぶだけで、吸収競合・相乗効果・1日のタイムテーブルを自動作成します。',
+    reset: 'すべて解除',
+    pickHeading: '飲んでいるサプリを選択',
+    count: n => n + '個選択中',
+    presets: { basic: '基本3種（オメガ3・D3・Mg）', energy: '疲労・鉄分チェック', senior: '骨・血管（40/50+）' },
+    resultHeading: '分析結果',
+    lblWarn: '時間を空ける',
+    lblCaution: '注意・参考',
+    lblGood: '相乗効果',
+    statusPick2: '2つ以上選択',
+    statusNone: '大きな競合なし',
+    statusWarn: '時間分離が必要',
+    statusGood: '良好な組み合わせ',
+    emptyFindings: '2つ以上選択すると飲み合わせが表示されます。',
+    noConflict: '選択した組み合わせに大きな既知の競合はありません。',
+    schedHeading: '自動1日スケジュール',
+    schedBadge: '自動分離',
+    emptySched: '上でサプリを選ぶとスケジュールが自動作成されます。',
+    guideHeading: 'WellNote Lab ガイド',
+    disclaimer: 'NIH ODS等の公開資料に基づく参考ツールです。処方薬を服用中の方や妊娠・授乳中の方は医師・薬剤師にご相談ください。',
+    guides: [
+      ['supplements-you-should-not-take-together', '一緒に飲んではいけない組合せ'],
+      ['magnesium-types-comparison', 'マグネシウムの種類比較'],
+      ['rtg-omega-3-vs-regular', 'rTGオメガ3ガイド'],
+      ['supplement-timing-empty-stomach-vs-with-food', '食前・食後タイムテーブル'],
+      ['vitamin-d3-and-k2-why-paired-and-dosage', 'ビタミンD3+K2'],
+      ['probiotics-cfu-guarantee-coating-and-timing', '乳酸菌のタイミング']
+    ],
+    slots: {
+      morning_empty: ['朝の空腹時（起床直後）', 'コップ1杯の水と'],
+      breakfast: ['朝食後', '活力・脂溶性中心'],
+      lunch: ['昼食後', 'カルシウム・鉄と分離'],
+      dinner: ['夕食後', '脂質を含む食事の直後'],
+      bedtime: ['就寝前（30〜60分前）', 'リラックス・睡眠サポート']
+    },
+    items: {
+      magnesium: ['マグネシウム', '筋肉・睡眠'],
+      vitd3: ['ビタミンD3', '免疫・骨'],
+      vitk2: ['ビタミンK2', 'カルシウム'],
+      omega3: ['オメガ3', 'EPA/DHA'],
+      calcium: ['カルシウム', '骨・歯'],
+      iron: ['鉄分', '貧血・活力'],
+      zinc: ['亜鉛', '免疫・肌'],
+      copper: ['銅', 'ミネラル'],
+      vitc: ['ビタミンC', '抗酸化'],
+      vitb: ['ビタミンB群', 'エネルギー'],
+      probiotics: ['乳酸菌', '腸活'],
+      coq10: ['CoQ10', '活力'],
+      curcumin: ['クルクミン', '関節'],
+      melatonin: ['メラトニン', '睡眠リズム']
+    },
+    rules: [
+      ['カルシウム + 鉄分 — 2時間以上空ける', 'カルシウムが鉄分の吸収を妨げる場合があります。', '鉄は朝、カルシウムは夜に分ける'],
+      ['カルシウム + 亜鉛 — 2時間以上空ける', '高用量では吸収経路で競合しやすくなります。', '亜鉛は昼、カルシウムは夜'],
+      ['鉄分 + マグネシウム — 2時間以上空ける', '同時摂取で競合や胃の不快感が起きやすいです。', '鉄は朝、マグネシウムは就寝前'],
+      ['亜鉛 + 銅 — 長期高用量に注意', '亜鉛40〜50mg以上の長期摂取は銅吸収を抑えます。', '亜鉛は昼、銅は夜'],
+      ['カルシウム + マグネシウム — 高用量時注意', '高用量単体製品同士は分けるのが無難です。', 'カルシウムは夜、Mgは就寝前'],
+      ['鉄分 + 亜鉛 — 空腹時の同時摂取回避', '吐き気や吸収競合を避けるため分離を推奨。', '鉄は朝、亜鉛は昼食後'],
+      ['鉄分 + 乳酸菌 — 1〜2時間空ける', '胃腸が敏感な方は時間を分けると安心です。', '乳酸菌は起床直後、鉄は昼'],
+      ['ビタミンC + B12 — 超高用量時注意', '1,000mg以上のCと同時摂取は避けると無難です。', '2時間ほど空ける'],
+      ['D3 + K2 — 骨の定番シナジー', 'D3が吸収を助け、K2が骨への誘導をサポート。', '脂質のある食事と一緒に'],
+      ['鉄分 + ビタミンC — 吸収アップ', '非ヘム鉄を吸収しやすい形に変えてくれます。', '胃が大丈夫なら一緒に'],
+      ['D3 + マグネシウム — 活性化', 'D3の活性化にマグネシウムが使われます。', 'D3朝・Mg夜'],
+      ['オメガ3 + D3 — 脂溶性コンビ', '食事の脂質と一緒に摂ると効率的です。', '食後すぐ'],
+      ['オメガ3 + CoQ10 — 脂溶性シナジー', '油分のある食事と一緒が吸収に有利。', '朝または夕食後'],
+      ['マグネシウム + メラトニン — 睡眠習慣', '夜のリラックスルーティン向け。', '就寝30〜60分前']
+    ]
+  }
+};
+
+const ITEM_META = [
+  { id: 'magnesium', defaultSlot: 'bedtime' },
+  { id: 'vitd3', defaultSlot: 'breakfast' },
+  { id: 'vitk2', defaultSlot: 'breakfast' },
+  { id: 'omega3', defaultSlot: 'dinner' },
+  { id: 'calcium', defaultSlot: 'dinner' },
+  { id: 'iron', defaultSlot: 'morning_empty' },
+  { id: 'zinc', defaultSlot: 'lunch' },
+  { id: 'copper', defaultSlot: 'dinner' },
+  { id: 'vitc', defaultSlot: 'morning_empty' },
+  { id: 'vitb', defaultSlot: 'breakfast' },
+  { id: 'probiotics', defaultSlot: 'morning_empty' },
+  { id: 'coq10', defaultSlot: 'breakfast' },
+  { id: 'curcumin', defaultSlot: 'lunch' },
+  { id: 'melatonin', defaultSlot: 'bedtime' }
+];
+
+const RULE_META = [
+  { pair: ['calcium', 'iron'], level: 'warn' },
+  { pair: ['calcium', 'zinc'], level: 'warn' },
+  { pair: ['iron', 'magnesium'], level: 'warn' },
+  { pair: ['zinc', 'copper'], level: 'caution' },
+  { pair: ['calcium', 'magnesium'], level: 'caution' },
+  { pair: ['iron', 'zinc'], level: 'caution' },
+  { pair: ['iron', 'probiotics'], level: 'caution' },
+  { pair: ['vitc', 'vitb'], level: 'caution' },
+  { pair: ['vitd3', 'vitk2'], level: 'good' },
+  { pair: ['iron', 'vitc'], level: 'good' },
+  { pair: ['vitd3', 'magnesium'], level: 'good' },
+  { pair: ['omega3', 'vitd3'], level: 'good' },
+  { pair: ['omega3', 'coq10'], level: 'good' },
+  { pair: ['magnesium', 'melatonin'], level: 'good' }
+];
+
+const SLOT_ORDER = ['morning_empty', 'breakfast', 'lunch', 'dinner', 'bedtime'];
+const PRESETS = {
+  basic: ['omega3', 'vitd3', 'magnesium'],
+  energy: ['iron', 'vitc', 'vitb', 'calcium', 'magnesium', 'probiotics'],
+  senior: ['vitd3', 'vitk2', 'calcium', 'omega3', 'coq10', 'magnesium']
+};
+const DEFAULT_SELECTION = ['magnesium', 'vitd3', 'omega3', 'calcium', 'iron'];
+
+function detectLang() {
+  const q = new URLSearchParams(location.search).get('lang');
+  if (q && I18N[q]) return q;
+  const saved = localStorage.getItem('wn_checker_lang');
+  if (saved && I18N[saved]) return saved;
+  const nav = (navigator.language || 'ko').slice(0, 2).toLowerCase();
+  return I18N[nav] ? nav : 'ko';
+}
+
+function readSelection() {
+  const picked = [];
+  let hasAny = false;
+  ITEM_META.forEach(item => {
+    const val = localStorage.getItem('wn_sel_' + item.id);
+    if (val !== null) hasAny = true;
+    if (val === '1') picked.push(item.id);
+  });
+  return hasAny ? picked : DEFAULT_SELECTION.slice();
+}
+
+function saveSelection(id, on) {
+  localStorage.setItem('wn_sel_' + id, on ? '1' : '0');
+}
+
+let lang = detectLang();
+let selected = new Set(readSelection());
+
+function render() {
+  const t = I18N[lang];
+  document.documentElement.lang = lang;
+  document.documentElement.dir = t.dir;
+  document.title = t.title + ' | WellNote Lab';
+  document.getElementById('homeLink').href = 'https://wellnote.semihlee.com/' + lang + '/';
+  document.getElementById('pageTitle').textContent = t.title;
+  document.getElementById('pageSub').textContent = t.sub;
+  document.getElementById('resetBtn').textContent = t.reset;
+  document.getElementById('pickHeading').textContent = t.pickHeading;
+  document.getElementById('selectedCount').textContent = t.count(selected.size);
+  document.getElementById('resultHeading').textContent = t.resultHeading;
+  document.getElementById('lblWarn').textContent = t.lblWarn;
+  document.getElementById('lblCaution').textContent = t.lblCaution;
+  document.getElementById('lblGood').textContent = t.lblGood;
+  document.getElementById('schedHeading').textContent = t.schedHeading;
+  document.getElementById('schedBadge').textContent = t.schedBadge;
+  document.getElementById('guideHeading').textContent = t.guideHeading;
+  document.getElementById('disclaimerText').textContent = t.disclaimer;
+
+  document.querySelectorAll('.lang-btn').forEach(b => {
+    b.classList.toggle('active', b.dataset.lang === lang);
+  });
+
+  const presetBar = document.getElementById('presetBar');
+  presetBar.innerHTML = '';
+  Object.entries(t.presets).forEach(([k, label]) => {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'preset';
+    b.textContent = label;
+    b.addEventListener('click', () => {
+      selected = new Set(PRESETS[k]);
+      ITEM_META.forEach(item => saveSelection(item.id, selected.has(item.id)));
+      render();
+    });
+    presetBar.appendChild(b);
+  });
+
+  const itemGrid = document.getElementById('itemGrid');
+  itemGrid.innerHTML = '';
+  ITEM_META.forEach(item => {
+    const [name, sub] = t.items[item.id];
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'chip' + (selected.has(item.id) ? ' active' : '');
+    btn.innerHTML = `<span>${name}</span><span class="sub">${sub}</span>`;
+    btn.addEventListener('click', () => {
+      const next = !selected.has(item.id);
+      if (next) selected.add(item.id); else selected.delete(item.id);
+      saveSelection(item.id, next);
+      render();
+    });
+    itemGrid.appendChild(btn);
+  });
+
+  const hits = RULE_META.map((r, i) => ({ ...r, text: t.rules[i] })).filter(r => r.pair.every(p => selected.has(p)));
+  const warns = hits.filter(r => r.level === 'warn');
+  const cautions = hits.filter(r => r.level === 'caution');
+  const goods = hits.filter(r => r.level === 'good');
+  document.getElementById('warnCount').textContent = warns.length;
+  document.getElementById('cautionCount').textContent = cautions.length;
+  document.getElementById('goodCount').textContent = goods.length;
+
+  const statusLabel = document.getElementById('statusLabel');
+  const findingList = document.getElementById('findingList');
+  if (selected.size < 2) {
+    statusLabel.textContent = t.statusPick2;
+    findingList.innerHTML = `<div class="empty">${t.emptyFindings}</div>`;
+  } else if (hits.length === 0) {
+    statusLabel.textContent = t.statusNone;
+    findingList.innerHTML = `<div class="empty">${t.noConflict}</div>`;
+  } else {
+    statusLabel.textContent = warns.length > 0 ? t.statusWarn : t.statusGood;
+    findingList.innerHTML = [...warns, ...cautions, ...goods].map(r => `
+      <div class="finding ${r.level}">
+        <div class="finding-top"><span class="dot"></span><span>${r.text[0]}</span></div>
+        <p>${r.text[1]}</p>
+        <div class="tip">${r.text[2]}</div>
+      </div>
+    `).join('');
+  }
+
+  const scheduleList = document.getElementById('scheduleList');
+  if (selected.size === 0) {
+    scheduleList.innerHTML = `<div class="empty">${t.emptySched}</div>`;
+  } else {
+    const slotMap = {};
+    SLOT_ORDER.forEach(s => slotMap[s] = []);
+    ITEM_META.forEach(item => {
+      if (!selected.has(item.id)) return;
+      let target = item.defaultSlot;
+      if (item.id === 'vitc' && selected.has('iron')) target = 'morning_empty';
+      if (item.id === 'vitc' && !selected.has('iron')) target = 'breakfast';
+      if (item.id === 'iron' && selected.has('probiotics')) target = 'lunch';
+      if (item.id === 'zinc' && selected.has('iron') && selected.has('probiotics')) target = 'dinner';
+      if (item.id === 'calcium' && selected.has('zinc') && selected.has('iron') && selected.has('probiotics')) target = 'bedtime';
+      slotMap[target].push(t.items[item.id][0]);
+    });
+    scheduleList.innerHTML = SLOT_ORDER
+      .filter(s => slotMap[s].length > 0)
+      .map(s => `
+        <div class="slot">
+          <div class="slot-head">
+            <span class="slot-title">${t.slots[s][0]}</span>
+            <span class="slot-note">${t.slots[s][1]}</span>
+          </div>
+          <div class="slot-tags">${slotMap[s].map(n => `<span class="tag">${n}</span>`).join('')}</div>
+        </div>
+      `).join('');
+  }
+
+  document.getElementById('guideLinks').innerHTML = t.guides.map(([slug, label]) =>
+    `<a class="link-pill" href="https://wellnote.semihlee.com/${lang}/${slug}/">${label}</a>`
+  ).join('');
+}
+
+document.querySelectorAll('.lang-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    lang = btn.dataset.lang;
+    localStorage.setItem('wn_checker_lang', lang);
+    render();
+  });
+});
+
+document.getElementById('resetBtn').addEventListener('click', () => {
+  selected = new Set();
+  ITEM_META.forEach(item => saveSelection(item.id, false));
+  render();
+});
+
+render();
+</script>
+</body>
+</html>
