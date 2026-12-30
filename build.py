@@ -28,6 +28,7 @@ What it does
 
 from __future__ import annotations
 
+import base64
 import hashlib
 import html
 import json
@@ -1724,7 +1725,9 @@ def verification_meta() -> str:
     return "\n".join(rows)
 
 
-def adsense_head() -> str:
+def adsense_head(lang: str) -> str:
+    if lang in ADSENSE_UNSUPPORTED:
+        return ""
     client = str(CFG.get("adsense", {}).get("client", "")).strip()
     if not client:
         return "  <!-- ADSENSE_HEAD: site.config.json 의 adsense.client 에 \"ca-pub-...\" 값을 넣으면 AdSense 스크립트와 계정 확인 메타가 자동으로 추가됩니다. -->"
@@ -1735,6 +1738,8 @@ def adsense_head() -> str:
 
 
 def adsense_slot(lang: str, slot_name: str) -> str:
+    if lang in ADSENSE_UNSUPPORTED:
+        return ""
     client = str(CFG.get("adsense", {}).get("client", "")).strip()
     slots = CFG.get("adsense", {}).get("slots", {})
     slot_id = str(slots.get(slot_name, "")).strip()
@@ -1763,6 +1768,194 @@ def adsense_slot(lang: str, slot_name: str) -> str:
         "     <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>\n"
         "-->"
     )
+
+
+# ---------------------------------------------------------------------------
+# Per-post, per-language ads (ads/ads.json is written by the operator page)
+# ---------------------------------------------------------------------------
+
+ADS_FILE = ROOT / "ads" / "ads.json"
+# Google does not allow ad code on pages in a language it does not support.
+ADSENSE_UNSUPPORTED = {"ky"}
+AD_SLOTS = {"top": "adsense", "middle": "", "bottom": "adsense"}
+AD_IMAGE_RE = re.compile(r"^data:image/(jpeg|png|webp);base64,([A-Za-z0-9+/=]+)$")
+AD_MARKER_RE = re.compile(r"<!--\s*(?:AD|COUPANG|AMAZON)_SLOT\b.*?-->", re.S)
+AFFILIATE_LINK_RE = re.compile(r"https?://(?:[\w-]+\.)*(?:coupang\.com|coupa\.ng|amzn\.to|amazon\.[a-z.]+)/", re.I)
+
+AD_CTA = {
+    "ko": "구매 페이지 보기", "en": "View product", "tr": "Ürünü gör", "ar": "عرض المنتج",
+    "th": "ดูสินค้า", "bg": "Виж продукта", "ru": "Смотреть товар", "de": "Produkt ansehen",
+    "fr": "Voir le produit", "el": "Δες το προϊόν", "pl": "Zobacz produkt", "ky": "Товарды көрүү",
+    "ja": "商品を見る", "zh": "查看产品", "es": "Ver producto",
+}
+
+ATOMY_DISCLOSURE = {
+    "ko": "이 글에는 애터미 제품 광고가 있습니다. 작성자는 애터미 회원이며, 이 링크로 구매가 이루어지면 수당을 받습니다.",
+    "en": "This post contains ads for Atomy products. The author is an Atomy member and earns a commission when you buy through these links.",
+    "tr": "Bu yazıda Atomy ürün reklamları vardır. Yazar bir Atomy üyesidir ve bu bağlantılardan yapılan alışverişlerden komisyon kazanır.",
+    "ar": "تحتوي هذه المقالة على إعلانات لمنتجات Atomy. الكاتب عضو في Atomy ويحصل على عمولة عند الشراء عبر هذه الروابط.",
+    "th": "บทความนี้มีโฆษณาผลิตภัณฑ์ Atomy ผู้เขียนเป็นสมาชิก Atomy และได้รับค่าคอมมิชชันเมื่อมีการซื้อผ่านลิงก์เหล่านี้",
+    "bg": "Тази статия съдържа реклами на продукти на Atomy. Авторът е член на Atomy и получава комисиона при покупка през тези връзки.",
+    "ru": "В этой статье есть реклама продукции Atomy. Автор является участником Atomy и получает комиссию за покупки по этим ссылкам.",
+    "de": "Dieser Beitrag enthält Werbung für Atomy-Produkte. Der Autor ist Atomy-Mitglied und erhält eine Provision, wenn über diese Links gekauft wird.",
+    "fr": "Cet article contient des publicités pour des produits Atomy. L'auteur est membre d'Atomy et perçoit une commission sur les achats effectués via ces liens.",
+    "el": "Αυτό το άρθρο περιέχει διαφημίσεις προϊόντων Atomy. Ο συντάκτης είναι μέλος της Atomy και λαμβάνει προμήθεια για αγορές μέσω αυτών των συνδέσμων.",
+    "pl": "Ten artykuł zawiera reklamy produktów Atomy. Autor jest członkiem Atomy i otrzymuje prowizję od zakupów dokonanych przez te linki.",
+    "ky": "Бул макалада Atomy товарларынын жарнамасы бар. Автор Atomy мүчөсү жана бул шилтемелер аркылуу сатып алуудан комиссия алат.",
+    "ja": "この記事にはアトミ製品の広告が含まれています。筆者はアトミ会員であり、これらのリンクから購入されると報酬を受け取ります。",
+    "zh": "本文含有艾多美产品广告。作者是艾多美会员，通过这些链接购买时，作者会获得佣金。",
+    "es": "Este artículo contiene anuncios de productos Atomy. El autor es miembro de Atomy y recibe una comisión por las compras realizadas a través de estos enlaces.",
+}
+COUPANG_DISCLOSURE = "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+AMAZON_DISCLOSURE = "As an Amazon Associate I earn from qualifying purchases."
+
+
+def load_ads() -> dict:
+    data = json.loads(ADS_FILE.read_text(encoding="utf-8")) if ADS_FILE.is_file() else {}
+    return {key: data.get(key) or empty for key, empty in (("products", []), ("defaults", {}), ("picks", {}))}
+
+
+ADS = load_ads()
+AD_PRODUCTS = {str(p.get("id")): p for p in ADS["products"]}
+
+
+def ad_link(product: dict | None, lang: str) -> dict | None:
+    link = ((product or {}).get("links") or {}).get(lang) or {}
+    url = str(link.get("url") or "")
+    return link if re.match(r"^https://[^\s]+\.[^\s]+", url) else None
+
+
+def ad_usable(value: str | None, lang: str) -> bool:
+    if value is None:
+        return False
+    if value == "adsense":
+        return lang not in ADSENSE_UNSUPPORTED
+    return value == "" or ad_link(AD_PRODUCTS.get(value), lang) is not None
+
+
+def ad_choice(key: str, lang: str, slot: str) -> str:
+    """Post pick, then the language default, then the built-in default.
+
+    The operator page previews with the same order: change both together.
+    """
+    for source in ((ADS["picks"].get(key) or {}).get(lang), ADS["defaults"].get(lang), AD_SLOTS):
+        value = (source or {}).get(slot)
+        if ad_usable(value, lang):
+            return value
+    return ""
+
+
+def ad_image_src(product: dict) -> str:
+    m = AD_IMAGE_RE.match(str(product.get("image") or ""))
+    if not m:
+        return ""
+    raw = base64.b64decode(m.group(2))
+    name = f"{hashlib.sha256(raw).hexdigest()[:16]}.{m.group(1).replace('jpeg', 'jpg')}"
+    target = DIST_DIR / "assets" / "img" / "ads" / name
+    if not target.exists():
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_bytes(raw)
+    return f"{PREFIX}/assets/img/ads/{name}"
+
+
+def ad_html(value: str, lang: str, slot: str) -> str:
+    if value == "adsense":
+        return adsense_slot(lang, f"in_article_{slot}")
+    product = AD_PRODUCTS.get(value)
+    link = ad_link(product, lang)
+    if not link:
+        return ""
+    title = str(link.get("title") or product.get("name") or "")
+    src = ad_image_src(product)
+    image = f'<img src="{attr(src)}" alt="" width="104" height="104" loading="lazy">' if src else ""
+    return (
+        f'<a class="ad-card{"" if src else " ad-card--text"}" href="{attr(link["url"])}" target="_blank" rel="sponsored nofollow noopener">{image}'
+        f'<span class="ad-card-body"><span class="ad-card-tag">{esc(ui_for(lang)["ad_label"])}</span>'
+        f'<span class="ad-card-title">{esc(title)}</span>'
+        f'<span class="ad-card-cta">{esc(AD_CTA.get(lang, AD_CTA["en"]))}</span></span></a>'
+    )
+
+
+def insert_middle_ad(body_html: str, ad: str) -> str:
+    """Put the ad at the first slot marker, else before the h2 nearest the middle."""
+    marker = AD_MARKER_RE.search(body_html)
+    if marker:
+        head, tail = body_html[: marker.start()], body_html[marker.end():]
+        return head + ad + AD_MARKER_RE.sub("", tail)
+    if not ad:
+        return body_html
+    heads = [m.start() for m in re.finditer(r"<h2\b", body_html)][1:]
+    if not heads:
+        return body_html + "\n" + ad
+    at = min(heads, key=lambda pos: abs(pos - len(body_html) // 2))
+    return body_html[:at] + ad + "\n" + body_html[at:]
+
+
+def ad_generic_text(lang: str) -> str:
+    if lang == "ko":
+        return "이 글에는 광고 링크가 있으며, 구매가 이루어지면 작성자가 수수료를 받습니다."
+    if lang == "en":
+        return "This page contains ad links, and the author earns a commission when you buy through them."
+    return ui_for(lang)["affiliate_text"]
+
+
+def ad_disclosures(values: list[str], lang: str) -> list[str]:
+    generic = ad_generic_text(lang)
+    texts: list[str] = []
+    for value in values:
+        provider = (AD_PRODUCTS.get(value) or {}).get("provider")
+        if not ad_link(AD_PRODUCTS.get(value), lang):
+            continue
+        if provider == "atomy":
+            texts.append(ATOMY_DISCLOSURE.get(lang, ATOMY_DISCLOSURE["en"]))
+        elif provider == "coupang":
+            texts += [COUPANG_DISCLOSURE] if lang == "ko" else [generic, COUPANG_DISCLOSURE]
+        elif provider == "amazon":
+            texts += [AMAZON_DISCLOSURE] if lang == "en" else [generic, AMAZON_DISCLOSURE]
+        else:
+            texts.append(generic)
+    return list(dict.fromkeys(texts))
+
+
+def operator_data() -> dict:
+    """Public post titles and ad wording that the operator page previews with."""
+    def clip(text: str, size: int) -> str:
+        return text if len(text) <= size else text[:size].rstrip() + "…"
+
+    raw = ADS_FILE.read_bytes() if ADS_FILE.is_file() else b""
+    posts: dict[str, dict] = {}
+    for p in POSTS:
+        if p.type != "post":
+            continue
+        entry = posts.setdefault(p.translation_key, {"key": p.translation_key, "date": p.date, "text": {}})
+        paras = [strip_tags(x).strip() for x in re.findall(r"<p>(.*?)</p>", p.html, re.S)]
+        paras = [x for x in paras if x]
+        entry["text"][p.lang] = {
+            "title": p.title,
+            "path": post_path(p),
+            "intro": clip(paras[0] if paras else p.description, 220),
+            "body": clip(paras[len(paras) // 2] if paras else "", 180),
+        }
+    slots = CFG.get("adsense", {}).get("slots", {})
+    return {
+        "site_url": abs_url("/").rstrip("/"),
+        # Git blob id of ads.json: tells the operator page which save is live.
+        "ads_sha": hashlib.sha1(b"blob %d\0" % len(raw) + raw).hexdigest(),
+        "adsense": {k: bool(CFG["adsense"].get("client") and slots.get(f"in_article_{k}")) for k in AD_SLOTS},
+        "no_adsense": sorted(ADSENSE_UNSUPPORTED),
+        "langs": {
+            l: {
+                "ad": ui_for(l)["ad_label"],
+                "cta": AD_CTA.get(l, AD_CTA["en"]),
+                "atomy": ATOMY_DISCLOSURE.get(l, ATOMY_DISCLOSURE["en"]),
+                "generic": ad_generic_text(l),
+            }
+            for l in LANGS
+        },
+        "coupang": COUPANG_DISCLOSURE,
+        "amazon": AMAZON_DISCLOSURE,
+        "posts": list(posts.values()),
+    }
 
 
 def hreflang_tags(paths: dict[str, str]) -> str:
@@ -2019,7 +2212,7 @@ def render_page(
         "lang_redirect_script": lang_redirect_script() if lang_redirect else "",
         "prefix": PREFIX,
         "asset_ver": ASSET_VER,
-        "adsense_head": adsense_head(),
+        "adsense_head": adsense_head(lang),
         "verification_meta": verification_meta(),
         "jsonld": jsonld_script(jsonld),
         "body_class": body_class,
@@ -2246,11 +2439,15 @@ def toc_html(toc: list[dict], lang: str) -> str:
     )
 
 
-def affiliate_disclosure_html(post: Post, lang: str) -> str:
-    if not post.affiliate:
-        return ""
+def affiliate_disclosure_html(post: Post, lang: str, ads: list[str]) -> str:
+    """Disclose what the page really carries: the chosen ads and links in the text."""
     ui = ui_for(lang)
-    text = ui["affiliate_text"]
+    texts = ad_disclosures(ads, lang)
+    if post.affiliate and AFFILIATE_LINK_RE.search(post.html):
+        texts = list(dict.fromkeys(texts + [ui["affiliate_text"]]))
+    if not texts:
+        return ""
+    text = " ".join(texts)
     extra = ui.get("affiliate_extra", "")
     extra_html = f' <span class="affiliate-extra">{esc(extra)}</span>' if extra else ""
     return (
@@ -2292,6 +2489,8 @@ def build_post(post: Post) -> str:
         tags = "".join(f'<span class="tag">#{esc(t)}</span>' for t in post.tags)
         tags_html = f'<div class="tags"><span class="tags-label">{esc(ui["tags"])}</span>{tags}</div>'
 
+    ads = {slot: ad_choice(post.translation_key, lang, slot) for slot in AD_SLOTS}
+
     content = fill(
         "post.html",
         {
@@ -2306,11 +2505,11 @@ def build_post(post: Post) -> str:
             "date_iso": attr(post.date),
             "date_display": esc(format_date_iso(post.date, lang)),
             "updated_html": updated_html,
-            "affiliate_disclosure": affiliate_disclosure_html(post, lang),
+            "affiliate_disclosure": affiliate_disclosure_html(post, lang, list(ads.values())),
             "toc_html": toc_html(post.toc, lang),
-            "adsense_top": adsense_slot(lang, "in_article_top"),
-            "content_html": post.html,
-            "adsense_bottom": adsense_slot(lang, "in_article_bottom"),
+            "ad_top": ad_html(ads["top"], lang, "top"),
+            "content_html": insert_middle_ad(post.html, ad_html(ads["middle"], lang, "middle")),
+            "ad_bottom": ad_html(ads["bottom"], lang, "bottom"),
             "tags_html": tags_html,
             "home_href": href(home_path(lang)),
             "back_arrow": ui.get("back_arrow", "←"),
@@ -2850,6 +3049,8 @@ def build() -> dict:
     # RSS, and llms.txt. It only links to the Google-login operator page.
     write(DIST_DIR / "admin" / "index.html", build_admin())
     html_count += 1
+
+    write(DIST_DIR / "admin" / "posts.json", json.dumps(operator_data(), ensure_ascii=False))
 
     # 7. Feeds
     for lang in LANGS:

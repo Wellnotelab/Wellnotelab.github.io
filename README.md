@@ -8,6 +8,13 @@ Python 표준 라이브러리만으로 동작하는 자체 생성기(`build.py`)
 - 한국어 글: `/ko/<slug>/` · 영어 글: `/en/<slug>/`
 - 카테고리: `/ko/category/<slug>/`, `/en/category/<slug>/`
 
+## 글을 올리는 도구(피클 등)가 지킬 것
+
+- `ads/ads.json` 은 관리자 화면이 저장하는 파일입니다. 손대거나 지우지 마세요. 광고는 글이 아니라 이 파일에서 정합니다.
+- 작업 전에 항상 `git pull origin main` 을 먼저 하고, `main` 에만 푸시하세요. 강제 푸시(`-f`)는 하지 마세요.
+- `main` 에 푸시하면 GitHub Actions 가 빌드해 `gh-pages` 에 올립니다. `gh-pages` 에 직접 푸시할 필요가 없습니다.
+- 글 중간 광고 자리는 본문에 `<!-- AD_SLOT -->` 한 줄로 표시합니다. 없으면 가운데 소제목 앞에 자동으로 들어갑니다.
+
 ## 폴더 구조
 
 ```
@@ -48,7 +55,7 @@ date: 2026-12-30
 updated: 2026-12-30
 category: supplement-comparisons   # safety-timing | skin-hair
 tags: ["태그1", "태그2"]
-affiliate: true                    # true면 제휴 고지문 자동 표시
+affiliate: true                    # 본문에 쿠팡·아마존 링크를 직접 넣었을 때 고지문 표시
 slug: magnesium-types-comparison   # URL 경로 (/ko/<slug>/)
 translationKey: magnesium-types-comparison  # ko↔en 짝 연결
 lang: ko
@@ -63,7 +70,7 @@ cover_sub: "Magnesium · 24.305"    # 카드 커버 작은 글자
 
 - 표준 제목(`##`, `###`), 목록, 표, 인용, 링크, 굵게/기울임, 코드
 - 콜아웃: `> [!SUMMARY]`, `> [!NOTE]`, `> [!WARNING]` 뒤에 목록/문장
-- 광고·제휴 자리: `<!-- COUPANG_SLOT: 설명 -->`, `<!-- AMAZON_SLOT: 설명 -->` (빌드 시 HTML 주석 그대로 유지)
+- 글 중간 광고 자리: `<!-- AD_SLOT -->` (예전 `COUPANG_SLOT`·`AMAZON_SLOT` 도 같은 뜻). 빌드할 때 고른 광고로 바뀝니다.
 
 ## 다국어 (6개 언어 · 확장 가능)
 
@@ -106,28 +113,10 @@ cover_sub: "Magnesium · 24.305"    # 카드 커버 작은 글자
 2. **Settings → Pages → Build and deployment → Source**: `Deploy from a branch` → Branch: `gh-pages` / `(root)` → **Save**
 3. 1~2분 뒤 `https://wellnotelab.github.io/` 접속
 
-글을 고친 뒤에는 `python3 build.py` 후 `gh-pages` 브랜치에 다시 푸시하면 됩니다(아래 명령 참고).
+### 자동 배포
 
-```bash
-# main: 소스 커밋·푸시, gh-pages: dist 재배포
-cd wellnotelab-blog
-git add -A && git commit -m "update" && git push origin main
-python3 build.py
-rm -rf /tmp/wn-ghpages && cp -r dist /tmp/wn-ghpages && cd /tmp/wn-ghpages \
-  && git init -b gh-pages && git remote add origin https://github.com/Wellnotelab/Wellnotelab.github.io.git \
-  && git add -A && git commit -m "deploy" && git push -f origin gh-pages
-```
-
-### 방법 B — GitHub Actions 자동 배포
-
-`.github/workflows/pages.yml` 에 두면 `main` 푸시마다 자동 빌드·배포됩니다.
-현재 Pickle GitHub 앱 토큰에는 `workflows` 권한이 없어 이 파일을 직접 푸시할 수 없어서,
-동일한 워크플로 원본을 [`deploy/pages-workflow.yml`](deploy/pages-workflow.yml) 에 보관했습니다.
-
-1. 저장소를 Public 으로 전환
-2. GitHub 웹에서 `.github/workflows/pages.yml` 파일 생성 → `deploy/pages-workflow.yml` 내용 붙여넣기
-3. **Settings → Pages → Source** 를 **GitHub Actions** 로 선택
-4. `main` 에 커밋이 올라오면 Actions 가 `python3 build.py` 실행 후 `dist/` 를 배포
+`main` 에 푸시하면 [`.github/workflows/pages.yml`](.github/workflows/pages.yml) 이 빌드와 검증을 하고 `gh-pages` 에 올립니다.
+검증(`tools/verify.py`)에 실패하면 올리지 않으므로 사이트는 이전 상태로 남습니다.
 
 ## 수익화 설정
 
@@ -151,12 +140,15 @@ rm -rf /tmp/wn-ghpages && cp -r dist /tmp/wn-ghpages && cd /tmp/wn-ghpages \
 - 비어 있으면 본문 상단·하단·홈에 **주석 처리된 placeholder** 만 출력됩니다.
 - AdSense 승인 후 **사이트 → ads.txt** 에서 상태를 확인하세요(반영까지 며칠 걸릴 수 있음).
 
-### 쿠팡 파트너스 / Amazon Associates
+### 글별 광고 (애터미 · 쿠팡 · 아마존 · 애드센스)
 
-- 글 front matter `affiliate: true` → 한국어 페이지에는
-  `이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.`
-  영어 페이지에는 `As an Amazon Associate I earn from qualifying purchases.` 고지가 자동 표시됩니다.
-- 본문의 `<!-- COUPANG_SLOT: ... -->`, `<!-- AMAZON_SLOT: ... -->` 주석 자리에 실제 링크를 넣으면 됩니다.
+관리자 화면에서 제품과 나라별 링크를 등록하고, 글·언어·자리(위, 중간, 아래)마다 고릅니다. 저장하면 `ads/ads.json` 이 바뀝니다.
+
+- 순서: 글에서 고른 광고 → 그 언어의 기본 광고 → 처음 설정(위·아래는 애드센스, 중간은 비움)
+- 그 언어의 링크가 없는 제품은 건너뜁니다.
+- 고지문은 실제로 나온 광고에 맞춰 자동으로 붙습니다.
+- 키르기스어(`ky`)는 애드센스 지원 언어가 아니라서 애드센스 코드를 넣지 않습니다.
+- `/admin/posts.json` 은 관리자 화면이 글 목록을 읽는 파일입니다(공개된 글 제목만 들어 있음).
 
 ## 검색엔진 등록 (Google · 네이버 · 다음 · Bing · Yandex)
 
