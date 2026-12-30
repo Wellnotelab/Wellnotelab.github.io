@@ -1022,13 +1022,15 @@ p {
 
 .ad-card:hover {
   border-color: var(--green-700);
-  color: var(--ink);
 }
 
-.ad-card img {
+.ad-card img,
+.prose .ad-card img {
   width: 104px;
   height: 104px;
   margin: 0;
+  border: 0;
+  box-shadow: none;
   object-fit: contain;
   border-radius: var(--radius-sm);
   background: var(--surface-tint);
@@ -1046,6 +1048,7 @@ p {
 }
 
 .ad-card-title {
+  color: var(--ink);
   font-weight: 700;
   line-height: 1.4;
 }
@@ -1068,7 +1071,8 @@ p {
     grid-template-columns: minmax(0, 1fr);
   }
 
-  .ad-card img {
+  .ad-card img,
+  .prose .ad-card img {
     width: 80px;
     height: 80px;
   }

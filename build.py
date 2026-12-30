@@ -1919,6 +1919,9 @@ def ad_disclosures(values: list[str], lang: str) -> list[str]:
 
 def operator_data() -> dict:
     """Public post titles and ad wording that the operator page previews with."""
+    def clip(text: str, size: int) -> str:
+        return text if len(text) <= size else text[:size].rstrip() + "…"
+
     raw = ADS_FILE.read_bytes() if ADS_FILE.is_file() else b""
     posts: dict[str, dict] = {}
     for p in POSTS:
@@ -1930,11 +1933,12 @@ def operator_data() -> dict:
         entry["text"][p.lang] = {
             "title": p.title,
             "path": post_path(p),
-            "intro": (paras[0] if paras else p.description)[:220],
-            "body": (paras[len(paras) // 2] if paras else "")[:180],
+            "intro": clip(paras[0] if paras else p.description, 220),
+            "body": clip(paras[len(paras) // 2] if paras else "", 180),
         }
     slots = CFG.get("adsense", {}).get("slots", {})
     return {
+        "site_url": abs_url("/").rstrip("/"),
         # Git blob id of ads.json: tells the operator page which save is live.
         "ads_sha": hashlib.sha1(b"blob %d\0" % len(raw) + raw).hexdigest(),
         "adsense": {k: bool(CFG["adsense"].get("client") and slots.get(f"in_article_{k}")) for k in AD_SLOTS},
