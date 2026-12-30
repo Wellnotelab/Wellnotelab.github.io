@@ -6,7 +6,33 @@
     <description>サプリメント・スキンケア・ヘアケア製品を、誇張せずに成分・含有量・基準で整理します。ラベルのどこを見るべきか、その数字が何と比べる数字なのかを一緒に確認します。</description>
     <language>ja-JP</language>
     <atom:link href="https://wellnote.semihlee.com/ja/rss.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 30 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <item>
+      <title>低分子コラーゲンペプチドの分子量（ダルトン）比較 — フィッシュ vs 動物性・ビタミンC・臨床研究の実際の限界</title>
+      <link>https://wellnote.semihlee.com/ja/low-molecular-weight-collagen-peptides-dalton-guide/</link>
+      <guid isPermaLink="true">https://wellnote.semihlee.com/ja/low-molecular-weight-collagen-peptides-dalton-guide/</guid>
+      <pubDate>Thu, 31 Dec 2026 09:00:00 +0900</pubDate>
+      <description>コラーゲンの分子量は天然の約300 kDaからゼラチン約100 kDa、加水分解コラーゲン2–6 kDa、血中に見られるPro-Hyp・Gly-Pro-Hypなどのペプチド約200–300 Daまで小さくなります。フィッシュ・牛・豚コラーゲンの違いとアレルギー・ハラール、ビタミンCがコラーゲン合成に果たす役割、韓国MFDSの個別認定の摂取量、2023–2025年のメタ分析と製造元資金提供の限界を整理します。</description>
+      <category>コラーゲンペプチド</category>
+      <category>コラーゲン 分子量</category>
+      <category>フィッシュコラーゲン</category>
+      <category>コラーゲン ビタミンC</category>
+      <category>コラーゲン 臨床研究</category>
+      <category>コラーゲン ダルトン</category>
+    </item>
+    <item>
+      <title>鉄サプリの吸収率を上げる方法 — ヘム鉄と非ヘム鉄、ビタミンCの相乗効果、コーヒー・お茶・カルシウムとの2時間の間隔</title>
+      <link>https://wellnote.semihlee.com/ja/iron-supplement-absorption-heme-vs-non-heme-coffee-timing/</link>
+      <guid isPermaLink="true">https://wellnote.semihlee.com/ja/iron-supplement-absorption-heme-vs-non-heme-coffee-timing/</guid>
+      <pubDate>Thu, 31 Dec 2026 09:00:00 +0900</pubDate>
+      <description>同じ鉄でもヘム鉄は15–35%、非ヘム鉄は2–20%しか吸収されません。ビタミンCを一緒にとると非ヘム鉄の吸収は2–4倍に増え、コーヒー・お茶のポリフェノールは40–90%、カルシウムは50–60%減らします。NIH ODS、2025年韓国栄養摂取基準、韓国MFDSの基準とMorck 1983、Hallberg 1991、Stoffel 2017の研究から、間隔・隔日服用・便秘・レボチロキシンとの4時間の間隔まで整理します。</description>
+      <category>鉄サプリ 吸収率</category>
+      <category>ヘム鉄 非ヘム鉄</category>
+      <category>鉄 ビタミンC</category>
+      <category>鉄 コーヒー 間隔</category>
+      <category>鉄 便秘</category>
+      <category>鉄 服用時間</category>
+    </item>
     <item>
       <title>ビタミンD3＋K2 — なぜ一緒に飲むのか、1日の量と上限、ワルファリン注意点</title>
       <link>https://wellnote.semihlee.com/ja/vitamin-d3-and-k2-why-paired-and-dosage/</link>

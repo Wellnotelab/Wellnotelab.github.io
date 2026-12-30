@@ -6,7 +6,33 @@
     <description>Zrozumiałe porównania suplementów oraz pielęgnacji skóry i włosów: na co patrzeć na etykiecie, co oznaczają liczby i z jaką wartością referencyjną je porównywać.</description>
     <language>pl-PL</language>
     <atom:link href="https://wellnote.semihlee.com/pl/rss.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 30 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <item>
+      <title>Peptydy kolagenu o małej masie cząsteczkowej w daltonach — ryba kontra wołowina i wieprzowina, witamina C i realne granice badań klinicznych</title>
+      <link>https://wellnote.semihlee.com/pl/low-molecular-weight-collagen-peptides-dalton-guide/</link>
+      <guid isPermaLink="true">https://wellnote.semihlee.com/pl/low-molecular-weight-collagen-peptides-dalton-guide/</guid>
+      <pubDate>Thu, 31 Dec 2026 09:00:00 +0900</pubDate>
+      <description>Kolagen zmniejsza się z około 300 kDa (natywny) do żelatyny (~100 kDa), hydrolizowanego kolagenu (2–6 kDa) i peptydów Pro-Hyp oraz Gly-Pro-Hyp we krwi (~200–300 Da). Porównujemy kolagen rybi, wołowy i wieprzowy z alergią i halal, rolę witaminy C w syntezie kolagenu, dawki uznane przez MFDS w Korei oraz metaanalizy 2023–2025 wobec finansowania przez producentów.</description>
+      <category>peptydy kolagenu</category>
+      <category>masa cząsteczkowa kolagenu</category>
+      <category>kolagen rybi</category>
+      <category>kolagen i witamina C</category>
+      <category>badania kliniczne kolagenu</category>
+      <category>kolagen dalton</category>
+    </item>
+    <item>
+      <title>Jak poprawić wchłanianie żelaza z suplementów — żelazo hemowe i niehemowe, synergia z witaminą C oraz 2-godzinny odstęp od kawy, herbaty i wapnia</title>
+      <link>https://wellnote.semihlee.com/pl/iron-supplement-absorption-heme-vs-non-heme-coffee-timing/</link>
+      <guid isPermaLink="true">https://wellnote.semihlee.com/pl/iron-supplement-absorption-heme-vs-non-heme-coffee-timing/</guid>
+      <pubDate>Thu, 31 Dec 2026 09:00:00 +0900</pubDate>
+      <description>Wchłania się tylko 15–35% żelaza hemowego i 2–20% niehemowego. Witamina C zwiększa wchłanianie żelaza niehemowego 2–4-krotnie, polifenole kawy i herbaty zmniejszają je o 40–90%, a wapń o 50–60%. Omawiamy NIH ODS, koreańskie normy 2025, limity MFDS oraz badania Morck 1983, Hallberg 1991 i Stoffel 2017 o odstępach, dawkowaniu co drugi dzień, zaparciach i 4-godzinnym odstępie od lewotyroksyny.</description>
+      <category>wchłanianie żelaza</category>
+      <category>żelazo hemowe i niehemowe</category>
+      <category>żelazo i witamina C</category>
+      <category>żelazo i kawa</category>
+      <category>zaparcia po żelazie</category>
+      <category>kiedy brać żelazo</category>
+    </item>
     <item>
       <title>Witamina D3 + K2: dlaczego razem, ile dziennie — i ostrzeżenie o warfarynie</title>
       <link>https://wellnote.semihlee.com/pl/vitamin-d3-and-k2-why-paired-and-dosage/</link>

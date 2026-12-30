@@ -6,7 +6,33 @@
     <description>用平实的语言比较营养补充剂、护肤和护发成分：标签上该看什么、这些数字是什么意思、应该和哪个参考值对照。</description>
     <language>zh-CN</language>
     <atom:link href="https://wellnote.semihlee.com/zh/rss.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 30 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <item>
+      <title>低分子胶原蛋白肽的分子量（道尔顿）比较 — 鱼胶原 vs 动物胶原、维生素C与临床研究的真实局限</title>
+      <link>https://wellnote.semihlee.com/zh/low-molecular-weight-collagen-peptides-dalton-guide/</link>
+      <guid isPermaLink="true">https://wellnote.semihlee.com/zh/low-molecular-weight-collagen-peptides-dalton-guide/</guid>
+      <pubDate>Thu, 31 Dec 2026 09:00:00 +0900</pubDate>
+      <description>胶原蛋白的分子量从天然约300 kDa，到明胶约100 kDa、水解胶原2–6 kDa，再到血液中的Pro-Hyp、Gly-Pro-Hyp等肽约200–300 Da。本文比较鱼、牛、猪胶原的来源差异与过敏、清真问题，说明维生素C在胶原合成中的作用，列出韩国MFDS个别认定的摄入量，并对照2023–2025年荟萃分析与厂家资助偏倚的现实。</description>
+      <category>胶原蛋白肽</category>
+      <category>胶原蛋白 分子量</category>
+      <category>鱼胶原蛋白</category>
+      <category>胶原蛋白 维生素C</category>
+      <category>胶原蛋白 临床研究</category>
+      <category>胶原蛋白 道尔顿</category>
+    </item>
+    <item>
+      <title>如何提高铁剂的吸收率 — 血红素铁与非血红素铁、维生素C的协同作用，以及与咖啡、茶、钙的2小时间隔</title>
+      <link>https://wellnote.semihlee.com/zh/iron-supplement-absorption-heme-vs-non-heme-coffee-timing/</link>
+      <guid isPermaLink="true">https://wellnote.semihlee.com/zh/iron-supplement-absorption-heme-vs-non-heme-coffee-timing/</guid>
+      <pubDate>Thu, 31 Dec 2026 09:00:00 +0900</pubDate>
+      <description>同是铁，血红素铁吸收率为15–35%，非血红素铁仅2–20%。随餐补充维生素C可把非血红素铁的吸收提高2–4倍，而咖啡和茶中的多酚会使其减少40–90%，钙使其减少50–60%。本文依据NIH ODS、2025年韩国营养素摄入标准、韩国MFDS标准以及Morck 1983、Hallberg 1991、Stoffel 2017等研究，整理服用间隔、隔日服用、便秘与胃灼热的应对，以及左甲状腺素等处方药的4小时间隔。</description>
+      <category>铁剂吸收率</category>
+      <category>血红素铁 非血红素铁</category>
+      <category>铁 维生素C</category>
+      <category>铁 咖啡 间隔</category>
+      <category>铁剂 便秘</category>
+      <category>铁剂 服用时间</category>
+    </item>
     <item>
       <title>维生素 D3 + K2：为什么要一起吃，每天吃多少——以及华法林警告</title>
       <link>https://wellnote.semihlee.com/zh/vitamin-d3-and-k2-why-paired-and-dosage/</link>
