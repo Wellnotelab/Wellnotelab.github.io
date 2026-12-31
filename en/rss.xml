@@ -6,7 +6,59 @@
     <description>Plain-English comparisons of supplements, skincare, and hair-care ingredients: what to look for on the label, what the numbers mean, and which reference value they should be compared against.</description>
     <language>en-US</language>
     <atom:link href="https://wellnote.semihlee.com/en/rss.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 31 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 09:00:00 +0900</lastBuildDate>
+    <item>
+      <title>Vitamin B12: Cyanocobalamin vs Methylcobalamin — Forms, Older Adults, Acid-Reducing Drugs and Metformin</title>
+      <link>https://wellnote.semihlee.com/en/vitamin-b12-cyanocobalamin-vs-methylcobalamin-and-medications/</link>
+      <guid isPermaLink="true">https://wellnote.semihlee.com/en/vitamin-b12-cyanocobalamin-vs-methylcobalamin-and-medications/</guid>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 +0900</pubDate>
+      <description>Adults need 2.4 mcg of vitamin B12 a day (2.6 mcg in pregnancy, 2.8 mcg during breastfeeding) and no upper limit has been set. The NIH ODS says no form — cyanocobalamin, methylcobalamin or others — has been shown to be better than the rest. Deficiency affects 3–43% of older adults, acid-reducing drugs (PPIs, H2 blockers) impair absorption of food-bound B12, and metformin lowers B12 levels. This guide covers the two-step absorption process, who is at risk, MMA testing and how to take it.</description>
+      <category>vitamin B12 deficiency</category>
+      <category>cyanocobalamin vs methylcobalamin</category>
+      <category>vitamin B12 dose</category>
+      <category>metformin B12</category>
+      <category>PPI vitamin B12</category>
+      <category>vitamin B12 older adults</category>
+    </item>
+    <item>
+      <title>Coenzyme Q10: Ubiquinone vs Ubiquinol — Crystal Dispersion, Carrier Oils, Taking It with Food, and the Evidence on Statins</title>
+      <link>https://wellnote.semihlee.com/en/coq10-ubiquinone-vs-ubiquinol-absorption-and-statin-guide/</link>
+      <guid isPermaLink="true">https://wellnote.semihlee.com/en/coq10-ubiquinone-vs-ubiquinol-absorption-and-statin-guide/</guid>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 +0900</pubDate>
+      <description>The same 100 mg of coenzyme Q10 can produce very different blood levels depending on the formulation. In a crossover study, crystal-dispersed ubiquinone had an AUC of 28.0, ubiquinol 14.8 and non-dispersed ubiquinone 6.89 mg/L/48 h (Lopez-Lluch 2019). This guide explains why this fat-soluble compound should be taken with a meal, why ubiquinone and ubiquinol studies disagree, what the evidence says about statin muscle pain (NCCIH, JACC 2021) and interactions with warfarin.</description>
+      <category>coenzyme Q10 absorption</category>
+      <category>ubiquinone vs ubiquinol</category>
+      <category>how to take CoQ10</category>
+      <category>CoQ10 and statins</category>
+      <category>CoQ10 crystal dispersion</category>
+      <category>CoQ10 warfarin</category>
+    </item>
+    <item>
+      <title>Calcium Carbonate vs Citrate — Elemental Calcium (40% vs 21%), Stomach Acid, and Why to Split Doses to 500 mg or Less</title>
+      <link>https://wellnote.semihlee.com/en/calcium-carbonate-vs-citrate-absorption-and-split-dosing/</link>
+      <guid isPermaLink="true">https://wellnote.semihlee.com/en/calcium-carbonate-vs-citrate-absorption-and-split-dosing/</guid>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 +0900</pubDate>
+      <description>Adults need 1,000–1,200 mg of calcium a day and the upper limit is 2,000–2,500 mg. Calcium carbonate is 40% elemental calcium and calcium citrate 21%, so the same weight delivers almost twice as much from carbonate. With low stomach acid carbonate dissolves less well and must be taken with food, and absorption is highest at 500 mg or less per dose (about 36% at 300 mg vs 28% at 1,000 mg). This guide covers form choice, split dosing and medicine spacing based on the NIH ODS (updated 2026-06-22) and meta-analyses.</description>
+      <category>calcium carbonate vs citrate</category>
+      <category>calcium absorption</category>
+      <category>calcium split dosing</category>
+      <category>calcium upper limit</category>
+      <category>calcium stomach acid</category>
+      <category>calcium medicine spacing</category>
+    </item>
+    <item>
+      <title>AHA vs BHA vs PHA — Water-Soluble, Oil-Soluble and Gentle Exfoliation, and How to Choose by Skin Type</title>
+      <link>https://wellnote.semihlee.com/en/aha-vs-bha-vs-pha-exfoliation-guide-by-skin-type/</link>
+      <guid isPermaLink="true">https://wellnote.semihlee.com/en/aha-vs-bha-vs-pha-exfoliation-guide-by-skin-type/</guid>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 +0900</pubDate>
+      <description>AHAs are water-soluble and suit surface texture, pigmentation and photoaging; BHAs such as salicylic acid are oil-soluble and suit pores and acne; PHAs are larger, gentler and add humectant and antioxidant effects for dry or sensitive skin. After four weeks of AHA use the FDA found an 18% increase in UV redness sensitivity, reversible within a week of stopping, and the CIR considers AHA up to 10% at pH 3.5 or above and BHA 0.5–2% safe for consumers. This guide covers skin-type choices, retinoid combinations and winter frequency based on the AAD (updated 2026-02-06) and a 2025 JDD review.</description>
+      <category>AHA vs BHA vs PHA</category>
+      <category>chemical exfoliation</category>
+      <category>salicylic acid percentage</category>
+      <category>glycolic acid lactic acid</category>
+      <category>gluconolactone</category>
+      <category>AHA UV sensitivity</category>
+    </item>
     <item>
       <title>Zinc and Copper Balance for Long-Term Use — Nausea on an Empty Stomach, Upper Limits (UL) and Absorption Competition</title>
       <link>https://wellnote.semihlee.com/en/zinc-and-copper-balance-upper-limit-and-timing/</link>

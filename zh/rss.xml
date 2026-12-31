@@ -6,7 +6,59 @@
     <description>用平实的语言比较营养补充剂、护肤和护发成分：标签上该看什么、这些数字是什么意思、应该和哪个参考值对照。</description>
     <language>zh-CN</language>
     <atom:link href="https://wellnote.semihlee.com/zh/rss.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 31 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 09:00:00 +0900</lastBuildDate>
+    <item>
+      <title>维生素B12：氰钴胺还是甲钴胺——剂型差异、老年人缺乏、抑酸药与二甲双胍</title>
+      <link>https://wellnote.semihlee.com/zh/vitamin-b12-cyanocobalamin-vs-methylcobalamin-and-medications/</link>
+      <guid isPermaLink="true">https://wellnote.semihlee.com/zh/vitamin-b12-cyanocobalamin-vs-methylcobalamin-and-medications/</guid>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 +0900</pubDate>
+      <description>成人每天需要2.4 µg维生素B12（孕期2.6 µg、哺乳期2.8 µg），且未设上限。NIH ODS指出，没有证据表明氰钴胺、甲钴胺或其他剂型哪一种更优。缺乏见于3–43%的老年人，抑酸药（PPI、H2受体拮抗剂）会干扰食物中B12的吸收，二甲双胍会降低其水平。本文介绍两阶段吸收、高风险人群、MMA检测与服用方法。</description>
+      <category>维生素B12缺乏</category>
+      <category>氰钴胺与甲钴胺</category>
+      <category>维生素B12剂量</category>
+      <category>二甲双胍与B12</category>
+      <category>PPI与维生素B12</category>
+      <category>老年人维生素B12</category>
+    </item>
+    <item>
+      <title>辅酶Q10：泛醌还是泛醇——结晶分散、油脂载体、随餐服用与启用他汀的证据</title>
+      <link>https://wellnote.semihlee.com/zh/coq10-ubiquinone-vs-ubiquinol-absorption-and-statin-guide/</link>
+      <guid isPermaLink="true">https://wellnote.semihlee.com/zh/coq10-ubiquinone-vs-ubiquinol-absorption-and-statin-guide/</guid>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 +0900</pubDate>
+      <description>同样是100 mg辅酶Q10，不同制剂的血药浓度可相差很大。在一项交叉试验中，经热处理结晶分散的泛醌AUC为28.0，泛醇为14.8，未分散的泛醌为6.89 mg/L/48 h（Lopez-Lluch 2019）。本文说明脂溶性成分为何要随餐服用、泛醌与泛醇的研究结果为何不一致、辅酶Q10能否缓解他汀相关肌肉疼痛（NCCIH、JACC 2021）以及与华法林的相互作用。</description>
+      <category>辅酶Q10吸收</category>
+      <category>泛醌与泛醇</category>
+      <category>辅酶Q10服用方法</category>
+      <category>辅酶Q10与他汀</category>
+      <category>结晶分散</category>
+      <category>辅酶Q10与华法林</category>
+    </item>
+    <item>
+      <title>碳酸钙还是柠檬酸钙——元素钙含量（40% 对 21%）、胃酸依赖与每次500毫克以下分次服用</title>
+      <link>https://wellnote.semihlee.com/zh/calcium-carbonate-vs-citrate-absorption-and-split-dosing/</link>
+      <guid isPermaLink="true">https://wellnote.semihlee.com/zh/calcium-carbonate-vs-citrate-absorption-and-split-dosing/</guid>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 +0900</pubDate>
+      <description>成人每天需要1,000–1,200 mg钙，上限为2,000–2,500 mg。碳酸钙含40%元素钙，柠檬酸钙含21%，同样重量碳酸钙提供的钙近两倍。胃酸少时碳酸钙更难溶解，应随餐服用；单次500 mg或以下吸收最佳（300 mg约36%，1,000 mg约28%）。本文依据NIH ODS（2026-06-22更新）与荟萃分析，说明剂型选择、分次服用理由与药物间隔。</description>
+      <category>碳酸钙与柠檬酸钙</category>
+      <category>钙吸收</category>
+      <category>钙分次服用</category>
+      <category>钙的上限</category>
+      <category>钙与胃酸</category>
+      <category>钙与药物间隔</category>
+    </item>
+    <item>
+      <title>AHA、BHA、PHA 怎么选——水溶性、脂溶性与温和去角质及按肤质选择</title>
+      <link>https://wellnote.semihlee.com/zh/aha-vs-bha-vs-pha-exfoliation-guide-by-skin-type/</link>
+      <guid isPermaLink="true">https://wellnote.semihlee.com/zh/aha-vs-bha-vs-pha-exfoliation-guide-by-skin-type/</guid>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 +0900</pubDate>
+      <description>AHA水溶性，适合表面纹理、色素沉着与光老化；BHA如水杨酸脂溶性，适合毛孔与痤疮；PHA分子较大、更温和，为干性或敏感肌补充保湿与抗氧化。FDA发现连续使用AHA四周，紫外线致红的敏感性上升18%，停用一周后恢复；CIR认为消费者产品中AHA不超过10%且pH 3.5以上、BHA 0.5–2%是安全的。本文依据AAD（2026-02-06更新）与JDD 2025综述，说明按肤质选择、与维A类同用及冬季减少频率。</description>
+      <category>AHA BHA PHA 区别</category>
+      <category>化学去角质</category>
+      <category>水杨酸浓度</category>
+      <category>甘醇酸与乳酸</category>
+      <category>葡萄糖酸内酯</category>
+      <category>AHA 紫外线敏感性</category>
+    </item>
     <item>
       <title>锌与铜长期补充的平衡 — 空腹恶心、上限量（UL）与吸收竞争指南</title>
       <link>https://wellnote.semihlee.com/zh/zinc-and-copper-balance-upper-limit-and-timing/</link>

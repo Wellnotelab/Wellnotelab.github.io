@@ -6,7 +6,59 @@
     <description>Понятные сравнения добавок, средств для ухода за кожей и волосами: что искать на этикетке, что означают числа и с каким референтным значением их сравнивать.</description>
     <language>ru-RU</language>
     <atom:link href="https://wellnote.semihlee.com/ru/rss.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 31 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 09:00:00 +0900</lastBuildDate>
+    <item>
+      <title>Витамин B12: цианокобаламин или метилкобаламин — формы, пожилые люди, препараты от кислотности и метформин</title>
+      <link>https://wellnote.semihlee.com/ru/vitamin-b12-cyanocobalamin-vs-methylcobalamin-and-medications/</link>
+      <guid isPermaLink="true">https://wellnote.semihlee.com/ru/vitamin-b12-cyanocobalamin-vs-methylcobalamin-and-medications/</guid>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 +0900</pubDate>
+      <description>Взрослым нужно 2,4 мкг витамина B12 в день (2,6 мкг при беременности, 2,8 мкг при кормлении грудью), а верхний предел не установлен. NIH ODS указывает, что превосходство какой-либо формы — цианокобаламина, метилкобаламина или других — не доказано. Дефицит встречается у 3–43% пожилых людей, препараты, снижающие кислотность (PPI, H2-блокаторы), нарушают всасывание B12 из еды, а метформин снижает его уровень. Гид охватывает двухэтапное всасывание, группы риска, тест MMA и приём.</description>
+      <category>дефицит витамина B12</category>
+      <category>цианокобаламин и метилкобаламин</category>
+      <category>доза витамина B12</category>
+      <category>метформин и B12</category>
+      <category>PPI и витамин B12</category>
+      <category>витамин B12 у пожилых</category>
+    </item>
+    <item>
+      <title>Коэнзим Q10: убихинон или убихинол — кристаллическая дисперсия, масла-носители, приём с едой и доказательства по статинам</title>
+      <link>https://wellnote.semihlee.com/ru/coq10-ubiquinone-vs-ubiquinol-absorption-and-statin-guide/</link>
+      <guid isPermaLink="true">https://wellnote.semihlee.com/ru/coq10-ubiquinone-vs-ubiquinol-absorption-and-statin-guide/</guid>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 +0900</pubDate>
+      <description>Одни и те же 100 мг коэнзима Q10 могут давать многократно различающиеся уровни в крови в зависимости от формулировки. В перекрёстном исследовании AUC убихинона с термической кристаллической дисперсией составила 28,0, убихинола — 14,8, а убихинона без дисперсии — 6,89 мг/л/48 ч (Lopez-Lluch 2019). Гид объясняет, почему жирорастворимое соединение принимают с едой, почему исследования убихинона и убихинола расходятся, что известно о мышечной боли при статинах (NCCIH, JACC 2021) и о взаимодействии с варфарином.</description>
+      <category>всасывание коэнзима Q10</category>
+      <category>убихинон и убихинол</category>
+      <category>как принимать Q10</category>
+      <category>коэнзим Q10 и статины</category>
+      <category>кристаллическая дисперсия</category>
+      <category>Q10 и варфарин</category>
+    </item>
+    <item>
+      <title>Карбонат или цитрат кальция — элементарный кальций (40% против 21%), желудочная кислота и раздельные дозы до 500 мг</title>
+      <link>https://wellnote.semihlee.com/ru/calcium-carbonate-vs-citrate-absorption-and-split-dosing/</link>
+      <guid isPermaLink="true">https://wellnote.semihlee.com/ru/calcium-carbonate-vs-citrate-absorption-and-split-dosing/</guid>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 +0900</pubDate>
+      <description>Взрослым нужно 1 000–1 200 мг кальция в день, верхний предел — 2 000–2 500 мг. Карбонат кальция содержит 40% элементарного кальция, цитрат — 21%, поэтому одинаковый вес карбоната даёт почти вдвое больше кальция. При низкой желудочной кислоте карбонат растворяется хуже и его принимают с едой, а всасывание максимально при 500 мг или меньше на дозу (около 36% при 300 мг против 28% при 1 000 мг). Гид охватывает выбор формы, разделение доз и интервалы от лекарств по NIH ODS (обновление 2026-06-22) и метаанализам.</description>
+      <category>карбонат против цитрата кальция</category>
+      <category>всасывание кальция</category>
+      <category>раздельные дозы кальция</category>
+      <category>верхний предел кальция</category>
+      <category>кальций и желудочная кислота</category>
+      <category>интервал кальция от лекарств</category>
+    </item>
+    <item>
+      <title>AHA против BHA против PHA — водорастворимое, жирорастворимое и мягкое отшелушивание и выбор по типу кожи</title>
+      <link>https://wellnote.semihlee.com/ru/aha-vs-bha-vs-pha-exfoliation-guide-by-skin-type/</link>
+      <guid isPermaLink="true">https://wellnote.semihlee.com/ru/aha-vs-bha-vs-pha-exfoliation-guide-by-skin-type/</guid>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 +0900</pubDate>
+      <description>AHA водорастворимы и подходят для неровной текстуры, пигментации и фотостарения; BHA, например салициловая кислота, жирорастворимы и подходят для пор и акне; PHA крупнее, мягче и добавляют увлажнение и антиоксиданты для сухой или чувствительной кожи. После четырёх недель AHA FDA зафиксировала рост чувствительности к UV-покраснению на 18%, которая проходит в течение недели после отмены, а CIR считает безопасными для потребителей AHA до 10% при pH 3,5 и выше и BHA 0,5–2%. Гид охватывает выбор по типу кожи, сочетание с ретиноидом и снижение частоты зимой по AAD (обновление 2026-02-06) и обзору JDD 2025.</description>
+      <category>разница AHA BHA PHA</category>
+      <category>химическое отшелушивание</category>
+      <category>процент салициловой кислоты</category>
+      <category>гликолевая и молочная кислота</category>
+      <category>глюконолактон</category>
+      <category>AHA и чувствительность к UV</category>
+    </item>
     <item>
       <title>Баланс цинка и меди при длительном приёме — тошнота натощак, верхние границы (UL) и конкуренция за усвоявание</title>
       <link>https://wellnote.semihlee.com/ru/zinc-and-copper-balance-upper-limit-and-timing/</link>

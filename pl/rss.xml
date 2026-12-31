@@ -6,7 +6,59 @@
     <description>Zrozumiałe porównania suplementów oraz pielęgnacji skóry i włosów: na co patrzeć na etykiecie, co oznaczają liczby i z jaką wartością referencyjną je porównywać.</description>
     <language>pl-PL</language>
     <atom:link href="https://wellnote.semihlee.com/pl/rss.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 31 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 09:00:00 +0900</lastBuildDate>
+    <item>
+      <title>Witamina B12: cyjanokobalamina czy metylokobalamina — formy, osoby starsze, leki zmniejszające kwas żołądkowy i metformina</title>
+      <link>https://wellnote.semihlee.com/pl/vitamin-b12-cyanocobalamin-vs-methylcobalamin-and-medications/</link>
+      <guid isPermaLink="true">https://wellnote.semihlee.com/pl/vitamin-b12-cyanocobalamin-vs-methylcobalamin-and-medications/</guid>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 +0900</pubDate>
+      <description>Dorośli potrzebują 2,4 µg witaminy B12 dziennie (2,6 µg w ciąży, 2,8 µg w karmieniu), a górnej granicy nie ustalono. NIH ODS podaje, że nie wykazano wyższości żadnej formy — cyjanokobalaminy, metylokobalaminy czy innych. Niedobór opisuje się u 3–43% osób starszych, leki zmniejszające kwas (PPI, H2-blokery) zaburzają wchłanianie B12 z jedzenia, a metformina obniża stężenie. Poradnik omawia wchłanianie dwuetapowe, grupy ryzyka, oznaczenie MMA i przyjmowanie.</description>
+      <category>niedobór witaminy B12</category>
+      <category>cyjanokobalamina czy metylokobalamina</category>
+      <category>dawka witaminy B12</category>
+      <category>metformina a B12</category>
+      <category>PPI a witamina B12</category>
+      <category>witamina B12 u osób starszych</category>
+    </item>
+    <item>
+      <title>Koenzim Q10: ubichinon czy ubichinol — dyspersja krystaliczna, oleje nośnikowe, przyjmowanie z posiłkiem i dowody dotyczące statyn</title>
+      <link>https://wellnote.semihlee.com/pl/coq10-ubiquinone-vs-ubiquinol-absorption-and-statin-guide/</link>
+      <guid isPermaLink="true">https://wellnote.semihlee.com/pl/coq10-ubiquinone-vs-ubiquinol-absorption-and-statin-guide/</guid>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 +0900</pubDate>
+      <description>Te same 100 mg koenzimu Q10 mogą dawać bardzo różne stężenia we krwi w zależności od formulacji. W badaniu krzyżowym ubichinon z dyspersją krystaliczną miał AUC 28,0, ubichinol 14,8, a ubichinon bez dyspersji 6,89 mg/L/48 h (Lopez-Lluch 2019). Poradnik wyjaśnia, dlaczego związek rozpuszczalny w tłuszczach należy przyjmować z posiłkiem, dlaczego badania ubichinonu i ubichinolu się różnią, co mówią dowody o bólu mięśni przy statynach (NCCIH, JACC 2021) oraz o interakcji z warfaryną.</description>
+      <category>wchłanianie koenzimu Q10</category>
+      <category>ubichinon czy ubichinol</category>
+      <category>jak przyjmować CoQ10</category>
+      <category>koenzim Q10 a statyny</category>
+      <category>dyspersja krystaliczna</category>
+      <category>CoQ10 a warfaryna</category>
+    </item>
+    <item>
+      <title>Węglan czy cytrynian wapnia — wapń elementarny (40% vs 21%), kwas żołądkowy i dzielenie dawek do 500 mg</title>
+      <link>https://wellnote.semihlee.com/pl/calcium-carbonate-vs-citrate-absorption-and-split-dosing/</link>
+      <guid isPermaLink="true">https://wellnote.semihlee.com/pl/calcium-carbonate-vs-citrate-absorption-and-split-dosing/</guid>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 +0900</pubDate>
+      <description>Dorośli potrzebują 1 000–1 200 mg wapnia dziennie, a górna granica to 2 000–2 500 mg. Węglan wapnia zawiera 40% wapnia elementarnego, cytrynian 21%, więc ta sama masa węglanu daje prawie dwa razy więcej. Przy niskim kwasie żołądkowym węglan rozpuszcza się gorzej i trzeba go przyjmować z posiłkiem; wchłanianie jest najwyższe przy 500 mg lub mniej na dawkę (około 36% przy 300 mg wobec 28% przy 1 000 mg). Poradnik omawia wybór formy, dzielenie dawek i odstępy od leków według NIH ODS (aktualizacja 2026-06-22) i metaanaliz.</description>
+      <category>węglan czy cytrynian wapnia</category>
+      <category>wchłanianie wapnia</category>
+      <category>dzielone dawki wapnia</category>
+      <category>górna granica wapnia</category>
+      <category>wapń a kwas żołądkowy</category>
+      <category>wapń a odstępy od leków</category>
+    </item>
+    <item>
+      <title>AHA vs BHA vs PHA — złuszczanie rozpuszczalne w wodzie, w tłuszczach i łagodne oraz wybór według typu skóry</title>
+      <link>https://wellnote.semihlee.com/pl/aha-vs-bha-vs-pha-exfoliation-guide-by-skin-type/</link>
+      <guid isPermaLink="true">https://wellnote.semihlee.com/pl/aha-vs-bha-vs-pha-exfoliation-guide-by-skin-type/</guid>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 +0900</pubDate>
+      <description>AHA są rozpuszczalne w wodzie i pasują do tekstury powierzchni, przebarwień i fotostarzenia; BHA, jak kwas salicylowy, są rozpuszczalne w tłuszczach i pasują do porów oraz trądziku; PHA są większe, łagodniejsze i dodają nawilżenie oraz antyoksydanty dla skóry suchej lub wrażliwej. Po czterech tygodniach AHA FDA wykazała wzrost wrażliwości na rumień UV o 18%, który cofa się w ciągu tygodnia po odstawieniu; CIR uznaje za bezpieczne dla konsumentów AHA do 10% przy pH 3,5 lub wyższym i BHA 0,5–2%. Poradnik omawia wybór według typu skóry, łączenie z retinoidami i ograniczenie zimą według AAD (aktualizacja 2026-02-06) i przeglądu JDD 2025.</description>
+      <category>różnica AHA BHA PHA</category>
+      <category>złuszczanie chemiczne</category>
+      <category>stężenie kwasu salicylowego</category>
+      <category>kwas glikolowy i mlekowy</category>
+      <category>glukonolakton</category>
+      <category>AHA a wrażliwość na UV</category>
+    </item>
     <item>
       <title>Równowaga cynku i miedzi przy długotrwałym stosowaniu — nudności na czczo, górne limity (UL) i konkurencja wchłaniania</title>
       <link>https://wellnote.semihlee.com/pl/zinc-and-copper-balance-upper-limit-and-timing/</link>

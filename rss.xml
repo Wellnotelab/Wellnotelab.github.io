@@ -6,7 +6,59 @@
     <description>영양제·스킨케어·헤어케어 제품을 과장 없이 성분·함량·기준으로 정리합니다. 라벨에서 무엇을 봐야 하는지, 그 숫자가 무엇과 비교되는 숫자인지 함께 확인하세요.</description>
     <language>ko-KR</language>
     <atom:link href="https://wellnote.semihlee.com/rss.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 31 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 09:00:00 +0900</lastBuildDate>
+    <item>
+      <title>비타민B12 시아노코발라민 vs 메틸코발라민 — 형태 차이와 고령자·위산억제제·메트포르민 복용자 가이드</title>
+      <link>https://wellnote.semihlee.com/ko/vitamin-b12-cyanocobalamin-vs-methylcobalamin-and-medications/</link>
+      <guid isPermaLink="true">https://wellnote.semihlee.com/ko/vitamin-b12-cyanocobalamin-vs-methylcobalamin-and-medications/</guid>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 +0900</pubDate>
+      <description>성인 비타민B12 권장량은 2.4 mcg(임신 2.6, 수유 2.8 mcg)이고 상한은 설정되지 않았습니다. NIH ODS는 시아노코발라민·메틸코발라민 등 형태 간 우열이 입증되지 않았다고 밝힙니다. 고령자의 3~43%에서 결핍이 보고되며, 위산억제제(PPI·H2RA)는 음식 속 B12 흡수를, 메트포르민은 B12 농도를 낮춥니다. 흡수 2단계, 고령자·채식인·위 수술자, 검사(MMA)와 복용법을 정리합니다.</description>
+      <category>비타민B12 결핍</category>
+      <category>시아노코발라민 메틸코발라민</category>
+      <category>비타민B12 권장량</category>
+      <category>메트포르민 B12</category>
+      <category>PPI 비타민B12</category>
+      <category>고령자 비타민B12</category>
+    </item>
+    <item>
+      <title>코엔자임Q10 유비퀴논 vs 유비퀴놀 — 흡수율을 가르는 결정 분산·오일, 식사 중 복용과 스타틴 병용 근거</title>
+      <link>https://wellnote.semihlee.com/ko/coq10-ubiquinone-vs-ubiquinol-absorption-and-statin-guide/</link>
+      <guid isPermaLink="true">https://wellnote.semihlee.com/ko/coq10-ubiquinone-vs-ubiquinol-absorption-and-statin-guide/</guid>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 +0900</pubDate>
+      <description>코엔자임Q10은 같은 100 mg이라도 제형에 따라 혈중 농도가 몇 배 차이 납니다. 결정 분산 유비퀴논의 AUC 28.0 vs 유비퀴놀 14.8 vs 비분산 유비퀴논 6.89 mg/L/48h(Lopez-Lluch 2019). 지용성이라 식사와 함께 먹어야 하는 이유, 유비퀴논·유비퀴놀 연구가 엇갈리는 배경, 스타틴 근육통에 대한 근거(NCCIH·JACC 2021), 와파린 상호작용까지 정리합니다.</description>
+      <category>코엔자임Q10 흡수율</category>
+      <category>유비퀴논 유비퀴놀 차이</category>
+      <category>코엔자임Q10 복용법</category>
+      <category>코엔자임Q10 스타틴</category>
+      <category>코엔자임Q10 결정 분산</category>
+      <category>코엔자임Q10 와파린</category>
+    </item>
+    <item>
+      <title>칼슘 탄산 vs 구연산 — 원소 칼슘 함량(40% vs 21%)·위산 의존성·1회 500 mg 이하 분할 복용 가이드</title>
+      <link>https://wellnote.semihlee.com/ko/calcium-carbonate-vs-citrate-absorption-and-split-dosing/</link>
+      <guid isPermaLink="true">https://wellnote.semihlee.com/ko/calcium-carbonate-vs-citrate-absorption-and-split-dosing/</guid>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 +0900</pubDate>
+      <description>성인 칼슘 권장량은 1,000~1,200 mg, 상한은 2,000~2,500 mg입니다. 탄산칼슘은 원소 칼슘 40%, 구연산칼슘은 21%로 같은 무게라도 함량이 두 배 가까이 차이 납니다. 위산이 적으면 탄산칼슘 흡수가 떨어져 식후 복용이 중요하고, 1회 500 mg 이하에서 흡수율이 가장 높습니다(300 mg 약 36% vs 1,000 mg 약 28%). NIH ODS(2026-06-22)와 메타분석으로 제형 선택·분할 복용·약 간격을 정리합니다.</description>
+      <category>칼슘 탄산 구연산</category>
+      <category>칼슘 흡수율</category>
+      <category>칼슘 분할 복용</category>
+      <category>칼슘 상한섭취량</category>
+      <category>칼슘 위산</category>
+      <category>칼슘 약 간격</category>
+    </item>
+    <item>
+      <title>AHA vs BHA vs PHA — 수용성·지용성·저자극 각질 제거 선택 가이드와 피부 타입별 주의사항</title>
+      <link>https://wellnote.semihlee.com/ko/aha-vs-bha-vs-pha-exfoliation-guide-by-skin-type/</link>
+      <guid isPermaLink="true">https://wellnote.semihlee.com/ko/aha-vs-bha-vs-pha-exfoliation-guide-by-skin-type/</guid>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 +0900</pubDate>
+      <description>AHA는 수용성으로 표면 각질과 색소에, BHA(살리실산)는 지용성으로 모공과 여드름에, PHA는 분자가 커 저자극·보습에 맞습니다. FDA는 AHA 4주 사용 시 자외선 홍반 민감도가 18% 증가하고 중단 1주 후 회복된다고 보고하며, CIR은 AHA 10% 이하·pH 3.5 이상, BHA 0.5~2%를 권고합니다. AAD(2026-02-06) 권고와 JDD 2025 리뷰로 피부 타입별 선택, 레티놀 병용, 겨울철 빈도 조절을 정리합니다.</description>
+      <category>AHA BHA PHA 차이</category>
+      <category>각질 제거 성분</category>
+      <category>살리실산 농도</category>
+      <category>글리콜산 젖산</category>
+      <category>글루코노락톤</category>
+      <category>AHA 자외선 민감도</category>
+    </item>
     <item>
       <title>아연(Zinc)과 구리(Copper) 장기 복용 균형 — 공복 메스꺼움·상한량(UL)·흡수 경쟁 가이드</title>
       <link>https://wellnote.semihlee.com/ko/zinc-and-copper-balance-upper-limit-and-timing/</link>

@@ -6,7 +6,59 @@
     <description>サプリメント・スキンケア・ヘアケア製品を、誇張せずに成分・含有量・基準で整理します。ラベルのどこを見るべきか、その数字が何と比べる数字なのかを一緒に確認します。</description>
     <language>ja-JP</language>
     <atom:link href="https://wellnote.semihlee.com/ja/rss.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 31 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 09:00:00 +0900</lastBuildDate>
+    <item>
+      <title>ビタミンB12：シアノコバラミンとメチルコバラミン — 形の違い、高齢者の欠乏、胃酸を抑える薬とメトホルミン</title>
+      <link>https://wellnote.semihlee.com/ja/vitamin-b12-cyanocobalamin-vs-methylcobalamin-and-medications/</link>
+      <guid isPermaLink="true">https://wellnote.semihlee.com/ja/vitamin-b12-cyanocobalamin-vs-methylcobalamin-and-medications/</guid>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 +0900</pubDate>
+      <description>成人のビタミンB12必要量は1日2.4µg（妊娠中2.6µg、授乳中2.8µg）で、上限は設けられていません。NIH ODSは、シアノコバラミン、メチルコバラミンなどどの形が優れているという証拠も示されていないとしています。欠乏は高齢者の3〜43%にみられ、胃酸を抑える薬（PPI・H2ブロッカー）は食事からのB12吸収を妨げ、メトホルミンは濃度を下げます。この記事では、2段階の吸収、リスクグループ、MMA検査、服用のしかたを解説します。</description>
+      <category>ビタミンB12 欠乏</category>
+      <category>シアノコバラミン メチルコバラミン</category>
+      <category>ビタミンB12 必要量</category>
+      <category>メトホルミン B12</category>
+      <category>PPI ビタミンB12</category>
+      <category>高齢者 ビタミンB12</category>
+    </item>
+    <item>
+      <title>コエンザイムQ10：ユビキノンとユビキノール — 結晶分散・油性キャリア・食後の服用、スタチンとのエビデンス</title>
+      <link>https://wellnote.semihlee.com/ja/coq10-ubiquinone-vs-ubiquinol-absorption-and-statin-guide/</link>
+      <guid isPermaLink="true">https://wellnote.semihlee.com/ja/coq10-ubiquinone-vs-ubiquinol-absorption-and-statin-guide/</guid>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 +0900</pubDate>
+      <description>同じ100mgのコエンザイムQ10でも、製剤によって血中濃度は大きく変わります。クロスオーバー試験では、熱処理で結晶分散したユビキノンのAUCは28.0、ユビキノールは14.8、分散していないユビキノンは6.89 mg/L/48hでした（Lopez-Lluch 2019）。この記事では、脂溶性物質を食事とともに摂る理由、ユビキノンとユビキノールの試験結果が食い違う理由、スタチンによる筋肉痛へのQ10のエビデンス（NCCIH、JACC 2021）、ワルファリンとの相互作用を解説します。</description>
+      <category>コエンザイムQ10 吸収</category>
+      <category>ユビキノン ユビキノール</category>
+      <category>CoQ10 服用方法</category>
+      <category>CoQ10 スタチン</category>
+      <category>結晶分散</category>
+      <category>CoQ10 ワルファリン</category>
+    </item>
+    <item>
+      <title>炭酸カルシウムとクエン酸カルシウム — 元素カルシウム量（40% vs 21%）、胃酸依存性、500mg以下の分割服用</title>
+      <link>https://wellnote.semihlee.com/ja/calcium-carbonate-vs-citrate-absorption-and-split-dosing/</link>
+      <guid isPermaLink="true">https://wellnote.semihlee.com/ja/calcium-carbonate-vs-citrate-absorption-and-split-dosing/</guid>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 +0900</pubDate>
+      <description>成人のカルシウム必要量は1日1,000〜1,200mg、上限は2,000〜2,500mgです。炭酸カルシウムは元素カルシウムを40%、クエン酸カルシウムは21%含み、同じ重さなら炭酸のほうが約2倍多く届きます。胃酸が少ないと炭酸は溶けにくいので食後に服用し、吸収は1回500mg以下で最も高くなります（300mgで約36%、1,000mgで28%）。この記事では、形の選び方、分割服用の理由、薬との間隔をNIH ODS（2026-06-22更新）とメタ分析をもとに解説します。</description>
+      <category>炭酸カルシウム クエン酸カルシウム</category>
+      <category>カルシウム 吸収</category>
+      <category>カルシウム 分割服用</category>
+      <category>カルシウム 上限</category>
+      <category>カルシウム 胃酸</category>
+      <category>カルシウム 薬 間隔</category>
+    </item>
+    <item>
+      <title>AHA・BHA・PHAの違い — 水溶性・脂溶性・低刺激の角質ケアと肌タイプ別の選び方</title>
+      <link>https://wellnote.semihlee.com/ja/aha-vs-bha-vs-pha-exfoliation-guide-by-skin-type/</link>
+      <guid isPermaLink="true">https://wellnote.semihlee.com/ja/aha-vs-bha-vs-pha-exfoliation-guide-by-skin-type/</guid>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 +0900</pubDate>
+      <description>AHAは水溶性で表面のキメ・色素沈着・光老化に、BHA（サリチル酸）は脂溶性で毛穴とニキビに、PHAは分子が大きく低刺激で乾燥肌や敏感肌にうるおいと抗酸化をプラスします。FDAはAHAを4週間使うと紫外線による赤みへの感受性が18%上がり、中止後1週間で回復すると報告。CIRは消費者向けにAHA 10%以下・pH3.5以上、BHA 0.5〜2%を安全としています。この記事では、肌タイプ別の選び方、レチノイドとの併用、冬の使用頻度の調整をAAD（2026-02-06更新）とJDD 2025のレビューをもとに解説します。</description>
+      <category>AHA BHA PHA 違い</category>
+      <category>ケミカルピーリング</category>
+      <category>サリチル酸 濃度</category>
+      <category>グリコール酸 乳酸</category>
+      <category>グルコノラクトン</category>
+      <category>AHA 紫外線 感受性</category>
+    </item>
     <item>
       <title>亜鉛と銅の長期服用バランス — 空腹時の吐き気・上限量（UL）・吸収競合ガイド</title>
       <link>https://wellnote.semihlee.com/ja/zinc-and-copper-balance-upper-limit-and-timing/</link>
