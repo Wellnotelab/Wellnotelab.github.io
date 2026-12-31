@@ -24,3 +24,7 @@ summary callout in every language.
 - `calcium-chem.webp` — Post 16 (`calcium-carbonate-vs-citrate-absorption-and-split-dosing`)
 - `acids-exfoliation-chem.webp` — Post 17 (`aha-vs-bha-vs-pha-exfoliation-guide-by-skin-type`)
 - `b12-chem.webp` — Post 18 (`vitamin-b12-cyanocobalamin-vs-methylcobalamin-and-medications`)
+- `lutein-chem.webp` — Post 19 (`lutein-zeaxanthin-5-to-1-ratio-and-areds2-evidence`)
+- `melatonin-chem.webp` — Post 20 (`melatonin-vs-l-theanine-dose-timing-and-label-safety`)
+- `azelaic-txa-chem.webp` — Post 21 (`azelaic-acid-vs-tranexamic-acid-pigmentation-and-redness`)
+- `creatine-chem.webp` — Post 22 (`creatine-monohydrate-vs-hcl-loading-and-kidney-safety`)

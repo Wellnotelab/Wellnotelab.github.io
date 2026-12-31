@@ -976,6 +976,190 @@ def main_extra_languages():
         sub_font=LATIN_SANS_REGULAR,
         label_size=120,
     )
+    make_card(
+        "lutein-zeaxanthin-5-to-1-ratio-and-areds2-evidence-ko.png",
+        label="L+Z",
+        label_sub="루테인 · 지아잔틴 · AREDS2",
+        eyebrow="영양제 성분 비교",
+        title="루테인 10 mg + 지아잔틴 2 mg",
+        subtitle="왜 5:1 비율인가 · AREDS2 4,203명 · 베타카로틴 제외 이유 · 위험 26% 감소",
+        title_size=44,
+        label_size=120,
+    )
+    make_card(
+        "lutein-zeaxanthin-5-to-1-ratio-and-areds2-evidence-en.png",
+        label="L+Z",
+        label_sub="Lutein · Zeaxanthin · AREDS2",
+        eyebrow="Supplement Comparisons",
+        title="Lutein 10 mg + Zeaxanthin 2 mg",
+        subtitle="Why 5:1? · AREDS2 (4,203 people) · Why beta-carotene was removed · 26% lower risk",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=44,
+        sub_font=LATIN_SANS_REGULAR,
+        label_size=120,
+    )
+    make_card(
+        "lutein-zeaxanthin-5-to-1-ratio-and-areds2-evidence-tr.png",
+        label="L+Z",
+        label_sub="Lutein · Zeaksantin · AREDS2",
+        eyebrow="Besin takviyeleri",
+        title="Lutein 10 mg + Zeaksantin 2 mg",
+        subtitle="Neden 5:1? · AREDS2 (4.203 kişi) · Beta-karoten neden çıkarıldı · %26 daha düşük risk",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=40,
+        sub_font=LATIN_SANS_REGULAR,
+        label_size=120,
+    )
+    make_card(
+        "lutein-zeaxanthin-5-to-1-ratio-and-areds2-evidence-bg.png",
+        label="L+Z",
+        label_sub="Лутеин · Зеаксантин · AREDS2",
+        eyebrow="Сравнения на добавки",
+        title="Лутеин 10 mg + Зеаксантин 2 mg",
+        subtitle="Защо 5:1? · AREDS2 (4 203 души) · Защо без бета-каротин · 26% по-нисък риск",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=38,
+        sub_font=LATIN_SANS_REGULAR,
+        label_size=120,
+    )
+    make_card(
+        "melatonin-vs-l-theanine-dose-timing-and-label-safety-ko.png",
+        label="Mel",
+        label_sub="멜라토닌 · L-테아닌 · 라벨",
+        eyebrow="복용 시간과 안전",
+        title="멜라토닌 vs L-테아닌",
+        subtitle="수면 위상 vs 이완 · 라벨 불일치 71% · 어린이 응급실 11,000건 · 복용 후 8시간 운전 주의",
+        title_size=48,
+        label_size=120,
+    )
+    make_card(
+        "melatonin-vs-l-theanine-dose-timing-and-label-safety-en.png",
+        label="Mel",
+        label_sub="Melatonin · L-Theanine · Labels",
+        eyebrow="Safety & Timing",
+        title="Melatonin vs L-Theanine",
+        subtitle="Sleep phase vs relaxation · 71% off-label content · 11,000 child ED visits · No driving for 8 h",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=48,
+        sub_font=LATIN_SANS_REGULAR,
+        label_size=120,
+    )
+    make_card(
+        "melatonin-vs-l-theanine-dose-timing-and-label-safety-tr.png",
+        label="Mel",
+        label_sub="Melatonin · L-Teanin · Etiket",
+        eyebrow="Güvenlik ve zamanlama",
+        title="Melatonin mi L-Teanin mi?",
+        subtitle="Uyku fazı · etiket uyuşmazlığı %71 · çocuklarda 11.000 acil başvurusu · 8 saat araç kullanmayın",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=38,
+        sub_font=LATIN_SANS_REGULAR,
+        label_size=120,
+    )
+    make_card(
+        "melatonin-vs-l-theanine-dose-timing-and-label-safety-bg.png",
+        label="Mel",
+        label_sub="Мелатонин · L-теанин · Етикет",
+        eyebrow="Безопасност и време",
+        title="Мелатонин срещу L-теанин",
+        subtitle="Фаза на съня · 71% несъответствие · 11 000 детски спешни случая · 8 часа без шофиране",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=36,
+        sub_font=LATIN_SANS_REGULAR,
+        label_size=120,
+    )
+    make_card(
+        "azelaic-acid-vs-tranexamic-acid-pigmentation-and-redness-ko.png",
+        label="AzA",
+        label_sub="아젤라익애씨드 · 트라넥삼산",
+        eyebrow="피부와 모발",
+        title="아젤라익애씨드 vs 트라넥삼산",
+        subtitle="권고등급 A·LOE 1 · 임산부 안전 · 경구는 오프라벨 · 재발 가능성",
+        title_size=44,
+        label_size=120,
+    )
+    make_card(
+        "azelaic-acid-vs-tranexamic-acid-pigmentation-and-redness-en.png",
+        label="AzA",
+        label_sub="Azelaic Acid · Tranexamic Acid",
+        eyebrow="Skin & Hair",
+        title="Azelaic Acid vs Tranexamic Acid",
+        subtitle="Grade A · LOE 1 · Safe in pregnancy · Oral TXA is off-label · Relapse risk",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=40,
+        sub_font=LATIN_SANS_REGULAR,
+        label_size=120,
+    )
+    make_card(
+        "azelaic-acid-vs-tranexamic-acid-pigmentation-and-redness-tr.png",
+        label="AzA",
+        label_sub="Azelaik asit · Traneksamik asit",
+        eyebrow="Cilt ve saç",
+        title="Azelaik asit mi traneksamik asit mi?",
+        subtitle="A düzeyi kanıt · gebelikte güvenli · oral TXA endikasyon dışı · nüks",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=36,
+        sub_font=LATIN_SANS_REGULAR,
+        label_size=120,
+    )
+    make_card(
+        "azelaic-acid-vs-tranexamic-acid-pigmentation-and-redness-bg.png",
+        label="AzA",
+        label_sub="Азелаинова · Транексамова",
+        eyebrow="Кожа и коса",
+        title="Азелаинова срещу транексамова киселина",
+        subtitle="Степен A · LOE 1 · Безопасна при бременност · Оралният TXA е извън показания · Рецидив",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=28,
+        sub_font=LATIN_SANS_REGULAR,
+        label_size=120,
+    )
+    make_card(
+        "creatine-monohydrate-vs-hcl-loading-and-kidney-safety-ko.png",
+        label="Cr",
+        label_sub="크레아틴 모노하이드레이트 · HCl",
+        eyebrow="영양제 성분 비교",
+        title="크레아틴 모노하이드레이트 vs HCL",
+        subtitle="크레아틴 88% vs 78% · 로딩 20 g 5~7일 · 수분 저류 1~2 kg · 2025 신장 메타분석",
+        title_size=42,
+        label_size=120,
+    )
+    make_card(
+        "creatine-monohydrate-vs-hcl-loading-and-kidney-safety-en.png",
+        label="Cr",
+        label_sub="Creatine Monohydrate · HCl",
+        eyebrow="Supplement Comparisons",
+        title="Creatine Monohydrate vs HCl",
+        subtitle="88% vs 78% creatine · Load 20 g for 5–7 days · 1–2 kg water weight · 2025 kidney meta-analysis",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=42,
+        sub_font=LATIN_SANS_REGULAR,
+        label_size=120,
+    )
+    make_card(
+        "creatine-monohydrate-vs-hcl-loading-and-kidney-safety-tr.png",
+        label="Cr",
+        label_sub="Kreatin monohidrat · HCl",
+        eyebrow="Besin takviyeleri",
+        title="Kreatin monohidrat mı HCl mi?",
+        subtitle="%88 vs %78 kreatin · 5–7 gün 20 g yükleme · 1–2 kg su ağırlığı · 2025 böbrek meta-analizi",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=38,
+        sub_font=LATIN_SANS_REGULAR,
+        label_size=120,
+    )
+    make_card(
+        "creatine-monohydrate-vs-hcl-loading-and-kidney-safety-bg.png",
+        label="Cr",
+        label_sub="Креатин монохидрат · HCl",
+        eyebrow="Сравнения на добавки",
+        title="Креатин монохидрат срещу HCl",
+        subtitle="88% срещу 78% креатин · Натоварване 20 g за 5–7 дни · 1–2 kg вода · 2025 бъбречен метаанализ",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=36,
+        sub_font=LATIN_SANS_REGULAR,
+        label_size=120,
+    )
     # Arabic and Thai have no installed display font for Pillow: reuse the English card.
     shutil.copyfile(OUT_DIR / "default-en.png", OUT_DIR / "default-ar.png")
     shutil.copyfile(OUT_DIR / "default-en.png", OUT_DIR / "default-th.png")
@@ -1096,6 +1280,10 @@ def main_extra_languages():
         "calcium-carbonate-vs-citrate-absorption-and-split-dosing",
         "aha-vs-bha-vs-pha-exfoliation-guide-by-skin-type",
         "vitamin-b12-cyanocobalamin-vs-methylcobalamin-and-medications",
+        "lutein-zeaxanthin-5-to-1-ratio-and-areds2-evidence",
+        "melatonin-vs-l-theanine-dose-timing-and-label-safety",
+        "azelaic-acid-vs-tranexamic-acid-pigmentation-and-redness",
+        "creatine-monohydrate-vs-hcl-loading-and-kidney-safety",
     ):
         for _code in ("ar", "th"):
             shutil.copyfile(OUT_DIR / f"{_slug}-en.png", OUT_DIR / f"{_slug}-{_code}.png")
