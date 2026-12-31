@@ -450,6 +450,94 @@ def main():
         sub_font=LATIN_SANS_REGULAR,
         label_size=138,
     )
+    make_card(
+        "coq10-ubiquinone-vs-ubiquinol-absorption-and-statin-guide-ko.png",
+        label="Q10",
+        label_sub="유비퀴논 · 유비퀴놀 · Q10",
+        eyebrow="영양제 성분 비교",
+        title="코엔자임Q10: 유비퀴논 vs 유비퀴놀",
+        subtitle="결정 분산이 흡수율을 가른다 · 식사 중 복용 · 스타틴 근육통 근거",
+        title_size=42,
+        label_size=120,
+    )
+    make_card(
+        "coq10-ubiquinone-vs-ubiquinol-absorption-and-statin-guide-en.png",
+        label="Q10",
+        label_sub="Ubiquinone · Ubiquinol · Q10",
+        eyebrow="Supplement Comparisons",
+        title="CoQ10: Ubiquinone vs Ubiquinol",
+        subtitle="Crystal dispersion decides absorption · take with a meal · statin muscle evidence",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=44,
+        sub_font=LATIN_SANS_REGULAR,
+        label_size=120,
+    )
+    make_card(
+        "calcium-carbonate-vs-citrate-absorption-and-split-dosing-ko.png",
+        label="Ca",
+        label_sub="탄산칼슘 · 구연산칼슘 · 분할",
+        eyebrow="복용 시간과 안전",
+        title="칼슘: 탄산 vs 구연산",
+        subtitle="원소 칼슘 40% vs 21% · 위산 의존성 · 1회 500 mg 이하 분할",
+        title_size=52,
+        label_size=138,
+    )
+    make_card(
+        "calcium-carbonate-vs-citrate-absorption-and-split-dosing-en.png",
+        label="Ca",
+        label_sub="Calcium Carbonate · Citrate",
+        eyebrow="Safety & Timing",
+        title="Calcium: Carbonate vs Citrate",
+        subtitle="Elemental calcium 40% vs 21% · stomach acid · 500 mg or less per dose",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=46,
+        sub_font=LATIN_SANS_REGULAR,
+        label_size=138,
+    )
+    make_card(
+        "aha-vs-bha-vs-pha-exfoliation-guide-by-skin-type-ko.png",
+        label="AHA",
+        label_sub="AHA · BHA · PHA 각질 케어",
+        eyebrow="피부와 모발",
+        title="AHA vs BHA vs PHA",
+        subtitle="수용성·지용성·저자극 차이 · 피부 타입별 선택 · 자외선 민감도 +18%",
+        title_size=52,
+        label_size=120,
+    )
+    make_card(
+        "aha-vs-bha-vs-pha-exfoliation-guide-by-skin-type-en.png",
+        label="AHA",
+        label_sub="AHA · BHA · PHA Exfoliation",
+        eyebrow="Skin & Hair",
+        title="AHA vs BHA vs PHA",
+        subtitle="Water- vs oil-soluble vs gentle · choose by skin type · UV sensitivity +18%",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=52,
+        sub_font=LATIN_SANS_REGULAR,
+        label_size=120,
+    )
+    make_card(
+        "vitamin-b12-cyanocobalamin-vs-methylcobalamin-and-medications-ko.png",
+        label="B12",
+        label_sub="시아노 vs 메틸코발라민",
+        eyebrow="복용 시간과 안전",
+        title="비타민B12: 시아노 vs 메틸코발라민",
+        subtitle="성인 2.4 mcg · 고령자 결핍 3~43% · PPI·메트포르민 주의",
+        title_size=40,
+        label_size=120,
+    )
+    make_card(
+        "vitamin-b12-cyanocobalamin-vs-methylcobalamin-and-medications-en.png",
+        label="B12",
+        label_sub="Cyanocobalamin vs Methylcobalamin",
+        eyebrow="Safety & Timing",
+        title="Vitamin B12: Cyano- vs Methylcobalamin",
+        subtitle="Adults 2.4 mcg · 3–43% of older adults deficient · PPI & metformin cautions",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=40,
+        sub_font=LATIN_SANS_REGULAR,
+        label_size=120,
+    )
 
 
 def main_extra_languages():
@@ -792,6 +880,102 @@ def main_extra_languages():
         sub_font=LATIN_SANS_REGULAR,
         label_size=138,
     )
+    make_card(
+        "coq10-ubiquinone-vs-ubiquinol-absorption-and-statin-guide-tr.png",
+        label="Q10",
+        label_sub="Ubikinon · Ubikinol · Q10",
+        eyebrow="Takviye Karşılaştırmaları",
+        title="Koenzim Q10: Ubikinon mu Ubikinol mü?",
+        subtitle="Kristal dispersiyon emilimi belirler · yemekle birlikte · statin kas ağrısı kanıtları",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=38,
+        sub_font=LATIN_SANS_REGULAR,
+        label_size=120,
+    )
+    make_card(
+        "coq10-ubiquinone-vs-ubiquinol-absorption-and-statin-guide-bg.png",
+        label="Q10",
+        label_sub="Убихинон · убихинол · Q10",
+        eyebrow="Сравнения на добавки",
+        title="Коензим Q10: убихинон срещу убихинол",
+        subtitle="Кристалната дисперсия определя усвояването · с храна · мускулни болки при статини",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=36,
+        sub_font=LATIN_SANS_REGULAR,
+        label_size=120,
+    )
+    make_card(
+        "calcium-carbonate-vs-citrate-absorption-and-split-dosing-tr.png",
+        label="Ca",
+        label_sub="Karbonat · sitrat · bölünmüş",
+        eyebrow="Güvenlik ve zamanlama",
+        title="Kalsiyum: karbonat mı sitrat mı?",
+        subtitle="Elementel kalsiyum %40 vs %21 · mide asidi · tek seferde 500 mg'a kadar",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=38,
+        sub_font=LATIN_SANS_REGULAR,
+        label_size=138,
+    )
+    make_card(
+        "calcium-carbonate-vs-citrate-absorption-and-split-dosing-bg.png",
+        label="Ca",
+        label_sub="Карбонат · цитрат · дози",
+        eyebrow="Безопасност и време",
+        title="Калций: карбонат срещу цитрат",
+        subtitle="Елементарен калций 40% vs 21% · стомашна киселина · до 500 mg на приема",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=36,
+        sub_font=LATIN_SANS_REGULAR,
+        label_size=138,
+    )
+    make_card(
+        "aha-vs-bha-vs-pha-exfoliation-guide-by-skin-type-tr.png",
+        label="AHA",
+        label_sub="AHA · BHA · PHA peeling",
+        eyebrow="Cilt ve saç",
+        title="AHA vs BHA vs PHA",
+        subtitle="Suda/yağda çözünür ve nazik · cilt tipine göre seçim · UV duyarlılığı +18%",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=46,
+        sub_font=LATIN_SANS_REGULAR,
+        label_size=120,
+    )
+    make_card(
+        "aha-vs-bha-vs-pha-exfoliation-guide-by-skin-type-bg.png",
+        label="AHA",
+        label_sub="AHA · BHA · PHA ексфолиация",
+        eyebrow="Грижа за кожа и коса",
+        title="AHA vs BHA vs PHA",
+        subtitle="Водо- и мазноразтворими и меки · според типа кожа · UV чувствителност +18%",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=46,
+        sub_font=LATIN_SANS_REGULAR,
+        label_size=120,
+    )
+    make_card(
+        "vitamin-b12-cyanocobalamin-vs-methylcobalamin-and-medications-tr.png",
+        label="B12",
+        label_sub="Siyano · metil · ilaçlar",
+        eyebrow="Güvenlik ve zamanlama",
+        title="B12: siyano- mu metilkobalamin mi?",
+        subtitle="Yetişkin 2,4 mcg · yaşlılarda %3–43 eksiklik · PPI ve metformin uyarısı",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=38,
+        sub_font=LATIN_SANS_REGULAR,
+        label_size=120,
+    )
+    make_card(
+        "vitamin-b12-cyanocobalamin-vs-methylcobalamin-and-medications-bg.png",
+        label="B12",
+        label_sub="Циано- vs метилкобаламин",
+        eyebrow="Безопасност и време",
+        title="Витамин B12: циано- срещу метилкобаламин",
+        subtitle="Възрастни 2,4 mcg · 3–43% от възрастните с дефицит · PPI и метформин",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=34,
+        sub_font=LATIN_SANS_REGULAR,
+        label_size=120,
+    )
     # Arabic and Thai have no installed display font for Pillow: reuse the English card.
     shutil.copyfile(OUT_DIR / "default-en.png", OUT_DIR / "default-ar.png")
     shutil.copyfile(OUT_DIR / "default-en.png", OUT_DIR / "default-th.png")
@@ -907,6 +1091,14 @@ def main_extra_languages():
         OUT_DIR / "ceramides-vs-hyaluronic-acid-vs-panthenol-winter-barrier-en.png",
         OUT_DIR / "ceramides-vs-hyaluronic-acid-vs-panthenol-winter-barrier-th.png",
     )
+    for _slug in (
+        "coq10-ubiquinone-vs-ubiquinol-absorption-and-statin-guide",
+        "calcium-carbonate-vs-citrate-absorption-and-split-dosing",
+        "aha-vs-bha-vs-pha-exfoliation-guide-by-skin-type",
+        "vitamin-b12-cyanocobalamin-vs-methylcobalamin-and-medications",
+    ):
+        for _code in ("ar", "th"):
+            shutil.copyfile(OUT_DIR / f"{_slug}-en.png", OUT_DIR / f"{_slug}-{_code}.png")
     print("copied en cards for ar/th")
 
 

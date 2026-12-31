@@ -20,3 +20,7 @@ summary callout in every language.
 - `collagen-chem.webp` — Post 12 (`low-molecular-weight-collagen-peptides-dalton-guide`)
 - `zinc-copper-chem.webp` — Post 13 (`zinc-and-copper-balance-upper-limit-and-timing`)
 - `skin-barrier-chem.webp` — Post 14 (`ceramides-vs-hyaluronic-acid-vs-panthenol-winter-barrier`)
+- `coq10-chem.webp` — Post 15 (`coq10-ubiquinone-vs-ubiquinol-absorption-and-statin-guide`)
+- `calcium-chem.webp` — Post 16 (`calcium-carbonate-vs-citrate-absorption-and-split-dosing`)
+- `acids-exfoliation-chem.webp` — Post 17 (`aha-vs-bha-vs-pha-exfoliation-guide-by-skin-type`)
+- `b12-chem.webp` — Post 18 (`vitamin-b12-cyanocobalamin-vs-methylcobalamin-and-medications`)
