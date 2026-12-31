@@ -18,3 +18,5 @@ summary callout in every language.
 - `haircare-chem.webp` — Post 10 (`hair-loss-shampoo-ingredients-biotin-caffeine-minoxidil`)
 - `iron-chem.webp` — Post 11 (`iron-supplement-absorption-heme-vs-non-heme-coffee-timing`)
 - `collagen-chem.webp` — Post 12 (`low-molecular-weight-collagen-peptides-dalton-guide`)
+- `zinc-copper-chem.webp` — Post 13 (`zinc-and-copper-balance-upper-limit-and-timing`)
+- `skin-barrier-chem.webp` — Post 14 (`ceramides-vs-hyaluronic-acid-vs-panthenol-winter-barrier`)

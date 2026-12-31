@@ -406,6 +406,50 @@ def main():
         sub_font=LATIN_SANS_REGULAR,
         label_size=138,
     )
+    make_card(
+        "zinc-and-copper-balance-upper-limit-and-timing-ko.png",
+        label="Zn",
+        label_sub="아연 · 구리 · 흡수 타이밍",
+        eyebrow="복용 시간과 안전",
+        title="아연 장기 복용: 상한과 구리 균형",
+        subtitle="성인 상한 40 mg · 구리 10 mg · 공복 메스꺼움 · 철 25 mg·항생제 간격",
+        title_size=46,
+        label_size=138,
+    )
+    make_card(
+        "zinc-and-copper-balance-upper-limit-and-timing-en.png",
+        label="Zn",
+        label_sub="Zinc · Copper · Absorption Timing",
+        eyebrow="Safety & Timing",
+        title="Zinc and Copper Balance: Upper Limit and Timing",
+        subtitle="Adult UL 40 mg · copper 10 mg · empty-stomach nausea · iron 25 mg & antibiotic gaps",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=42,
+        sub_font=LATIN_SANS_REGULAR,
+        label_size=138,
+    )
+    make_card(
+        "ceramides-vs-hyaluronic-acid-vs-panthenol-winter-barrier-ko.png",
+        label="B5",
+        label_sub="세라마이드 · 히알루론산 · 판테놀",
+        eyebrow="피부와 모발",
+        title="세라마이드 vs 히알루론산 vs 판테놀",
+        subtitle="겉을 막는 연고·크림 · 젖은 피부에 즉시 · 무향 선택 · 겨울 각질엔 레티놀 줄이기",
+        title_size=44,
+        label_size=138,
+    )
+    make_card(
+        "ceramides-vs-hyaluronic-acid-vs-panthenol-winter-barrier-en.png",
+        label="B5",
+        label_sub="Ceramides · Hyaluronic Acid · Panthenol",
+        eyebrow="Skin & Hair",
+        title="Ceramides vs Hyaluronic Acid vs Panthenol",
+        subtitle="Cream or ointment over lotion · apply to damp skin · fragrance-free · cut actives in winter",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=40,
+        sub_font=LATIN_SANS_REGULAR,
+        label_size=138,
+    )
 
 
 def main_extra_languages():
@@ -700,6 +744,54 @@ def main_extra_languages():
         sub_font=LATIN_SANS_REGULAR,
         label_size=138,
     )
+    make_card(
+        "zinc-and-copper-balance-upper-limit-and-timing-tr.png",
+        label="Zn",
+        label_sub="Çinko · Bakır · Emilim zamanlaması",
+        eyebrow="Güvenlik ve zamanlama",
+        title="Çinko ve bakır dengesi: üst sınır ve zamanlama",
+        subtitle="Yetişkin üst sınırı 40 mg · bakır 10 mg · aç karnına bulantı · demir 25 mg ve antibiyotik aralığı",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=38,
+        sub_font=LATIN_SANS_REGULAR,
+        label_size=138,
+    )
+    make_card(
+        "zinc-and-copper-balance-upper-limit-and-timing-bg.png",
+        label="Zn",
+        label_sub="Цинк · мед · време на усвояване",
+        eyebrow="Безопасност и време",
+        title="Цинк и мед: горна граница и време",
+        subtitle="Горна граница при възрастни 40 mg · мед 10 mg · гадене на празен стомах · желязо 25 mg и антибиотици",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=36,
+        sub_font=LATIN_SANS_REGULAR,
+        label_size=138,
+    )
+    make_card(
+        "ceramides-vs-hyaluronic-acid-vs-panthenol-winter-barrier-tr.png",
+        label="B5",
+        label_sub="Seramit · Hyalüronik asit · Pantenol",
+        eyebrow="Cilt ve saç",
+        title="Seramit, hyalüronik asit ve pantenol",
+        subtitle="Losyon yerine krem veya merhem · nemli cilde hemen · parfümsüz · kışın aktifleri azaltın",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=38,
+        sub_font=LATIN_SANS_REGULAR,
+        label_size=138,
+    )
+    make_card(
+        "ceramides-vs-hyaluronic-acid-vs-panthenol-winter-barrier-bg.png",
+        label="B5",
+        label_sub="Церамид · хиалуронова киселина · пантенол",
+        eyebrow="Грижа за кожа и коса",
+        title="Церамид, хиалуронова киселина и пантенол",
+        subtitle="Крем или мехлем вместо лосион · веднага върху влажна кожа · без аромат · по-малко активни съставки през зимата",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=34,
+        sub_font=LATIN_SANS_REGULAR,
+        label_size=138,
+    )
     # Arabic and Thai have no installed display font for Pillow: reuse the English card.
     shutil.copyfile(OUT_DIR / "default-en.png", OUT_DIR / "default-ar.png")
     shutil.copyfile(OUT_DIR / "default-en.png", OUT_DIR / "default-th.png")
@@ -798,6 +890,22 @@ def main_extra_languages():
     shutil.copyfile(
         OUT_DIR / "low-molecular-weight-collagen-peptides-dalton-guide-en.png",
         OUT_DIR / "low-molecular-weight-collagen-peptides-dalton-guide-th.png",
+    )
+    shutil.copyfile(
+        OUT_DIR / "zinc-and-copper-balance-upper-limit-and-timing-en.png",
+        OUT_DIR / "zinc-and-copper-balance-upper-limit-and-timing-ar.png",
+    )
+    shutil.copyfile(
+        OUT_DIR / "zinc-and-copper-balance-upper-limit-and-timing-en.png",
+        OUT_DIR / "zinc-and-copper-balance-upper-limit-and-timing-th.png",
+    )
+    shutil.copyfile(
+        OUT_DIR / "ceramides-vs-hyaluronic-acid-vs-panthenol-winter-barrier-en.png",
+        OUT_DIR / "ceramides-vs-hyaluronic-acid-vs-panthenol-winter-barrier-ar.png",
+    )
+    shutil.copyfile(
+        OUT_DIR / "ceramides-vs-hyaluronic-acid-vs-panthenol-winter-barrier-en.png",
+        OUT_DIR / "ceramides-vs-hyaluronic-acid-vs-panthenol-winter-barrier-th.png",
     )
     print("copied en cards for ar/th")
 

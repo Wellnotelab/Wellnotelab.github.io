@@ -72,6 +72,8 @@ for _lang in LANGS:
         f"{_lang}/hair-loss-shampoo-ingredients-biotin-caffeine-minoxidil/index.html",
         f"{_lang}/iron-supplement-absorption-heme-vs-non-heme-coffee-timing/index.html",
         f"{_lang}/low-molecular-weight-collagen-peptides-dalton-guide/index.html",
+        f"{_lang}/zinc-and-copper-balance-upper-limit-and-timing/index.html",
+        f"{_lang}/ceramides-vs-hyaluronic-acid-vs-panthenol-winter-barrier/index.html",
         f"{_lang}/about/index.html",
         f"{_lang}/category/supplement-comparisons/index.html",
         f"{_lang}/category/safety-timing/index.html",
