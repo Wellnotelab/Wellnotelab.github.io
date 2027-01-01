@@ -1436,6 +1436,144 @@ def main_extra_languages():
         sub_font=LATIN_SANS_REGULAR,
         label_size=120,
     )
+    make_card(
+        "berberine-blood-sugar-evidence-metformin-and-safety-ko.png",
+        label="BB",
+        label_sub="베르베린 · 혈당 · 메트포르민",
+        eyebrow="복용 시간과 안전",
+        title="베르베린 — 혈당 근거, 메트포르민, 안전성",
+        subtitle="2021 리뷰 46개 연구(4,158명) · 공복혈당 개선 가능성 · 임상 용량 200–1,000 mg 2–3회 · 최대 1.5 g/일 6개월 · 임신·수유·신생아 금지 · 메트포르민 2시간 전 주의",
+        title_size=32,
+        label_size=120,
+    )
+    make_card(
+        "berberine-blood-sugar-evidence-metformin-and-safety-en.png",
+        label="BB",
+        label_sub="Berberine · Blood Sugar",
+        eyebrow="Safety & Timing",
+        title="Berberine: Blood Sugar, Metformin, Safety",
+        subtitle="2021 review, 46 studies (4,158 people) · Possible lower fasting glucose · Clinical 200–1,000 mg 2–3×/day · Up to 1.5 g/day, 6 months · No in pregnancy, breastfeeding, newborns · Metformin timing caution",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=34,
+        sub_font=LATIN_SANS_REGULAR,
+        label_size=120,
+    )
+    make_card(
+        "berberine-blood-sugar-evidence-metformin-and-safety-tr.png",
+        label="BB",
+        label_sub="Berberin · Kan şekeri",
+        eyebrow="Güvenlik ve zamanlama",
+        title="Berberin: kan şekeri, metformin, güvenlik",
+        subtitle="2021 derlemesi, 46 çalışma (4.158 kişi) · Açlık kan şekerinde düşüş olasılığı · 200–1.000 mg günde 2–3 kez · 6 aya kadar 1,5 g/gün · Gebelik, emzirme, yenidoğanda yasak · Metformin zamanlamasına dikkat",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=30,
+        sub_font=LATIN_SANS_REGULAR,
+        label_size=120,
+    )
+    make_card(
+        "berberine-blood-sugar-evidence-metformin-and-safety-bg.png",
+        label="BB",
+        label_sub="Берберин · Кръвна захар",
+        eyebrow="Безопасност и време",
+        title="Берберин: кръвна захар, метформин, безопасност",
+        subtitle="Преглед 2021, 46 проучвания (4158 души) · Възможно понижение на кръвната захар · 200–1000 mg 2–3 пъти/ден · До 1,5 g/ден, 6 месеца · Забранен при бременност, кърмене, новородени · Внимание с метформин",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=25,
+        sub_font=LATIN_SANS_REGULAR,
+        label_size=120,
+    )
+    make_card(
+        "selenium-brazil-nuts-thyroid-and-upper-limit-guide-ko.png",
+        label="Se",
+        label_sub="셀레늄 · 브라질너트 · 상한량",
+        eyebrow="영양제 성분 비교",
+        title="셀레늄 — 브라질너트, 갑상선, 상한량",
+        subtitle="성인 RDA 55 mcg · 브라질너트 1온스(6–8알) 544 mcg · 1알 68–91 mcg · 미국 UL 400, EFSA 255 mcg · 자가면역 갑상선염 RCT 효과 없음 · 과다 시 탈모·손톱 부서짐",
+        title_size=32,
+        label_size=120,
+    )
+    make_card(
+        "selenium-brazil-nuts-thyroid-and-upper-limit-guide-en.png",
+        label="Se",
+        label_sub="Selenium · Brazil Nuts · UL",
+        eyebrow="Supplement Comparisons",
+        title="Selenium: Brazil Nuts, Thyroid, Upper Limit",
+        subtitle="Adult RDA 55 mcg · Brazil nuts 1 oz (6–8) 544 mcg · 68–91 mcg per nut · US UL 400 vs EFSA 255 mcg · No thyroid benefit in autoimmune thyroiditis RCTs · Excess: hair loss, brittle nails",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=32,
+        sub_font=LATIN_SANS_REGULAR,
+        label_size=120,
+    )
+    make_card(
+        "selenium-brazil-nuts-thyroid-and-upper-limit-guide-tr.png",
+        label="Se",
+        label_sub="Selenyum · Brezilya cevizi",
+        eyebrow="Besin takviyeleri",
+        title="Selenyum: Brezilya cevizi, tiroid, üst sınır",
+        subtitle="Yetişkin RDA 55 mcg · Brezilya cevizi 1 ons (6–8) 544 mcg · Ceviz başına 68–91 mcg · ABD UL 400, EFSA 255 mcg · Otoimmün tiroidit RKÇ'lerinde fayda yok · Fazlası: saç dökülmesi, tırnak kırılması",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=30,
+        sub_font=LATIN_SANS_REGULAR,
+        label_size=120,
+    )
+    make_card(
+        "selenium-brazil-nuts-thyroid-and-upper-limit-guide-bg.png",
+        label="Se",
+        label_sub="Селен · Бразилски орех",
+        eyebrow="Сравнения на добавки",
+        title="Селен: бразилски орех, щитовидна жлеза, горна граница",
+        subtitle="RDA 55 mcg · Бразилски орех 1 унция (6–8) 544 mcg · 68–91 mcg на ядка · САЩ UL 400, EFSA 255 mcg · Без полза при автоимунен тиреоидит · Излишък: косопад, чупливи нокти",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=26,
+        sub_font=LATIN_SANS_REGULAR,
+        label_size=120,
+    )
+    make_card(
+        "eczema-moisturizers-urea-vs-oatmeal-vs-ceramide-guide-ko.png",
+        label="EC",
+        label_sub="요소 · 오트밀 · 세라마이드",
+        eyebrow="피부와 모발",
+        title="아토피 보습 — 요소 vs 오트밀 vs 세라마이드",
+        subtitle="요소 5% 크림 1차(재발 지연) · 글리세린 15·20% 대안 · 세라마이드 연구 5개 중 3개 TEWL 차이 없음 · 콜로이달 오트밀 진정·가려움 · 바셀린 밀폐 · 목욕 직후 촉촉할 때",
+        title_size=30,
+        label_size=120,
+    )
+    make_card(
+        "eczema-moisturizers-urea-vs-oatmeal-vs-ceramide-guide-en.png",
+        label="EC",
+        label_sub="Urea · Oatmeal · Ceramide",
+        eyebrow="Skin & Hair",
+        title="Eczema Moisturizers: Urea vs Oatmeal vs Ceramide",
+        subtitle="5% urea cream primary (delays relapses) · 15–20% glycerol alternatives · 3 of 5 small ceramide studies: no TEWL difference · Colloidal oatmeal soothes · Petrolatum occlusive · Apply right after bathing",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=30,
+        sub_font=LATIN_SANS_REGULAR,
+        label_size=120,
+    )
+    make_card(
+        "eczema-moisturizers-urea-vs-oatmeal-vs-ceramide-guide-tr.png",
+        label="EC",
+        label_sub="Üre · Yulaf · Seramid",
+        eyebrow="Cilt ve saç",
+        title="Egzama nemlendiricileri: üre vs yulaf vs seramid",
+        subtitle="%5 üre kremi birincil (relapsları geciktirir) · %15–20 gliserin alternatif · 5 küçük seramid çalışmasının 3'ünde TEWL farkı yok · Kolloidal yulaf yatıştırır · Petrolatum okluzif · Banyodan hemen sonra",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=28,
+        sub_font=LATIN_SANS_REGULAR,
+        label_size=120,
+    )
+    make_card(
+        "eczema-moisturizers-urea-vs-oatmeal-vs-ceramide-guide-bg.png",
+        label="EC",
+        label_sub="Урея · Овес · Керамид",
+        eyebrow="Кожа и коса",
+        title="Овлажнители при екзема: урея, овес или керамид",
+        subtitle="5% урея крем основен (забавя рецидиви) · 15–20% глицерол алтернативи · 3 от 5 малки керамидни проучвания без разлика в TEWL · Колоиден овес успокоява · Петролатум окулзивен · Веднага след баня",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=24,
+        sub_font=LATIN_SANS_REGULAR,
+        label_size=120,
+    )
     # Arabic and Thai have no installed display font for Pillow: reuse the English card.
     shutil.copyfile(OUT_DIR / "default-en.png", OUT_DIR / "default-ar.png")
     shutil.copyfile(OUT_DIR / "default-en.png", OUT_DIR / "default-th.png")
@@ -1566,6 +1704,9 @@ def main_extra_languages():
         "ashwagandha-cortisol-evidence-liver-thyroid-and-safety",
         "copper-peptide-ghk-cu-vs-matrixyl-vs-argireline-guide",
         "glutathione-oral-sublingual-liposomal-vs-nac-evidence",
+        "berberine-blood-sugar-evidence-metformin-and-safety",
+        "selenium-brazil-nuts-thyroid-and-upper-limit-guide",
+        "eczema-moisturizers-urea-vs-oatmeal-vs-ceramide-guide",
     ):
         for _code in ("ar", "th"):
             shutil.copyfile(OUT_DIR / f"{_slug}-en.png", OUT_DIR / f"{_slug}-{_code}.png")

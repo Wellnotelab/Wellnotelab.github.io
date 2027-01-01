@@ -34,3 +34,6 @@ summary callout in every language.
 - `ashwagandha-chem.webp` — Post 26 (`ashwagandha-cortisol-evidence-liver-thyroid-and-safety`)
 - `peptides-chem.webp` — Post 27 (`copper-peptide-ghk-cu-vs-matrixyl-vs-argireline-guide`)
 - `glutathione-nac-chem.webp` — Post 28 (`glutathione-oral-sublingual-liposomal-vs-nac-evidence`)
+- `berberine-chem.webp` — Post 29 (`berberine-blood-sugar-evidence-metformin-and-safety`)
+- `selenium-chem.webp` — Post 30 (`selenium-brazil-nuts-thyroid-and-upper-limit-guide`)
+- `eczema-barrier-chem.webp` — Post 31 (`eczema-moisturizers-urea-vs-oatmeal-vs-ceramide-guide`)
