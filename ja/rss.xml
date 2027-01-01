@@ -8,6 +8,19 @@
     <atom:link href="https://wellnote.semihlee.com/ja/rss.xml" rel="self" type="application/rss+xml"/>
     <lastBuildDate>Fri, 01 Jan 2027 09:00:00 +0900</lastBuildDate>
     <item>
+      <title>ビタミンC — アスコルビン酸 vs エスターC vs リポソーム：吸収率・推奨量・上限</title>
+      <link>https://wellnote.semihlee.com/ja/vitamin-c-ascorbic-acid-vs-ester-c-vs-liposomal-guide/</link>
+      <guid isPermaLink="true">https://wellnote.semihlee.com/ja/vitamin-c-ascorbic-acid-vs-ester-c-vs-liposomal-guide/</guid>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 +0900</pubDate>
+      <description>NIH ODSによると、ビタミンCは1日30〜180 mgで約70〜90%が吸収されますが、1 gを超えると吸収率は50%未満に落ち、余った分は尿へ排泄されます。成人の推奨量は男性90 mg、女性75 mg（喫煙者は35 mg追加）、妊娠中85 mg、授乳中120 mgで、成人の上限は2,000 mgです。エスターCは血漿中濃度では通常のアスコルビン酸と差がなく、リポソームは小規模な単回投与試験で吸収量が20〜30%高かったものの臨床的な利益は未証明です。形態別の根拠、胃腸症状、腎結石・鉄過剰の注意までまとめます。</description>
+      <category>ビタミンC 種類</category>
+      <category>エスターC アスコルビン酸 違い</category>
+      <category>リポソーム ビタミンC</category>
+      <category>ビタミンC 吸収率</category>
+      <category>ビタミンC 推奨量 上限</category>
+      <category>ビタミンC 副作用</category>
+    </item>
+    <item>
       <title>ビタミンB12：シアノコバラミンとメチルコバラミン — 形の違い、高齢者の欠乏、胃酸を抑える薬とメトホルミン</title>
       <link>https://wellnote.semihlee.com/ja/vitamin-b12-cyanocobalamin-vs-methylcobalamin-and-medications/</link>
       <guid isPermaLink="true">https://wellnote.semihlee.com/ja/vitamin-b12-cyanocobalamin-vs-methylcobalamin-and-medications/</guid>
@@ -45,6 +58,19 @@
       <category>ベータカロテン 喫煙者</category>
       <category>ルテイン 食後</category>
       <category>黄斑色素</category>
+    </item>
+    <item>
+      <title>グルタチオン vs NAC — 経口・舌下・リポソームの吸収と臨床エビデンス</title>
+      <link>https://wellnote.semihlee.com/ja/glutathione-oral-sublingual-liposomal-vs-nac-evidence/</link>
+      <guid isPermaLink="true">https://wellnote.semihlee.com/ja/glutathione-oral-sublingual-liposomal-vs-nac-evidence/</guid>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 +0900</pubDate>
+      <description>経口グルタチオンは腸で分解されやすいものの、6か月のランダム化比較試験（n=54）で250または1,000 mg/日が赤血球・血漿・リンパ球のグルタチオンを30–35%、頬粘膜細胞を最大260%高め、1か月休止で基準値に戻りました。3週間のクロスオーバー試験（n=20）では舌下450 mg/日が経口450 mg/日やNAC 200 mg/日よりGSH/GSSG比を高めましたが、NACの用量は低めでした。リポソーム500–1,000 mg/日は1か月のパイロット試験（n=12）で全血40%、PBMC 100%上昇。小規模・短期間のデータが何を示し、何を示さないかを整理します。</description>
+      <category>グルタチオン 効果</category>
+      <category>グルタチオン 吸収率</category>
+      <category>リポソーム グルタチオン</category>
+      <category>舌下 グルタチオン</category>
+      <category>NAC グルタチオン 違い</category>
+      <category>グルタチオン NAC 比較</category>
     </item>
     <item>
       <title>葉酸 vs L-メチル葉酸（5-MTHF）— MTHFR遺伝子型、吸収率、CDC・NIHの一次情報</title>
@@ -86,6 +112,19 @@
       <category>CoQ10 ワルファリン</category>
     </item>
     <item>
+      <title>スキンケアのペプチド：GHK-Cu vs Matrixyl vs Argireline — 作用機序と臨床エビデンス</title>
+      <link>https://wellnote.semihlee.com/ja/copper-peptide-ghk-cu-vs-matrixyl-vs-argireline-guide/</link>
+      <guid isPermaLink="true">https://wellnote.semihlee.com/ja/copper-peptide-ghk-cu-vs-matrixyl-vs-argireline-guide/</guid>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 +0900</pubDate>
+      <description>GHK-Cuは銅を運ぶキャリアペプチド、Pal-GHK（Matrixyl系）はコラーゲンのシグナルペプチド、Argireline（アセチルヘキサペプチド-8）は神経伝達物質の調整という概念で、注射用ボツリヌス毒素と薬理学的に同等ではありません。合成皮膚での透過研究ではPal-GHK 4.61% &gt; GHK-Cu 3.86% &gt; GHK 2.53%。GHK-Cuは1か月の生検研究（n=20）と12週間の目元・顔の研究（n=41、n=71）で好ましい兆候を示しましたが、CO2レーザー後（n=13）の客観的指標は中立的でした。機序、透過、製剤の安定性、銅とビタミンCの併用注意。</description>
+      <category>スキンケア ペプチド 種類</category>
+      <category>GHK-Cu 銅ペプチド</category>
+      <category>Matrixyl と Pal-GHK</category>
+      <category>Argireline アセチルヘキサペプチド</category>
+      <category>ペプチド シワ 臨床エビデンス</category>
+      <category>銅ペプチド ビタミンC</category>
+    </item>
+    <item>
       <title>炭酸カルシウムとクエン酸カルシウム — 元素カルシウム量（40% vs 21%）、胃酸依存性、500mg以下の分割服用</title>
       <link>https://wellnote.semihlee.com/ja/calcium-carbonate-vs-citrate-absorption-and-split-dosing/</link>
       <guid isPermaLink="true">https://wellnote.semihlee.com/ja/calcium-carbonate-vs-citrate-absorption-and-split-dosing/</guid>
@@ -123,6 +162,19 @@
       <category>トラネキサム酸 内服 副作用</category>
       <category>アゼライン酸 妊娠中</category>
       <category>色素沈着 赤み</category>
+    </item>
+    <item>
+      <title>アシュワガンダ — コルチゾール・ストレスへの根拠、肝臓・甲状腺のリスクと安全性</title>
+      <link>https://wellnote.semihlee.com/ja/ashwagandha-cortisol-evidence-liver-thyroid-and-safety/</link>
+      <guid isPermaLink="true">https://wellnote.semihlee.com/ja/ashwagandha-cortisol-evidence-liver-thyroid-and-safety/</guid>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 +0900</pubDate>
+      <description>NIH ODSによると、アシュワガンダは6〜8週間の無作為化比較試験で240〜1,250 mg/日の抽出物により知覚ストレス・不安・血清コルチゾールを低下させ、約3か月まで忍容性が良好でした。長期の安全性は不明です。450〜1,350 mg/日を1週間〜4か月使った後のまれな急性肝障害、T3/T4上昇、TSH低下、甲状腺中毒症3例が報告されています。デンマークは2023年に禁止、フランスANSESは2024年に妊娠中・授乳中・内分泌疾患での使用を勧めませんでした。根拠の範囲と安全使用の基準をまとめます。</description>
+      <category>アシュワガンダ 効果</category>
+      <category>アシュワガンダ 副作用</category>
+      <category>アシュワガンダ コルチゾール</category>
+      <category>アシュワガンダ 肝障害</category>
+      <category>アシュワガンダ 甲状腺</category>
+      <category>アシュワガンダ 摂取量</category>
     </item>
     <item>
       <title>AHA・BHA・PHAの違い — 水溶性・脂溶性・低刺激の角質ケアと肌タイプ別の選び方</title>

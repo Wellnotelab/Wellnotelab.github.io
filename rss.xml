@@ -8,6 +8,19 @@
     <atom:link href="https://wellnote.semihlee.com/rss.xml" rel="self" type="application/rss+xml"/>
     <lastBuildDate>Fri, 01 Jan 2027 09:00:00 +0900</lastBuildDate>
     <item>
+      <title>비타민C — 아스코르브산 vs 에스터C vs 리포소말, 흡수율·권장량·상한 총정리</title>
+      <link>https://wellnote.semihlee.com/ko/vitamin-c-ascorbic-acid-vs-ester-c-vs-liposomal-guide/</link>
+      <guid isPermaLink="true">https://wellnote.semihlee.com/ko/vitamin-c-ascorbic-acid-vs-ester-c-vs-liposomal-guide/</guid>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 +0900</pubDate>
+      <description>NIH ODS 기준으로 비타민C는 하루 30~180 mg에서 70~90% 흡수되지만 1 g을 넘으면 흡수율이 50% 아래로 떨어지고 남는 양은 소변으로 빠져나갑니다. 성인 권장량은 남성 90 mg, 여성 75 mg(흡연자는 35 mg 추가), 임신 85 mg, 수유 120 mg이고 성인 상한은 2,000 mg입니다. 에스터C는 혈장 농도에서 일반 아스코르브산과 차이가 없었고, 리포소말은 소규모 단회 연구에서 흡수량이 20~30% 높았지만 임상 결과 이득은 아직 입증되지 않았습니다. 형태별 근거와 위장관 부작용, 신장 결석·철분 과부하 주의까지 정리합니다.</description>
+      <category>비타민C 종류</category>
+      <category>에스터C 아스코르브산 차이</category>
+      <category>리포소말 비타민C</category>
+      <category>비타민C 흡수율</category>
+      <category>비타민C 권장량 상한</category>
+      <category>비타민C 부작용</category>
+    </item>
+    <item>
       <title>비타민B12 시아노코발라민 vs 메틸코발라민 — 형태 차이와 고령자·위산억제제·메트포르민 복용자 가이드</title>
       <link>https://wellnote.semihlee.com/ko/vitamin-b12-cyanocobalamin-vs-methylcobalamin-and-medications/</link>
       <guid isPermaLink="true">https://wellnote.semihlee.com/ko/vitamin-b12-cyanocobalamin-vs-methylcobalamin-and-medications/</guid>
@@ -45,6 +58,19 @@
       <category>베타카로틴 흡연자</category>
       <category>루테인 흡수 식사</category>
       <category>황반 색소</category>
+    </item>
+    <item>
+      <title>글루타티온 vs NAC — 경구·설하·리포소말 흡수 근거와 임상 연구 총정리</title>
+      <link>https://wellnote.semihlee.com/ko/glutathione-oral-sublingual-liposomal-vs-nac-evidence/</link>
+      <guid isPermaLink="true">https://wellnote.semihlee.com/ko/glutathione-oral-sublingual-liposomal-vs-nac-evidence/</guid>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 +0900</pubDate>
+      <description>경구 글루타티온은 위장관에서 깨지기 쉽지만 6개월 무작위 대조시험(n=54)에서 250·1,000 mg/일 모두 적혈구·혈장·림프구의 글루타티온을 30~35%, 구강 점막세포는 260%까지 올렸고, 1개월 세척 후 기준선으로 돌아왔습니다. 3주 교차시험(n=20)에서는 설하 450 mg/일이 경구 450 mg/일과 NAC 200 mg/일보다 GSH/GSSG 비를 더 높였지만 NAC 용량이 낮았습니다. 리포소말 500·1,000 mg은 1개월 파일럿(n=12)에서 혈액 40%, PBMC 100% 상승을 보였습니다. 표본이 작고 기간이 짧다는 한계까지 정리합니다.</description>
+      <category>글루타티온 효과</category>
+      <category>글루타티온 흡수율</category>
+      <category>리포소말 글루타티온</category>
+      <category>설하 글루타티온</category>
+      <category>NAC 아세틸시스테인 차이</category>
+      <category>글루타티온 NAC 비교</category>
     </item>
     <item>
       <title>엽산 vs L-메틸엽산(5-MTHF) — MTHFR 유전형, 흡수율, CDC·NIH 기준</title>
@@ -86,6 +112,19 @@
       <category>코엔자임Q10 와파린</category>
     </item>
     <item>
+      <title>펩타이드 화장품 — GHK-Cu vs 마트리실(Matrixyl) vs 아르지렐린, 작용 기전과 임상 근거 총정리</title>
+      <link>https://wellnote.semihlee.com/ko/copper-peptide-ghk-cu-vs-matrixyl-vs-argireline-guide/</link>
+      <guid isPermaLink="true">https://wellnote.semihlee.com/ko/copper-peptide-ghk-cu-vs-matrixyl-vs-argireline-guide/</guid>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 +0900</pubDate>
+      <description>GHK-Cu는 구리를 운반하는 운반 펩타이드, Pal-GHK(마트리실 계열)는 콜라겐 신호 펩타이드, 아르지렐린(아세틸 헥사펩타이드-8)은 신경전달 조절 개념이지만 보툴리눔 독소와 약리적으로 동등하지 않습니다. 인공 표피 투과 연구에서 Pal-GHK 4.61% &gt; GHK-Cu 3.86% &gt; GHK 2.53%였고, GHK-Cu는 1개월 생검 연구(n=20)와 12주 얼굴·눈가 연구(n=41, n=71)에서 긍정적 신호를 보였으나 CO2 레이저 후 연구(n=13)에서는 객관 지표가 중립적이었습니다. 제형·안정성·구리와 비타민C 병용 주의까지 정리합니다.</description>
+      <category>펩타이드 화장품 종류</category>
+      <category>GHK-Cu 구리 펩타이드</category>
+      <category>마트리실 Matrixyl 차이</category>
+      <category>아르지렐린 아세틸 헥사펩타이드</category>
+      <category>펩타이드 주름 임상근거</category>
+      <category>구리 펩타이드 비타민C</category>
+    </item>
+    <item>
       <title>칼슘 탄산 vs 구연산 — 원소 칼슘 함량(40% vs 21%)·위산 의존성·1회 500 mg 이하 분할 복용 가이드</title>
       <link>https://wellnote.semihlee.com/ko/calcium-carbonate-vs-citrate-absorption-and-split-dosing/</link>
       <guid isPermaLink="true">https://wellnote.semihlee.com/ko/calcium-carbonate-vs-citrate-absorption-and-split-dosing/</guid>
@@ -123,6 +162,19 @@
       <category>트라넥삼산 경구 부작용</category>
       <category>아젤라익애씨드 임산부</category>
       <category>색소침착 홍조</category>
+    </item>
+    <item>
+      <title>아슈와간다 — 코르티솔·스트레스 근거, 간·갑상선 부작용과 안전성 총정리</title>
+      <link>https://wellnote.semihlee.com/ko/ashwagandha-cortisol-evidence-liver-thyroid-and-safety/</link>
+      <guid isPermaLink="true">https://wellnote.semihlee.com/ko/ashwagandha-cortisol-evidence-liver-thyroid-and-safety/</guid>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 +0900</pubDate>
+      <description>NIH ODS 기준으로 아슈와간다는 6~8주, 240~1,250 mg 추출물 RCT에서 주관적 스트레스·불안과 코르티솔을 낮췄고 3개월까지는 내약성이 양호했습니다. 그러나 장기 안전성은 알려져 있지 않고, 450~1,350 mg을 1주~4개월 먹은 뒤 생긴 드문 급성 간손상 사례, T3·T4 상승과 TSH 하락, 갑상선 중독증 3건이 보고되었습니다. 덴마크는 2023년 금지했고 프랑스 ANSES는 2024년 임신·수유부와 내분비 질환자에게 사용을 권하지 않았습니다. 근거의 범위와 안전성 기준을 정리합니다.</description>
+      <category>아슈와간다 효과</category>
+      <category>아슈와간다 부작용</category>
+      <category>아슈와간다 코르티솔</category>
+      <category>아슈와간다 간 손상</category>
+      <category>아슈와간다 갑상선</category>
+      <category>아슈와간다 복용법</category>
     </item>
     <item>
       <title>AHA vs BHA vs PHA — 수용성·지용성·저자극 각질 제거 선택 가이드와 피부 타입별 주의사항</title>

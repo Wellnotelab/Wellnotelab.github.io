@@ -8,6 +8,19 @@
     <atom:link href="https://wellnote.semihlee.com/zh/rss.xml" rel="self" type="application/rss+xml"/>
     <lastBuildDate>Fri, 01 Jan 2027 09:00:00 +0900</lastBuildDate>
     <item>
+      <title>维生素C — 抗坏血酸 vs Ester-C vs 脂质体：吸收率、推荐量与上限</title>
+      <link>https://wellnote.semihlee.com/zh/vitamin-c-ascorbic-acid-vs-ester-c-vs-liposomal-guide/</link>
+      <guid isPermaLink="true">https://wellnote.semihlee.com/zh/vitamin-c-ascorbic-acid-vs-ester-c-vs-liposomal-guide/</guid>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 +0900</pubDate>
+      <description>根据 NIH ODS，维生素C在每日 30–180 mg 时约有 70–90% 被吸收，但超过 1 g 后吸收率降到 50% 以下，多余部分随尿液排出。成人推荐量为男性 90 mg、女性 75 mg（吸烟者增加 35 mg），孕期 85 mg、哺乳期 120 mg，成人上限为 2,000 mg。Ester-C 在血浆浓度上没有优于普通抗坏血酸，脂质体剂型仅在小型单次给药试验中使吸收量提高 20–30%，尚无临床获益证据。本文比较各剂型，并整理胃肠反应、肾结石与铁的注意事项。</description>
+      <category>维生素C 剂型</category>
+      <category>Ester-C 抗坏血酸 区别</category>
+      <category>脂质体 维生素C</category>
+      <category>维生素C 吸收率</category>
+      <category>维生素C 推荐量 上限</category>
+      <category>维生素C 副作用</category>
+    </item>
+    <item>
       <title>维生素B12：氰钴胺还是甲钴胺——剂型差异、老年人缺乏、抑酸药与二甲双胍</title>
       <link>https://wellnote.semihlee.com/zh/vitamin-b12-cyanocobalamin-vs-methylcobalamin-and-medications/</link>
       <guid isPermaLink="true">https://wellnote.semihlee.com/zh/vitamin-b12-cyanocobalamin-vs-methylcobalamin-and-medications/</guid>
@@ -45,6 +58,19 @@
       <category>倍他胡萝卜素 吸烟者</category>
       <category>叶黄素 随餐</category>
       <category>黄斑色素</category>
+    </item>
+    <item>
+      <title>谷胱甘肽 vs NAC — 口服、舌下与脂质体形式的吸收证据</title>
+      <link>https://wellnote.semihlee.com/zh/glutathione-oral-sublingual-liposomal-vs-nac-evidence/</link>
+      <guid isPermaLink="true">https://wellnote.semihlee.com/zh/glutathione-oral-sublingual-liposomal-vs-nac-evidence/</guid>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 +0900</pubDate>
+      <description>口服谷胱甘肽容易在肠道被分解，但在 6 个月随机对照试验（n=54）中，250 或 1000 mg/天使红细胞、血浆和淋巴细胞的谷胱甘肽升高 30–35%，颊黏膜细胞最高升高 260%，停用 1 个月后回到基线。在 3 周交叉试验（n=20）中，舌下 450 mg/天比口服 450 mg/天或 NAC 200 mg/天更提高 GSH/GSSG 比值，但 NAC 剂量较低。脂质体 500–1000 mg/天在 1 个月试点（n=12）中使全血升高 40%、PBMC 升高 100%。小样本和短周期能说明什么、不能说明什么。</description>
+      <category>谷胱甘肽 功效</category>
+      <category>谷胱甘肽 吸收率</category>
+      <category>脂质体谷胱甘肽</category>
+      <category>舌下谷胱甘肽</category>
+      <category>NAC 与谷胱甘肽 区别</category>
+      <category>谷胱甘肽 NAC 比较</category>
     </item>
     <item>
       <title>叶酸 vs L-甲基叶酸（5-MTHF）— MTHFR基因型、吸收率与CDC、NIH的一手说明</title>
@@ -86,6 +112,19 @@
       <category>辅酶Q10与华法林</category>
     </item>
     <item>
+      <title>护肤肽类：GHK-Cu vs Matrixyl vs Argireline — 作用机制与临床证据</title>
+      <link>https://wellnote.semihlee.com/zh/copper-peptide-ghk-cu-vs-matrixyl-vs-argireline-guide/</link>
+      <guid isPermaLink="true">https://wellnote.semihlee.com/zh/copper-peptide-ghk-cu-vs-matrixyl-vs-argireline-guide/</guid>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 +0900</pubDate>
+      <description>GHK-Cu 是载铜的载体肽，Pal-GHK（Matrixyl 系列）是胶原蛋白信号肽，Argireline（乙酰基六肽-8）是调控神经递质的概念，在药理学上并不等同于注射用肉毒毒素。合成皮肤渗透研究中 Pal-GHK 4.61% &gt; GHK-Cu 3.86% &gt; GHK 2.53%。GHK-Cu 在 1 个月活检研究（n=20）和 12 周眼部、面部研究（n=41、n=71）中显示积极信号，但 CO2 激光后（n=13）客观指标为中性。本文整理机制、渗透、制剂稳定性以及铜与维生素 C 的搭配注意事项。</description>
+      <category>护肤肽种类</category>
+      <category>GHK-Cu 铜肽</category>
+      <category>Matrixyl 与 Pal-GHK</category>
+      <category>Argireline 乙酰基六肽</category>
+      <category>肽类 皱纹 临床证据</category>
+      <category>铜肽 维生素C</category>
+    </item>
+    <item>
       <title>碳酸钙还是柠檬酸钙——元素钙含量（40% 对 21%）、胃酸依赖与每次500毫克以下分次服用</title>
       <link>https://wellnote.semihlee.com/zh/calcium-carbonate-vs-citrate-absorption-and-split-dosing/</link>
       <guid isPermaLink="true">https://wellnote.semihlee.com/zh/calcium-carbonate-vs-citrate-absorption-and-split-dosing/</guid>
@@ -123,6 +162,19 @@
       <category>口服氨甲环酸 副作用</category>
       <category>壬二酸 孕期</category>
       <category>色素沉着 泛红</category>
+    </item>
+    <item>
+      <title>南非醉茄（Ashwagandha）— 皮质醇与压力的证据、肝脏和甲状腺风险及安全性</title>
+      <link>https://wellnote.semihlee.com/zh/ashwagandha-cortisol-evidence-liver-thyroid-and-safety/</link>
+      <guid isPermaLink="true">https://wellnote.semihlee.com/zh/ashwagandha-cortisol-evidence-liver-thyroid-and-safety/</guid>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 +0900</pubDate>
+      <description>据 NIH ODS，南非醉茄在为期 6–8 周的随机对照试验中以 240–1,250 mg/天提取物降低了主观压力和焦虑以及血清皮质醇，并在约 3 个月内耐受良好。长期安全性尚不清楚。有报告称 450–1,350 mg/天使用 1 周至 4 个月后出现罕见的急性肝损伤、T3/T4 升高、TSH 下降以及 3 例甲状腺毒症。丹麦于 2023 年禁止使用，法国 ANSES 于 2024 年建议孕妇、哺乳期妇女和内分泌疾病患者不要使用。本文整理证据范围和安全使用标准。</description>
+      <category>南非醉茄 功效</category>
+      <category>南非醉茄 副作用</category>
+      <category>南非醉茄 皮质醇</category>
+      <category>南非醉茄 肝损伤</category>
+      <category>南非醉茄 甲状腺</category>
+      <category>南非醉茄 用量</category>
     </item>
     <item>
       <title>AHA、BHA、PHA 怎么选——水溶性、脂溶性与温和去角质及按肤质选择</title>
