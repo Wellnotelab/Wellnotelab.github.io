@@ -1252,6 +1252,190 @@ def main_extra_languages():
         sub_font=LATIN_SANS_REGULAR,
         label_size=120,
     )
+    make_card(
+        "vitamin-c-ascorbic-acid-vs-ester-c-vs-liposomal-guide-ko.png",
+        label="VC",
+        label_sub="비타민C · 에스터C · 리포소말",
+        eyebrow="영양제 성분 비교",
+        title="비타민C — 아스코르브산 vs 에스터C vs 리포소말",
+        subtitle="30~180 mg 흡수율 70~90% · 1 g 이상 50% 미만 · 성인 상한 2,000 mg · 에스터C 우위 근거 부족 · 일반 아스코르브산으로 충분",
+        title_size=34,
+        label_size=120,
+    )
+    make_card(
+        "vitamin-c-ascorbic-acid-vs-ester-c-vs-liposomal-guide-en.png",
+        label="VC",
+        label_sub="Vitamin C · Ester-C · Liposomal",
+        eyebrow="Supplement Comparisons",
+        title="Vitamin C: Ascorbic Acid vs Ester-C vs Liposomal",
+        subtitle="30–180 mg: 70–90% absorbed · >1 g: under 50% · Adult UL 2,000 mg · No clear Ester-C advantage · Plain ascorbic acid is enough for most",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=36,
+        sub_font=LATIN_SANS_REGULAR,
+        label_size=120,
+    )
+    make_card(
+        "vitamin-c-ascorbic-acid-vs-ester-c-vs-liposomal-guide-tr.png",
+        label="VC",
+        label_sub="C vitamini · Ester-C · Lipozom",
+        eyebrow="Besin takviyeleri",
+        title="C vitamini: askorbik asit vs Ester-C vs lipozomal",
+        subtitle="30–180 mg'da emilim %70–90 · 1 g üzeri %50 altı · Yetişkin üst sınırı 2000 mg · Ester-C üstünlüğü kanıtlanmadı · Çoğu kişiye düz askorbik asit yeter",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=30,
+        sub_font=LATIN_SANS_REGULAR,
+        label_size=120,
+    )
+    make_card(
+        "vitamin-c-ascorbic-acid-vs-ester-c-vs-liposomal-guide-bg.png",
+        label="VC",
+        label_sub="Витамин C · Естер-C",
+        eyebrow="Сравнения на добавки",
+        title="Витамин C: аскорбинова киселина, Естер-C, липозомен",
+        subtitle="30–180 mg: усвояване 70–90% · над 1 g: под 50% · Горна граница 2000 mg · Естер-C без ясно превъзходство · Обикновената аскорбинова киселина стига",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=28,
+        sub_font=LATIN_SANS_REGULAR,
+        label_size=120,
+    )
+    make_card(
+        "ashwagandha-cortisol-evidence-liver-thyroid-and-safety-ko.png",
+        label="AS",
+        label_sub="아슈와간다 · 코르티솔 · 안전성",
+        eyebrow="복용 시간과 안전",
+        title="아슈와간다 — 코르티솔 근거, 간·갑상선, 안전성",
+        subtitle="6~8주 RCT, 240~1,250 mg 추출물 · 3개월까지 내약성 양호 · 장기 안전성 미확인 · 드문 급성 간손상 · T3·T4 상승, TSH 하락 · 임신·수유 피함",
+        title_size=34,
+        label_size=120,
+    )
+    make_card(
+        "ashwagandha-cortisol-evidence-liver-thyroid-and-safety-en.png",
+        label="AS",
+        label_sub="Ashwagandha · Cortisol · Safety",
+        eyebrow="Safety & Timing",
+        title="Ashwagandha: Cortisol Evidence, Liver, Thyroid, Safety",
+        subtitle="6–8 week RCTs, 240–1,250 mg extract · Well tolerated up to ~3 months · Long-term safety unknown · Rare acute liver injury · T3/T4 up, TSH down · Avoid in pregnancy",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=36,
+        sub_font=LATIN_SANS_REGULAR,
+        label_size=120,
+    )
+    make_card(
+        "ashwagandha-cortisol-evidence-liver-thyroid-and-safety-tr.png",
+        label="AS",
+        label_sub="Ashwagandha · Kortizol",
+        eyebrow="Güvenlik ve zamanlama",
+        title="Ashwagandha: kortizol kanıtı, karaciğer, tiroid",
+        subtitle="6–8 haftalık RKÇ'ler, 240–1250 mg ekstre · 3 aya kadar iyi tolere · Uzun vadeli güvenlik bilinmiyor · Nadir akut karaciğer hasarı · T3/T4 yükselir, TSH düşer",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=32,
+        sub_font=LATIN_SANS_REGULAR,
+        label_size=120,
+    )
+    make_card(
+        "ashwagandha-cortisol-evidence-liver-thyroid-and-safety-bg.png",
+        label="AS",
+        label_sub="Ашваганда · Кортизол",
+        eyebrow="Безопасност и време",
+        title="Ашваганда: кортизол, черен дроб, щитовидна жлеза",
+        subtitle="6–8 седмици РКИ, 240–1250 mg екстракт · Поносима до ~3 месеца · Дългосрочната безопасност е неизвестна · Рядко остро чернодробно увреждане · T3/T4 нагоре, TSH надолу",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=26,
+        sub_font=LATIN_SANS_REGULAR,
+        label_size=120,
+    )
+    make_card(
+        "copper-peptide-ghk-cu-vs-matrixyl-vs-argireline-guide-ko.png",
+        label="PP",
+        label_sub="구리 펩타이드 · 마트리실",
+        eyebrow="피부와 모발",
+        title="펩타이드 — GHK-Cu vs 마트리실 vs 아르지렐린",
+        subtitle="GHK-Cu 운반 펩타이드 · Pal-GHK·Matrixyl 3000 신호 펩타이드 · 아르지렐린은 보툴리눔 독소와 동등하지 않음 · 경피 투과 제한 · 임상 근거는 작고 제형 의존",
+        title_size=32,
+        label_size=120,
+    )
+    make_card(
+        "copper-peptide-ghk-cu-vs-matrixyl-vs-argireline-guide-en.png",
+        label="PP",
+        label_sub="GHK-Cu · Matrixyl · Argireline",
+        eyebrow="Skin & Hair",
+        title="Peptides: GHK-Cu vs Matrixyl vs Argireline",
+        subtitle="GHK-Cu carrier peptide · Pal-GHK & Matrixyl 3000 signal peptides · Argireline is not equivalent to botulinum toxin · Skin permeation limits · Small trials, formulation-specific",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=36,
+        sub_font=LATIN_SANS_REGULAR,
+        label_size=120,
+    )
+    make_card(
+        "copper-peptide-ghk-cu-vs-matrixyl-vs-argireline-guide-tr.png",
+        label="PP",
+        label_sub="Bakır peptit · Matrixyl",
+        eyebrow="Cilt ve saç",
+        title="Peptitler: GHK-Cu vs Matrixyl vs Argireline",
+        subtitle="GHK-Cu taşıyıcı peptit · Pal-GHK ve Matrixyl 3000 sinyal peptitleri · Argireline botulinum toksinine eşdeğer değil · Deri geçişi sınırlı · Küçük ve formülasyona özgü çalışmalar",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=32,
+        sub_font=LATIN_SANS_REGULAR,
+        label_size=120,
+    )
+    make_card(
+        "copper-peptide-ghk-cu-vs-matrixyl-vs-argireline-guide-bg.png",
+        label="PP",
+        label_sub="Меден пептид · Matrixyl",
+        eyebrow="Кожа и коса",
+        title="Пептиди: GHK-Cu срещу Matrixyl и Argireline",
+        subtitle="GHK-Cu — преносен пептид · Pal-GHK и Matrixyl 3000 — сигнални пептиди · Argireline не е еквивалент на ботулинов токсин · Ограничено проникване през кожата · Малки проучвания",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=26,
+        sub_font=LATIN_SANS_REGULAR,
+        label_size=120,
+    )
+    make_card(
+        "glutathione-oral-sublingual-liposomal-vs-nac-evidence-ko.png",
+        label="GT",
+        label_sub="글루타티온 · NAC · 흡수 형태",
+        eyebrow="영양제 성분 비교",
+        title="글루타티온 vs NAC — 경구·설하·리포소말",
+        subtitle="경구 GSH 250~1,000 mg 6개월 RCT(n=54) · 적혈구·혈장 30~35% 상승 · 설하 450 mg 교차시험(n=20) · 리포소말 1개월 파일럿(n=12) · 표본 작고 장기 근거 부족",
+        title_size=32,
+        label_size=120,
+    )
+    make_card(
+        "glutathione-oral-sublingual-liposomal-vs-nac-evidence-en.png",
+        label="GT",
+        label_sub="Glutathione · NAC · Oral Forms",
+        eyebrow="Supplement Comparisons",
+        title="Glutathione vs NAC: Oral, Sublingual, Liposomal",
+        subtitle="Oral GSH 250–1,000 mg, 6-month RCT (n=54) · Erythrocytes & plasma +30–35% · Sublingual 450 mg crossover (n=20) · Liposomal 1-month pilot (n=12) · Small samples, long-term data lacking",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=34,
+        sub_font=LATIN_SANS_REGULAR,
+        label_size=120,
+    )
+    make_card(
+        "glutathione-oral-sublingual-liposomal-vs-nac-evidence-tr.png",
+        label="GT",
+        label_sub="Glutatyon · NAC · Formlar",
+        eyebrow="Besin takviyeleri",
+        title="Glutatyon mu NAC mı: oral, dil altı, lipozomal",
+        subtitle="Oral GSH 250–1000 mg, 6 aylık RKÇ (n=54) · Eritrosit ve plazmada %30–35 artış · Dil altı 450 mg çapraz çalışma (n=20) · Lipozomal 1 aylık pilot (n=12) · Küçük örneklem",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=30,
+        sub_font=LATIN_SANS_REGULAR,
+        label_size=120,
+    )
+    make_card(
+        "glutathione-oral-sublingual-liposomal-vs-nac-evidence-bg.png",
+        label="GT",
+        label_sub="Глутатион · NAC · Форми",
+        eyebrow="Сравнения на добавки",
+        title="Глутатион срещу NAC: перорално, подезично, липозомно",
+        subtitle="Перорален GSH 250–1000 mg, 6-месечно РКИ (n=54) · Еритроцити и плазма +30–35% · Подезично 450 mg кръстосано (n=20) · Липозомно 1-месечен пилот (n=12)",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=25,
+        sub_font=LATIN_SANS_REGULAR,
+        label_size=120,
+    )
     # Arabic and Thai have no installed display font for Pillow: reuse the English card.
     shutil.copyfile(OUT_DIR / "default-en.png", OUT_DIR / "default-ar.png")
     shutil.copyfile(OUT_DIR / "default-en.png", OUT_DIR / "default-th.png")
@@ -1378,6 +1562,10 @@ def main_extra_languages():
         "creatine-monohydrate-vs-hcl-loading-and-kidney-safety",
         "bakuchiol-vs-retinol-clinical-evidence-and-sensitive-skin",
         "folic-acid-vs-l-methylfolate-5-mthf-mthfr-guide",
+        "vitamin-c-ascorbic-acid-vs-ester-c-vs-liposomal-guide",
+        "ashwagandha-cortisol-evidence-liver-thyroid-and-safety",
+        "copper-peptide-ghk-cu-vs-matrixyl-vs-argireline-guide",
+        "glutathione-oral-sublingual-liposomal-vs-nac-evidence",
     ):
         for _code in ("ar", "th"):
             shutil.copyfile(OUT_DIR / f"{_slug}-en.png", OUT_DIR / f"{_slug}-{_code}.png")

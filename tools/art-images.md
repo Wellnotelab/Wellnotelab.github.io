@@ -30,3 +30,7 @@ summary callout in every language.
 - `creatine-chem.webp` — Post 22 (`creatine-monohydrate-vs-hcl-loading-and-kidney-safety`)
 - `bakuchiol-retinol-chem.webp` — Post 23 (`bakuchiol-vs-retinol-clinical-evidence-and-sensitive-skin`)
 - `folate-5mthf-chem.webp` — Post 24 (`folic-acid-vs-l-methylfolate-5-mthf-mthfr-guide`)
+- `vitaminc-chem.webp` — Post 25 (`vitamin-c-ascorbic-acid-vs-ester-c-vs-liposomal-guide`)
+- `ashwagandha-chem.webp` — Post 26 (`ashwagandha-cortisol-evidence-liver-thyroid-and-safety`)
+- `peptides-chem.webp` — Post 27 (`copper-peptide-ghk-cu-vs-matrixyl-vs-argireline-guide`)
+- `glutathione-nac-chem.webp` — Post 28 (`glutathione-oral-sublingual-liposomal-vs-nac-evidence`)
