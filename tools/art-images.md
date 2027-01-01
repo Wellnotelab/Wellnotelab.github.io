@@ -28,3 +28,5 @@ summary callout in every language.
 - `melatonin-chem.webp` — Post 20 (`melatonin-vs-l-theanine-dose-timing-and-label-safety`)
 - `azelaic-txa-chem.webp` — Post 21 (`azelaic-acid-vs-tranexamic-acid-pigmentation-and-redness`)
 - `creatine-chem.webp` — Post 22 (`creatine-monohydrate-vs-hcl-loading-and-kidney-safety`)
+- `bakuchiol-retinol-chem.webp` — Post 23 (`bakuchiol-vs-retinol-clinical-evidence-and-sensitive-skin`)
+- `folate-5mthf-chem.webp` — Post 24 (`folic-acid-vs-l-methylfolate-5-mthf-mthfr-guide`)

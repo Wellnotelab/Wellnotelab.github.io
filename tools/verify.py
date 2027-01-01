@@ -82,6 +82,8 @@ for _lang in LANGS:
         f"{_lang}/melatonin-vs-l-theanine-dose-timing-and-label-safety/index.html",
         f"{_lang}/azelaic-acid-vs-tranexamic-acid-pigmentation-and-redness/index.html",
         f"{_lang}/creatine-monohydrate-vs-hcl-loading-and-kidney-safety/index.html",
+        f"{_lang}/bakuchiol-vs-retinol-clinical-evidence-and-sensitive-skin/index.html",
+        f"{_lang}/folic-acid-vs-l-methylfolate-5-mthf-mthfr-guide/index.html",
         f"{_lang}/about/index.html",
         f"{_lang}/category/supplement-comparisons/index.html",
         f"{_lang}/category/safety-timing/index.html",

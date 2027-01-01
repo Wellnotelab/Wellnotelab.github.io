@@ -1160,6 +1160,98 @@ def main_extra_languages():
         sub_font=LATIN_SANS_REGULAR,
         label_size=120,
     )
+    make_card(
+        "bakuchiol-vs-retinol-clinical-evidence-and-sensitive-skin-ko.png",
+        label="BR",
+        label_sub="바쿠치올 · 레티놀 · 민감성 피부",
+        eyebrow="피부와 모발",
+        title="바쿠치올 vs 레티놀",
+        subtitle="0.5% 12주 RCT 44명 · 임상 등급 개선 59% vs 44% · 각질·따가움은 레티놀 더 많음 · 연구의 한계",
+        title_size=46,
+        label_size=120,
+    )
+    make_card(
+        "bakuchiol-vs-retinol-clinical-evidence-and-sensitive-skin-en.png",
+        label="BR",
+        label_sub="Bakuchiol · Retinol",
+        eyebrow="Skin & Hair",
+        title="Bakuchiol vs Retinol",
+        subtitle="0.5% 12-week RCT in 44 adults · 59% vs 44% improved hyperpigmentation · More scaling with retinol · Study limits",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=46,
+        sub_font=LATIN_SANS_REGULAR,
+        label_size=120,
+    )
+    make_card(
+        "bakuchiol-vs-retinol-clinical-evidence-and-sensitive-skin-tr.png",
+        label="BR",
+        label_sub="Bakuçiol · Retinol · Hassas cilt",
+        eyebrow="Cilt ve saç",
+        title="Bakuçiol mü retinol mü?",
+        subtitle="12 haftalık RCT, 44 kişi · %59 vs %44 hiperpigmentasyon iyileşmesi · Retinolde daha çok pullanma · Çalışmanın sınırları",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=38,
+        sub_font=LATIN_SANS_REGULAR,
+        label_size=120,
+    )
+    make_card(
+        "bakuchiol-vs-retinol-clinical-evidence-and-sensitive-skin-bg.png",
+        label="BR",
+        label_sub="Бакучиол · Ретинол",
+        eyebrow="Кожа и коса",
+        title="Бакучиол срещу ретинол",
+        subtitle="12-седмично RCT, 44 души · 59% срещу 44% подобрение на хиперпигментация · Повече лющене с ретинол · Ограничения",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=34,
+        sub_font=LATIN_SANS_REGULAR,
+        label_size=120,
+    )
+    make_card(
+        "folic-acid-vs-l-methylfolate-5-mthf-mthfr-guide-ko.png",
+        label="B9",
+        label_sub="엽산 · L-메틸엽산(5-MTHF)",
+        eyebrow="복용 시간과 안전",
+        title="엽산 vs L-메틸엽산(5-MTHF)",
+        subtitle="TT 유전형 혈중 엽산 약 16% 낮음 · 400 mcg 엽산은 유전형 무관하게 효과 · NTD 예방 입증은 엽산만 · 검사 권고 없음",
+        title_size=40,
+        label_size=120,
+    )
+    make_card(
+        "folic-acid-vs-l-methylfolate-5-mthf-mthfr-guide-en.png",
+        label="B9",
+        label_sub="Folic Acid · L-Methylfolate",
+        eyebrow="Safety & Timing",
+        title="Folic Acid vs 5-MTHF",
+        subtitle="TT genotype: ~16% lower blood folate · 400 mcg folic acid works regardless of genotype · Only folic acid proven to prevent NTDs",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=44,
+        sub_font=LATIN_SANS_REGULAR,
+        label_size=120,
+    )
+    make_card(
+        "folic-acid-vs-l-methylfolate-5-mthf-mthfr-guide-tr.png",
+        label="B9",
+        label_sub="Folik asit · L-Metilfolat",
+        eyebrow="Güvenlik ve zamanlama",
+        title="Folik asit mi 5-MTHF mi?",
+        subtitle="TT genotipinde kan folatı ~%16 düşük · 400 mcg folik asit genotipten bağımsız etkili · NTD önlemede kanıt yalnız folik asitte",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=36,
+        sub_font=LATIN_SANS_REGULAR,
+        label_size=120,
+    )
+    make_card(
+        "folic-acid-vs-l-methylfolate-5-mthf-mthfr-guide-bg.png",
+        label="B9",
+        label_sub="Фолиева киселина · 5-MTHF",
+        eyebrow="Безопасност и време",
+        title="Фолиева киселина срещу 5-MTHF",
+        subtitle="TT генотип: кръвен фолат ~16% по-нисък · 400 mcg фолиева киселина действа независимо от генотипа · Само фолиевата киселина е доказана срещу NTD",
+        serif_font=LATIN_SERIF_BOLD,
+        title_size=30,
+        sub_font=LATIN_SANS_REGULAR,
+        label_size=120,
+    )
     # Arabic and Thai have no installed display font for Pillow: reuse the English card.
     shutil.copyfile(OUT_DIR / "default-en.png", OUT_DIR / "default-ar.png")
     shutil.copyfile(OUT_DIR / "default-en.png", OUT_DIR / "default-th.png")
@@ -1284,6 +1376,8 @@ def main_extra_languages():
         "melatonin-vs-l-theanine-dose-timing-and-label-safety",
         "azelaic-acid-vs-tranexamic-acid-pigmentation-and-redness",
         "creatine-monohydrate-vs-hcl-loading-and-kidney-safety",
+        "bakuchiol-vs-retinol-clinical-evidence-and-sensitive-skin",
+        "folic-acid-vs-l-methylfolate-5-mthf-mthfr-guide",
     ):
         for _code in ("ar", "th"):
             shutil.copyfile(OUT_DIR / f"{_slug}-en.png", OUT_DIR / f"{_slug}-{_code}.png")
